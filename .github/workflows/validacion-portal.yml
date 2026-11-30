@@ -24,6 +24,7 @@ jobs:
         run: |
           node --check assets/js/app.js
           node --check assets/js/content.js
+          node --check assets/js/island-carousel-v1.js
       - name: Comprobar archivos generados
         run: |
           git diff --exit-code
