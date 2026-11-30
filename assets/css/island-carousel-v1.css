@@ -1,0 +1,14 @@
+/* Carrusel de portada: sin JavaScript se conserva la cuadrícula de ocho islas. */
+.island-carousel{min-width:0}
+.island-carousel-controls{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:0 0 16px}
+.island-carousel-buttons{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.island-carousel-buttons button{display:inline-flex;align-items:center;justify-content:center;min-width:44px;min-height:44px;padding:8px 14px;border:1px solid var(--line);border-radius:4px;background:var(--paper);color:var(--navy);font-size:.875rem;font-weight:700;line-height:1.2}
+.island-carousel-buttons button[data-island-prev],.island-carousel-buttons button[data-island-next]{font-size:1.65rem;line-height:1}
+.island-carousel-buttons button:hover{background:var(--navy);color:white}
+.island-carousel-count{font-size:.85rem;color:var(--muted);white-space:nowrap}
+.island-carousel.is-carousel-ready .island-carousel-track{--carousel-gap:22px;display:grid;grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:calc((100% - 3 * var(--carousel-gap))/4);gap:var(--carousel-gap);overflow-x:auto;scroll-snap-type:x mandatory;overscroll-behavior-x:contain;scroll-behavior:smooth;scrollbar-width:thin;padding-block:5px 12px}
+.island-carousel.is-carousel-ready .island-card{scroll-snap-align:start;min-width:0}
+.island-carousel.is-carousel-ready .island-card:focus-visible{outline-offset:-4px}
+@media(max-width:1000px){.island-carousel.is-carousel-ready .island-carousel-track{--carousel-gap:20px;grid-auto-columns:calc((100% - var(--carousel-gap))/2)}}
+@media(max-width:550px){.island-carousel.is-carousel-ready .island-carousel-track{--carousel-gap:14px;grid-auto-columns:100%}.island-carousel.is-carousel-ready .island-card img{height:clamp(180px,55vw,260px)}}
+@media(prefers-reduced-motion:reduce){.island-carousel.is-carousel-ready .island-carousel-track{scroll-behavior:auto}}
