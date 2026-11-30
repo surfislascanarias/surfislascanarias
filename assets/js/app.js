@@ -1,10 +1,64 @@
-function enviarWhatsApp() {
-  const nivel = document.getElementById("nivel").value;
-  const zona = document.getElementById("zona").value;
-
-  const mensaje = `Hola 👋 quiero una clase de surf. Nivel: ${nivel}. Zona: ${zona}`;
-
-  const url = "https://wa.me/34XXXXXXXXX?text=" + encodeURIComponent(mensaje);
-
-  window.open(url, "_blank");
-}
+'use strict';
+(() => {
+  const data=window.SIC_DATA;
+  if(!data)return;
+  const root=new URL(document.body.dataset.root||'./',location.href);
+  const local=path=>new URL(path,root).href;
+  const byId=id=>document.getElementById(id);
+  const params=new URLSearchParams(location.search);
+  const normalize=s=>String(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+  const menu=document.querySelector('.menu-button'), nav=byId('site-menu');
+  const setMenu=open=>{nav.hidden=!open;menu.setAttribute('aria-expanded',String(open));menu.setAttribute('aria-label',open?'Cerrar menú':'Abrir menú');};
+  menu?.addEventListener('click',()=>setMenu(nav.hidden));
+  document.addEventListener('keydown',e=>{if(e.key==='Escape'&&nav&&!nav.hidden){setMenu(false);menu.focus();}});
+  document.querySelectorAll('.year').forEach(el=>el.textContent=new Date().getFullYear());
+  const dateParts=new Intl.DateTimeFormat('en-GB',{timeZone:'Atlantic/Canary',year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(new Date());const dateNow=['year','month','day'].map(k=>dateParts.find(p=>p.type===k).value).join('-');
+  document.querySelectorAll('.event-state').forEach(el=>{if(el.dataset.end&&dateNow>el.dataset.end)el.textContent='Edición finalizada';else if(el.dataset.start&&dateNow>=el.dataset.start)el.textContent='Dentro de la ventana anunciada';});
+  let map,markers,activeSpots=data.spots;
+  const popupFor=spot=>{const node=document.createElement('div');const strong=document.createElement('strong');strong.textContent=spot.name;node.append(strong,document.createElement('br'));const island=document.createElement('span');island.textContent=data.islands.find(i=>i.id===spot.island)?.name;node.append(island,document.createElement('br'));const link=document.createElement('a');link.href=local('spots/'+spot.id+'.html');link.textContent='Ver ficha del spot';node.append(link);return node;};
+  const refreshMap=spots=>{if(!map)return;markers.clearLayers();spots.forEach(s=>L.circleMarker([s.lat,s.lon],{radius:7,color:'#082d43',weight:2,fillColor:'#f76636',fillOpacity:1}).bindPopup(popupFor(s)).addTo(markers));if(spots.length)map.fitBounds(L.latLngBounds(spots.map(s=>[s.lat,s.lon])),{padding:[35,35],maxZoom:11});};
+  const initMap=()=>{if(!byId('spot-map'))return;if(!window.L){byId('map-status').textContent='El mapa no está disponible. Puedes seguir usando las fichas de los spots.';return;}map=L.map('spot-map',{scrollWheelZoom:false}).setView([28.5,-16],7);let tileErrors=0;L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'}).on('tileerror',()=>{if(++tileErrors===3)byId('map-status').textContent='No se pudo cargar la cartografía. Las fichas del directorio siguen disponibles.';}).addTo(map);markers=L.layerGroup().addTo(map);refreshMap(activeSpots);};
+  const focusSpot=id=>{const spot=data.spots.find(s=>s.id===id);if(!spot)return;if(!map){location.href=local('spots/'+encodeURIComponent(id)+'.html');return;}refreshMap([spot]);L.popup().setLatLng([spot.lat,spot.lon]).setContent(popupFor(spot)).openOn(map);byId('spot-map').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'center'});};
+  document.querySelectorAll('[data-map-spot]').forEach(button=>button.addEventListener('click',()=>focusSpot(button.dataset.mapSpot)));
+  if(byId('spot-filters')){
+    const search=byId('spot-search'),island=byId('spot-island'),sport=byId('spot-sport'),level=byId('spot-level');
+    if(params.has('isla'))island.value=params.get('isla');if(params.has('modalidad'))sport.value=params.get('modalidad');
+    const filter=()=>{const q=normalize(search.value);activeSpots=data.spots.filter(s=>(!q||normalize(s.name+' '+s.text).includes(q))&&(!island.value||s.island===island.value)&&(!sport.value||s.sports.includes(sport.value))&&(!level.value||s.group===level.value));document.querySelectorAll('#spot-results>.spot-card').forEach((card,i)=>card.hidden=!activeSpots.includes(data.spots[i]));byId('spot-count').textContent=activeSpots.length+' '+(activeSpots.length===1?'spot encontrado':'spots encontrados');byId('spot-empty').hidden=!!activeSpots.length;refreshMap(activeSpots);};
+    byId('spot-filters').addEventListener('submit',e=>e.preventDefault());
+    [search,island,sport,level].forEach(el=>el.addEventListener(el===search?'input':'change',filter));
+    byId('spot-filters').addEventListener('reset',()=>setTimeout(filter,0));filter();initMap();
+    if(params.has('spot'))focusSpot(params.get('spot'));
+  }
+  if(byId('event-island')){
+    const filter=()=>{let count=0;document.querySelectorAll('.event-list>.event-card').forEach(card=>{const visible=(!byId('event-island').value||card.dataset.island===byId('event-island').value)&&(!byId('event-sport').value||card.dataset.sport===byId('event-sport').value);card.hidden=!visible;if(visible)count++;});byId('event-empty').hidden=count>0;};
+    byId('event-island').addEventListener('change',filter);byId('event-sport').addEventListener('change',filter);
+  }
+  if(byId('calendar-days')){
+    const parts=new Intl.DateTimeFormat('en-GB',{timeZone:'Atlantic/Canary',year:'numeric',month:'numeric'}).formatToParts(new Date());let year=Number(parts.find(p=>p.type==='year').value),month=Number(parts.find(p=>p.type==='month').value)-1;
+    const render=()=>{const holder=byId('calendar-days');holder.replaceChildren();byId('calendar-label').textContent=new Intl.DateTimeFormat('es-ES',{month:'long',year:'numeric',timeZone:'UTC'}).format(new Date(Date.UTC(year,month,1)));const start=(new Date(Date.UTC(year,month,1)).getUTCDay()+6)%7;const length=new Date(Date.UTC(year,month+1,0)).getUTCDate();for(let i=0;i<start;i++)holder.append(document.createElement('span'));for(let day=1;day<=length;day++){const date=year+'-'+String(month+1).padStart(2,'0')+'-'+String(day).padStart(2,'0');const events=data.events.filter(e=>e.start&&date>=e.start&&date<=e.end);const cell=document.createElement(events.length?'button':'span');cell.textContent=day;if(date===dateNow)cell.classList.add('today');if(events.length){cell.setAttribute('aria-label',`${day}: ${events.map(e=>e.name).join(', ')}`);cell.addEventListener('click',()=>{byId('calendar-status').textContent=events.map(e=>e.name+' · '+e.dateLabel).join(' / ');});}holder.append(cell);}byId('calendar-status').textContent='Se muestran únicamente fechas anunciadas por la organización.';};
+    byId('calendar-prev').addEventListener('click',()=>{if(--month<0){month=11;year--;}render();});byId('calendar-next').addEventListener('click',()=>{if(++month>11){month=0;year++;}render();});render();
+  }
+  const addDay=iso=>{const date=new Date(iso+'T00:00:00Z');date.setUTCDate(date.getUTCDate()+1);return date.toISOString().slice(0,10).replaceAll('-','');};
+  const icsEscape=value=>String(value).replaceAll('\\','\\\\').replaceAll('\n','\\n').replaceAll(',','\\,').replaceAll(';','\\;');
+  document.querySelectorAll('[data-event].calendar-download').forEach(button=>button.addEventListener('click',()=>{const e=data.events.find(ev=>ev.id===button.dataset.event);if(!e?.start)return;const lines=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Surf Islas Canarias//Agenda//ES','CALSCALE:GREGORIAN','BEGIN:VEVENT','UID:'+e.id+'@surfislascanarias.com','DTSTAMP:'+new Date().toISOString().replace(/[-:]/g,'').replace(/\.\d{3}Z/,'Z'),'DTSTART;VALUE=DATE:'+e.start.replaceAll('-',''),'DTEND;VALUE=DATE:'+addDay(e.end),'SUMMARY:'+icsEscape(e.name+' · ventana de competición'),'LOCATION:'+icsEscape(e.place),'DESCRIPTION:'+icsEscape(e.text+'\nConsulta las jornadas oficiales antes de desplazarte.\n'+e.source),'URL:'+e.source,'END:VEVENT','END:VCALENDAR'];const blob=new Blob([lines.join('\r\n')+'\r\n'],{type:'text/calendar;charset=utf-8'});const url=URL.createObjectURL(blob);const link=document.createElement('a');link.href=url;link.download=e.id+'.ics';document.body.append(link);link.click();link.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);}));
+  const compass=degrees=>{if(!Number.isFinite(degrees))return '—';return ['N','NNE','NE','ENE','E','ESE','SE','SSE','S','SSO','SO','OSO','O','ONO','NO','NNO'][Math.round(degrees/22.5)%16];};
+  const display=(value,unit='')=>Number.isFinite(value)?new Intl.NumberFormat('es-ES',{maximumFractionDigits:1}).format(value)+(unit?' '+unit:''):'—';
+  if(byId('forecast-form')){
+    const select=byId('forecast-spot');if(params.has('spot'))select.value=params.get('spot');if(!select.value)select.selectedIndex=0;let controller;let sequence=0;
+    const load=async()=>{const spot=data.spots.find(s=>s.id===select.value);if(!spot)return;controller?.abort();controller=new AbortController();const requestController=controller;const current=++sequence;const state=byId('forecast-status');document.querySelector('.forecast-values').setAttribute('aria-busy','true');state.textContent='Consultando oleaje y viento para '+spot.name+'…';['wave-height','wave-period','wave-direction','wind-speed'].forEach(id=>byId(id).textContent='—');byId('wind-direction').textContent='Nudos · procedencia';byId('forecast-rows').innerHTML='<tr><td colspan="5">Consultando datos…</td></tr>';const timeout=setTimeout(()=>requestController.abort(),15000);const marine=new URL('https://marine-api.open-meteo.com/v1/marine');const weather=new URL('https://api.open-meteo.com/v1/forecast');const base={latitude:spot.lat,longitude:spot.lon,timezone:'Atlantic/Canary',timeformat:'unixtime',forecast_days:3};marine.search=new URLSearchParams({...base,current:'wave_height,wave_period,wave_direction',hourly:'wave_height,wave_period,wave_direction',cell_selection:'sea'});weather.search=new URLSearchParams({...base,current:'wind_speed_10m,wind_direction_10m',hourly:'wind_speed_10m',wind_speed_unit:'kn'});
+      const request=async url=>{const response=await fetch(url,{signal:requestController.signal});if(!response.ok)throw new Error('HTTP '+response.status);const value=await response.json();if(value.error)throw new Error(value.reason);return value;};
+      const results=await Promise.allSettled([request(marine),request(weather)]);clearTimeout(timeout);if(current!==sequence)return;const m=results[0].status==='fulfilled'?results[0].value:null,w=results[1].status==='fulfilled'?results[1].value:null;document.querySelector('.forecast-values').setAttribute('aria-busy','false');if(!m&&!w){state.textContent='No se pudo consultar la previsión. Comprueba la conexión y pulsa Actualizar para volver a intentarlo.';byId('forecast-rows').innerHTML='<tr><td colspan="5">Datos no disponibles.</td></tr>';return;}
+      byId('wave-height').textContent=display(m?.current?.wave_height,'m');byId('wave-period').textContent=display(m?.current?.wave_period,'s');byId('wave-direction').textContent=compass(m?.current?.wave_direction);byId('wind-speed').textContent=display(w?.current?.wind_speed_10m,'kn');byId('wind-direction').textContent=w?'Desde '+compass(w.current?.wind_direction_10m):'Viento no disponible';const stamp=m?.current?.time||w?.current?.time;state.textContent=spot.name+' · '+(stamp?new Intl.DateTimeFormat('es-ES',{timeZone:'Atlantic/Canary',day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'}).format(new Date(stamp*1000)):'Previsión actual')+' · '+(!m?'Oleaje no disponible':!w?'Viento no disponible':'Datos de modelo');
+      const times=m?.hourly?.time||w?.hourly?.time||[];const now=Math.floor(Date.now()/1000);const start=times.findIndex(t=>t>=now);const rows=byId('forecast-rows');rows.replaceChildren();const windByTime=new Map((w?.hourly?.time||[]).map((t,i)=>[t,w.hourly.wind_speed_10m?.[i]]));for(let i=Math.max(0,start);i<Math.min(times.length,Math.max(0,start)+24);i+=3){const tr=document.createElement('tr');const labels=[new Intl.DateTimeFormat('es-ES',{timeZone:'Atlantic/Canary',day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit'}).format(new Date(times[i]*1000)),display(m?.hourly?.wave_height?.[i]),display(m?.hourly?.wave_period?.[i]),compass(m?.hourly?.wave_direction?.[i]),display(windByTime.get(times[i]))];labels.forEach(value=>{const td=document.createElement('td');td.textContent=value;tr.append(td);});rows.append(tr);}if(!rows.children.length)rows.innerHTML='<tr><td colspan="5">No hay datos horarios disponibles.</td></tr>';
+    };
+    byId('forecast-form').addEventListener('submit',e=>{e.preventDefault();load();});select.addEventListener('change',load);load();
+  }
+  if(byId('contact-builder')){
+    const form=byId('contact-builder');if(params.has('tema')){const option=[...form.elements.topic.options].find(o=>o.value===params.get('tema'));if(option)form.elements.topic.value=option.value;}
+    form.addEventListener('submit',async e=>{e.preventDefault();if(!form.reportValidity())return;const message='Hola, Surf Islas Canarias. Soy '+form.elements.name.value.trim()+'.\n\nMe interesa: '+form.elements.topic.value+'.\n\n'+form.elements.message.value.trim();byId('contact-result').value=message;byId('message-result').hidden=false;try{if(!navigator.clipboard)throw new Error('Clipboard unavailable');await navigator.clipboard.writeText(message);byId('contact-status').textContent='Mensaje copiado. Ábrelo en Instagram y envíalo cuando quieras.';}catch{byId('contact-result').focus();byId('contact-result').select();byId('contact-status').textContent='Mensaje preparado. Selecciona el texto y cópialo para enviarlo por Instagram.';}});
+    byId('contact-fields').disabled=false;
+  }
+  if(byId('lightbox')){
+    const dialog=byId('lightbox');document.querySelectorAll('[data-lightbox]').forEach(button=>button.addEventListener('click',()=>{byId('lightbox-image').src=local(button.dataset.lightbox);byId('lightbox-image').alt=button.dataset.caption;byId('lightbox-caption').textContent=button.dataset.caption;dialog.showModal();document.body.style.overflow='hidden';}));dialog.querySelector('.dialog-close').addEventListener('click',()=>dialog.close());dialog.addEventListener('close',()=>{document.body.style.overflow='';});dialog.addEventListener('click',e=>{if(e.target===dialog){const r=dialog.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)dialog.close();}});
+  }
+})();

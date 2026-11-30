@@ -1,0 +1,30 @@
+name: Validación del portal
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Generar web
+        run: python scripts/build.py
+      - name: Validar rutas y contenido
+        run: python scripts/validate.py
+      - name: Validar JavaScript
+        run: |
+          node --check assets/js/app.js
+          node --check assets/js/content.js
+      - name: Comprobar archivos generados
+        run: |
+          git diff --exit-code
+          test -z "$(git status --porcelain)"
