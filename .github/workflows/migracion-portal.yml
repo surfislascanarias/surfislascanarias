@@ -15,12 +15,11 @@ jobs:
         run: |
           set -euo pipefail
           test "$(git branch --show-current)" = "migracion-portal-2026-11-30"
-          git show HEAD:.github/workflows/static.yml > "$RUNNER_TEMP/static.yml"
           git fetch --no-tags https://github.com/surfislascanarias/surf.git 4229b7a9a2b1cafbbde195d3df75906a5232eb13
           test "$(git rev-parse FETCH_HEAD)" = "4229b7a9a2b1cafbbde195d3df75906a5232eb13"
           git read-tree --reset -u FETCH_HEAD
-          mkdir -p .github/workflows
-          cp "$RUNNER_TEMP/static.yml" .github/workflows/static.yml
+          git restore --source=HEAD --staged --worktree -- .github
+          git diff --cached --exit-code -- .github
           git add -A
           python scripts/build.py
           python scripts/validate.py
