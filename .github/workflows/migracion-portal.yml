@@ -1,0 +1,33 @@
+name: Migración controlada del portal
+on:
+  push:
+    branches: [migracion-portal-2026-11-30]
+    paths: ['.github/workflows/migracion-portal.yml']
+permissions:
+  contents: write
+jobs:
+  migrate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Copiar versión auditada y conservar despliegue
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(git branch --show-current)" = "migracion-portal-2026-11-30"
+          git show HEAD:.github/workflows/static.yml > "$RUNNER_TEMP/static.yml"
+          git fetch --no-tags https://github.com/surfislascanarias/surf.git 4229b7a9a2b1cafbbde195d3df75906a5232eb13
+          test "$(git rev-parse FETCH_HEAD)" = "4229b7a9a2b1cafbbde195d3df75906a5232eb13"
+          git read-tree --reset -u FETCH_HEAD
+          mkdir -p .github/workflows
+          cp "$RUNNER_TEMP/static.yml" .github/workflows/static.yml
+          git add -A
+          python scripts/build.py
+          python scripts/validate.py
+          node --check assets/js/app.js
+          node --check assets/js/content.js
+          git diff --exit-code
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Migrar portal auditado y conservar despliegue de destino"
+          git push origin HEAD:refs/heads/migracion-portal-2026-11-30
