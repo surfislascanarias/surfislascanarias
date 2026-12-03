@@ -7,10 +7,23 @@
   const byId=id=>document.getElementById(id);
   const params=new URLSearchParams(location.search);
   const normalize=s=>String(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
-  const menu=document.querySelector('.menu-button'), nav=byId('site-menu');
-  const setMenu=open=>{nav.hidden=!open;menu.setAttribute('aria-expanded',String(open));menu.setAttribute('aria-label',open?'Cerrar menú':'Abrir menú');};
-  menu?.addEventListener('click',()=>setMenu(nav.hidden));
-  document.addEventListener('keydown',e=>{if(e.key==='Escape'&&nav&&!nav.hidden){setMenu(false);menu.focus();}});
+  const menu=document.querySelector('.menu-button'), nav=byId('site-menu'), header=menu?.closest('.site-header');
+  if(menu&&nav&&header){
+    const setMenu=open=>{
+      nav.hidden=!open;
+      menu.setAttribute('aria-expanded',String(open));
+      menu.setAttribute('aria-label',open?'Cerrar menú':'Abrir menú');
+      menu.querySelector('.menu-label').textContent=open?'Cerrar':'Menú';
+      menu.querySelector('.menu-symbol').textContent=open?'×':'☰';
+    };
+    setMenu(false);
+    header.classList.add('is-menu-ready');
+    menu.addEventListener('click',()=>setMenu(nav.hidden));
+    document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!nav.hidden){setMenu(false);menu.focus();}});
+    document.addEventListener('click',e=>{if(!nav.hidden&&!header.contains(e.target))setMenu(false);});
+    nav.addEventListener('click',e=>{if(e.target.closest('a'))setMenu(false);});
+    header.addEventListener('focusout',e=>{if(e.relatedTarget&&!header.contains(e.relatedTarget)&&!nav.hidden)setMenu(false);});
+  }
   document.querySelectorAll('.year').forEach(el=>el.textContent=new Date().getFullYear());
   const dateParts=new Intl.DateTimeFormat('en-GB',{timeZone:'Atlantic/Canary',year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(new Date());const dateNow=['year','month','day'].map(k=>dateParts.find(p=>p.type===k).value).join('-');
   document.querySelectorAll('.event-state').forEach(el=>{if(el.dataset.end&&dateNow>el.dataset.end)el.textContent='Edición finalizada';else if(el.dataset.start&&dateNow>=el.dataset.start)el.textContent='Dentro de la ventana anunciada';});
