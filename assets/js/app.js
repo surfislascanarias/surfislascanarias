@@ -75,3 +75,50 @@
     const dialog=byId('lightbox');document.querySelectorAll('[data-lightbox]').forEach(button=>button.addEventListener('click',()=>{byId('lightbox-image').src=local(button.dataset.lightbox);byId('lightbox-image').alt=button.dataset.caption;byId('lightbox-caption').textContent=button.dataset.caption;dialog.showModal();document.body.style.overflow='hidden';}));dialog.querySelector('.dialog-close').addEventListener('click',()=>dialog.close());dialog.addEventListener('close',()=>{document.body.style.overflow='';});dialog.addEventListener('click',e=>{if(e.target===dialog){const r=dialog.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)dialog.close();}});
   }
 })();
+
+/* Fotografías rotativas dentro de las tarjetas, no un carrusel de islas. */
+(() => {
+  const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+  document.querySelectorAll('[data-island-slideshow-group]').forEach(group => {
+    const controls = group.querySelector('.island-slideshow-controls');
+    const toggle = group.querySelector('.island-slideshow-toggle');
+    const cards = [...group.querySelectorAll('[data-island-slideshow]')].map((frame,i) => ({
+      frame, slides:[...frame.querySelectorAll('.island-slide')], current:0,
+      due:performance.now()+5000+i*550, visible:false
+    }));
+    let paused = reduced.matches;
+    const update = () => {
+      toggle.textContent=paused?'Reproducir fotos':'Pausar fotos';
+      toggle.setAttribute('aria-pressed',String(paused));
+    };
+    const reset = () => cards.forEach((card,i)=>{card.due=performance.now()+5000+i*550;});
+    if ('IntersectionObserver' in window) {
+      const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{
+        const card=cards.find(c=>c.frame===entry.target);
+        if(card){card.visible=entry.isIntersecting;card.due=performance.now()+5000+cards.indexOf(card)*550;}
+      }),{threshold:.15});
+      cards.forEach(card=>observer.observe(card.frame));
+    } else cards.forEach(card=>{card.visible=true;});
+    const tick = () => {
+      if(paused||document.hidden)return;
+      const now=performance.now();
+      cards.forEach(card=>{
+        if(!card.visible||now<card.due)return;
+        card.due=now+5000;
+        if(card.frame.closest('a').matches(':focus-within,:hover'))return;
+        const next=(card.current+1)%card.slides.length;
+        const image=card.slides[next];
+        if(!image.complete||!image.naturalWidth)return;
+        card.slides[card.current].classList.remove('is-active');
+        image.classList.add('is-active');
+        card.current=next;
+      });
+    };
+    controls.hidden=false;
+    toggle.addEventListener('click',()=>{paused=!paused;reset();update();});
+    reduced.addEventListener('change',()=>{if(reduced.matches)paused=true;reset();update();});
+    document.addEventListener('visibilitychange',reset);
+    update();
+    setInterval(tick,250);
+  });
+})();

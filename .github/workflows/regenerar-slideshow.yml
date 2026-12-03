@@ -1,0 +1,46 @@
+name: Regenerar slideshow de islas
+on:
+  push:
+    branches: [mejora-02-slideshow-islas]
+    paths: ['.github/workflows/regenerar-slideshow.yml']
+permissions:
+  contents: write
+jobs:
+  regenerate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Recuperar fotografías del archivo y generar
+        shell: bash
+        run: |
+          set -euo pipefail
+          git fetch --no-tags origin refs/heads/respaldo-web-2026-11-30
+          mkdir -p assets/img/slides
+          git show FETCH_HEAD:assets/img/gc3.jfif > assets/img/slides/gran-canaria-2.jpg
+          git show FETCH_HEAD:assets/img/gc5.jfif > assets/img/slides/gran-canaria-3.jpg
+          git show FETCH_HEAD:assets/img/tnf3.jfif > assets/img/slides/tenerife-2.jpg
+          git show FETCH_HEAD:assets/img/tnf5.jfif > assets/img/slides/tenerife-3.jpg
+          git show FETCH_HEAD:assets/img/lzn3.jfif > assets/img/slides/lanzarote-2.jpg
+          git show FETCH_HEAD:assets/img/lzn5.jfif > assets/img/slides/lanzarote-3.jpg
+          git show FETCH_HEAD:assets/img/ftv3.jfif > assets/img/slides/fuerteventura-2.jpg
+          git show FETCH_HEAD:assets/img/ftv5.jfif > assets/img/slides/fuerteventura-3.jpg
+          git show FETCH_HEAD:assets/img/lp3.jfif > assets/img/slides/la-palma-2.jpg
+          git show FETCH_HEAD:assets/img/lp5.jfif > assets/img/slides/la-palma-3.jpg
+          git show FETCH_HEAD:assets/img/lgo3.jfif > assets/img/slides/la-gomera-2.jpg
+          git show FETCH_HEAD:assets/img/lgo5.jfif > assets/img/slides/la-gomera-3.jpg
+          git show FETCH_HEAD:assets/img/eh3.jfif > assets/img/slides/el-hierro-2.jpg
+          git show FETCH_HEAD:assets/img/eh6.jfif > assets/img/slides/el-hierro-3.jpg
+          git show FETCH_HEAD:assets/img/lgr4.jfif > assets/img/slides/la-graciosa-2.jpg
+          git show FETCH_HEAD:assets/img/lgr14.jfif > assets/img/slides/la-graciosa-3.jpg
+          python -c "from pathlib import Path; files=list(Path('assets/img/slides').glob('*.jpg')); assert len(files)==16; assert all(p.read_bytes().startswith(bytes.fromhex('ffd8')) for p in files); print('16 fotografías JPEG verificadas',sum(p.stat().st_size for p in files),'bytes')"
+          python scripts/build.py
+          python scripts/validate.py
+          node --check assets/js/app.js
+          node --check assets/js/content.js
+          python -c "from pathlib import Path; s=[Path(p).read_text() for p in ('index.html','islas.html')]; assert all(t.count('data-island-slideshow>')==8 and t.count('class=\"island-slide')==24 for t in s); print('8 tarjetas y 24 imágenes por página')"
+          git add -A
+          git diff --cached --exit-code -- .github
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Recuperar fotografías y regenerar slideshow de las ocho islas"
+          git push origin HEAD:refs/heads/mejora-02-slideshow-islas
