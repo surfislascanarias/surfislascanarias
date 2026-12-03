@@ -41,3 +41,15 @@ h1,h2,h3{overflow-wrap:break-word}.hero{height:auto;min-height:640px;max-height:
 @media(max-width:1100px){.site-header .desktop-nav{display:none}.site-header .menu-button{margin-left:auto}}
 @media(max-width:700px){.site-header .header-inner{min-height:74px;padding-block:10px}.site-header .site-menu{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 14px;padding-block:18px 25px}.site-header .menu-group a{font-size:.88rem;padding-inline:6px}.site-header:not(.is-menu-ready){position:relative}}
 @media(max-width:340px){.site-header .site-menu{grid-template-columns:1fr}}
+
+/* Slideshow dentro de cada tarjeta: las ocho islas permanecen fijas. */
+.island-photo{display:block;position:relative;overflow:hidden;background:var(--mist)}
+.island-card .island-photo .island-slide{transition:opacity .85s ease;opacity:0}
+.island-card .island-photo .island-slide:first-child{position:relative}
+.island-card .island-photo .island-slide:not(:first-child){position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.island-card .island-photo .island-slide.is-active{opacity:1;z-index:1}
+.island-card:hover .island-photo .island-slide{transform:none}
+.island-slideshow-controls{display:flex;justify-content:flex-end;margin-bottom:12px}
+.island-slideshow-toggle{border:1px solid var(--line);border-radius:4px;padding:8px 14px;min-height:44px;background:white;color:var(--navy);font-size:.83rem;font-weight:700}
+.island-slideshow-toggle:hover{border-color:var(--navy);background:var(--mist)}
+@media(prefers-reduced-motion:reduce){.island-card .island-photo .island-slide{transition:none}}
