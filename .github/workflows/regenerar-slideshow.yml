@@ -37,7 +37,7 @@ jobs:
           python scripts/validate.py
           node --check assets/js/app.js
           node --check assets/js/content.js
-          python -c "from pathlib import Path; s=[Path(p).read_text() for p in ('index.html','islas.html')]; assert all(t.count('data-island-slideshow>')==8 and t.count('class=\"island-slide')==24 for t in s); print('8 tarjetas y 24 imágenes por página')"
+          python -c "from pathlib import Path; s=[Path(p).read_text() for p in ('index.html','islas.html')]; assert all(t.count('data-island-slideshow>')==8 and t.count('class=\"island-slide\"')+t.count('class=\"island-slide is-active\"')==24 for t in s); print('8 tarjetas y 24 imágenes por página')"
           git add -A
           git diff --cached --exit-code -- .github
           git config user.name "github-actions[bot]"
