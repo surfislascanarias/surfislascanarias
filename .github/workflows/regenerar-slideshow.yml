@@ -32,7 +32,20 @@ jobs:
           git show FETCH_HEAD:assets/img/eh6.jfif > assets/img/slides/el-hierro-3.jpg
           git show FETCH_HEAD:assets/img/lgr4.jfif > assets/img/slides/la-graciosa-2.jpg
           git show FETCH_HEAD:assets/img/lgr14.jfif > assets/img/slides/la-graciosa-3.jpg
-          python -c "from pathlib import Path; files=list(Path('assets/img/slides').glob('*.jpg')); assert len(files)==16; assert all(p.read_bytes().startswith(bytes.fromhex('ffd8')) for p in files); print('16 fotografías JPEG verificadas',sum(p.stat().st_size for p in files),'bytes')"
+          python -m pip show Pillow >/dev/null 2>&1 || python -m pip install Pillow
+          python - <<'PY'
+          from pathlib import Path
+          from PIL import Image, ImageOps
+          files=list(Path('assets/img/slides').glob('*.jpg'))
+          assert len(files)==16
+          for p in files:
+              with Image.open(p) as source:
+                  im=ImageOps.exif_transpose(source).convert('RGB')
+                  im.thumbnail((1000,700))
+                  print(p.name, source.format, im.size)
+              im.save(p, 'JPEG', quality=85, optimize=True)
+          print('16 fotografías normalizadas',sum(p.stat().st_size for p in files),'bytes')
+          PY
           python scripts/build.py
           python scripts/validate.py
           node --check assets/js/app.js
