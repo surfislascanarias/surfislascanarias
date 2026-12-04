@@ -5,8 +5,10 @@ from html import escape as esc
 from datetime import date
 import json
 from hashlib import sha256
+from urllib.parse import quote_plus
 ROOT=Path(__file__).resolve().parents[1]
 D=json.loads((ROOT/'data/content.json').read_text())
+GUIDES=json.loads((ROOT/'data/island-guides.json').read_text(encoding='utf-8'))
 B=D['brand']; ISLANDS={x['id']:x for x in D['islands']}; SPORTS={x['id']:x for x in D['sports']}
 (ROOT/'assets/js/content.js').write_text('window.SIC_DATA='+json.dumps(D,ensure_ascii=False)+';\n')
 NAV=[('index.html','Inicio'),('islas.html','Islas'),('spots.html','Spots'),('modalidades.html','Modalidades'),('prevision.html','Previsión'),('eventos.html','Eventos'),('blog.html','Noticias'),('multimedia.html','Multimedia')]
@@ -27,6 +29,25 @@ def island_card(i):
 def island_grid():
     controls='<div class="island-slideshow-controls" hidden><button type="button" class="island-slideshow-toggle" aria-pressed="false">Pausar fotos</button></div>'
     return '<div class="island-slideshow-group" data-island-slideshow-group>'+controls+'<div class="island-grid all-islands">'+''.join(island_card(i) for i in D['islands'])+'</div></div>'
+def destination_guide(i):
+    g=GUIDES[i['id']]
+    categories=[('Costa','Costa y playas'),('Naturaleza','Naturaleza y paisajes'),('Cultura','Cultura y pueblos')]
+    groups=[]
+    for category,label in categories:
+        cards=[]
+        for name,kind,desc in g['places']:
+            if kind!=category:continue
+            query=quote_plus(name+', '+i['name']+', Canarias, España')
+            url='https://www.google.com/maps/search/?api=1&query='+query
+            cards.append(f'<article class="destination-card"><span class="destination-kind">{esc(category)}</span><h3>{esc(name)}</h3><p>{esc(desc)}</p><a class="underlink" href="{esc(url)}" target="_blank" rel="noopener noreferrer">Localizar en el mapa <span aria-hidden="true">↗</span></a></article>')
+        groups.append(f'<div class="destination-category"><h3>{label}</h3><div class="destination-grid">{"".join(cards)}</div></div>')
+    photos=[i['image']]+[f'slides/{i["id"]}-{n}.jpg' for n in range(2,7)]
+    gallery=''.join(f'<figure><a href="assets/img/{esc(name)}" target="_blank" rel="noopener"><img src="assets/img/{esc(name)}" alt="Vista de {esc(i["name"])} · archivo fotográfico {n+1}" loading="lazy" decoding="async"></a></figure>' for n,name in enumerate(photos))
+    return f'''<section class="section container destination-intro"><p class="eyebrow">GUÍA DE DESTINO · {esc(i["name"].upper())}</p><h2>Descubre la isla.</h2><p class="lead">{esc(g["intro"])}</p><nav class="destination-jump" aria-label="Explorar la guía de la isla"><a href="#imprescindibles">Imprescindibles</a><a href="#mar-y-deporte">Mar y deporte</a><a href="#galeria-isla">Galería</a><a href="#planifica">Planifica tu visita</a></nav></section>
+<section class="section section-pale" id="imprescindibles"><div class="container">{heading("QUÉ VER","Lugares emblemáticos.")}<p class="destination-lead">Una selección de rincones para descubrir el carácter de {esc(i["name"])}. Abre cada ubicación para situarla en el mapa.</p>{"".join(groups)}</div></section>
+<section class="section container" id="galeria-isla">{heading("EN IMÁGENES","La isla, en seis miradas.")}<div class="destination-gallery">{gallery}</div><p class="micro destination-caption">Fotografías del archivo de la isla. No identifican necesariamente los lugares concretos de la selección anterior.</p></section>
+<section class="section section-pale" id="planifica"><div class="container">{heading("ANTES DE SALIR","Disfruta con responsabilidad.")}<div class="destination-planning"><article class="info-panel"><h3>Planifica tu visita</h3><p>{esc(g["tip"])}</p>{source("https://www.holaislascanarias.com/","Turismo oficial de Canarias")}</article><article class="info-panel"><h3>Sabores locales</h3><p>{esc(g["food"])}</p>{source("https://www.holaislascanarias.com/directorio-de-servicios/","Directorio turístico oficial")}</article></div><p class="micro destination-caption">Selección editorial de Surf Islas Canarias inspirada en la guía de Viajeros Callejeros «27 lugares que ver en las Islas Canarias imprescindibles» y en Turismo de Canarias. Consulta las fuentes oficiales para permisos, accesos y restricciones vigentes.</p></div></section>'''
+
 def spot_card(s):
     return f'<article class="spot-card" data-island="{s["island"]}" data-sports="{" ".join(s["sports"])}" data-level="{s["group"]}" data-name="{esc(s["name"].lower())}"><div class="card-meta"><span>{ISLANDS[s["island"]]["name"]}</span><span>{s["bottom"]}</span></div><h3><a href="spots/{s["id"]}.html">{s["name"]}</a></h3><p>{s["text"]}</p><div class="tag-row">'+''.join(f'<span class="tag">{SPORTS[x]["name"]}</span>' for x in s['sports'])+f'</div><p class="level">{s["level"]}</p><div class="card-actions"><a class="underlink" href="spots/{s["id"]}.html">Ver ficha</a><button class="map-link" data-map-spot="{s["id"]}">Ver en mapa</button></div></article>'
 def event_card(e):
@@ -83,11 +104,11 @@ page('index.html','Inicio',home,'La comunidad de Surf Islas Canarias: descubre i
 page('islas.html','Las ocho islas',intro('DESCUBRE EL ARCHIPIÉLAGO','Ocho islas.<br>Un mismo océano.','Cada isla tiene su ritmo, su costa y su forma de acercarse al Atlántico.')+f'<section class="section container">{island_grid()}</section>','Guía de las ocho Islas Canarias y su relación con el surf, los deportes náuticos y el territorio.','islas.html')
 for i in D['islands']:
     spots=[s for s in D['spots'] if s['island']==i['id']]
-    body=f'<section class="island-hero"><img src="assets/img/{i["image"]}" alt="Paisaje de {i["name"]}"><div class="container"><p class="eyebrow">ISLAS CANARIAS</p><h1>{i["name"]}</h1><p>{i["title"]}</p></div></section><section class="section container"><div class="island-intro"><h2>Conoce su costa.</h2><p>{i["text"]}</p></div>'+ (f'<div class="spot-grid">{"".join(spot_card(s) for s in spots)}</div>' if spots else '<div class="info-panel"><h3>Explora con información local.</h3><p>Esta guía todavía no incluye fichas verificadas de spots en esta isla. Consulta los servicios deportivos y la información turística local para planificar tu actividad.</p>'+source('https://www.holaislascanarias.com/','Información turística oficial')+'</div>')+f'<div class="actions island-bottom">{button("spots.html?isla="+i["id"],"Ver el directorio","outline")}{button("islas.html","Volver a las islas","text-button")}</div></section>'
-    page(f'islas/{i["id"]}.html',i['name'],body,i['text'],'islas.html')
+    body=f'<section class="island-hero"><img src="assets/img/{i["image"]}" alt="Paisaje de {i["name"]}"><div class="container"><p class="eyebrow">ISLAS CANARIAS</p><h1>{i["name"]}</h1><p>{i["title"]}</p></div></section>'+destination_guide(i)+f'<section class="section container" id="mar-y-deporte"><div class="island-intro"><div><p class="eyebrow">MAR Y DEPORTE</p><h2>Vive el Atlántico.</h2></div><div><p>{i["text"]}</p><p class="destination-sea">{esc(GUIDES[i["id"]]["sea"])}</p><a class="underlink" href="prevision.html">Consultar previsión marítima</a></div></div>'+ (f'<div class="spot-grid">{"".join(spot_card(s) for s in spots)}</div>' if spots else '<div class="info-panel"><h3>Explora con información local.</h3><p>Esta guía todavía no incluye fichas verificadas de spots en esta isla. Consulta los servicios deportivos y la información turística local para planificar tu actividad.</p>'+source('https://www.holaislascanarias.com/','Información turística oficial')+'</div>')+f'<div class="actions island-bottom">{button("spots.html?isla="+i["id"],"Ver el directorio","outline")}{button("islas.html","Volver a las islas","text-button")}</div></section>'
+    page(f'islas/{i["id"]}.html',i['name'],body,GUIDES[i['id']]['intro'],'islas.html')
     legacy_name=i['legacy']
     if legacy_name!=i['id']:
-        page(f'islas/{legacy_name}.html',i['name'],body,i['text'],'islas.html')
+        page(f'islas/{legacy_name}.html',i['name'],body,GUIDES[i['id']]['intro'],'islas.html')
 
 filters=f'''<form id="spot-filters" class="filter-bar" aria-label="Filtrar spots"><label>Buscar spot<input type="search" id="spot-search" placeholder="Famara, El Confital…"></label><label>Isla<select id="spot-island"><option value="">Todas las islas</option>{select_options(D['islands'])}</select></label><label>Modalidad<select id="spot-sport"><option value="">Todas</option>{select_options(D['sports'])}</select></label><label>Nivel orientativo<select id="spot-level"><option value="">Todos</option><option value="iniciacion">Iniciación acompañada</option><option value="intermedio">Intermedio</option><option value="experto">Experto</option></select></label><button type="reset" class="button outline">Limpiar</button></form>'''
 body=intro('DIRECTORIO DE SPOTS','Encuentra tu próximo entorno.','Busca por isla, modalidad y nivel. La selección del spot también depende de las condiciones del día.')+f'<section class="section container">{filters}<p id="spot-count" class="result-count" aria-live="polite">13 spots en la guía</p><div class="spot-grid" id="spot-results">{"".join(spot_card(s) for s in D["spots"])}</div><div id="spot-empty" class="info-panel" hidden><h2>No hay fichas con esos filtros.</h2><p>Prueba otra isla o modalidad. La guía irá creciendo con información contrastada.</p></div>{map_block()}<p class="editorial-note">Los niveles son orientativos y no garantizan condiciones aptas. Si empiezas, aprende con una escuela y sigue las indicaciones locales.</p></section>'

@@ -1,0 +1,306 @@
+{
+  "gran-canaria": {
+    "intro": "Entre las olas urbanas de Las Palmas y los barrancos del interior, la isla permite combinar una jornada de surf con cultura, montaña y costa.",
+    "sea": "El Confital, Las Canteras, Gáldar y Pozo Izquierdo conectan con la cultura del surf, el bodyboard y el windsurf. Elige la zona según experiencia y condiciones.",
+    "tip": "En las dunas y la cumbre, sigue los recorridos habilitados y comprueba si necesitas reserva de acceso.",
+    "food": "Papas arrugadas con mojo, queso y productos de las medianías.",
+    "places": [
+      [
+        "Las Canteras",
+        "Costa",
+        "Una playa urbana con paseo marítimo y distintos ambientes de mar."
+      ],
+      [
+        "Dunas de Maspalomas",
+        "Naturaleza",
+        "Un paisaje de arena junto al océano, protegido por su valor ecológico."
+      ],
+      [
+        "Puerto de Mogán",
+        "Costa",
+        "Puerto marinero, canales y calles junto al agua."
+      ],
+      [
+        "Roque Nublo",
+        "Naturaleza",
+        "Un símbolo de la cumbre volcánica y sus panorámicas."
+      ],
+      [
+        "Vegueta",
+        "Cultura",
+        "Casco histórico de Las Palmas de Gran Canaria, con plazas y patrimonio arquitectónico."
+      ],
+      [
+        "Arucas",
+        "Cultura",
+        "Calles tradicionales y la iglesia de San Juan Bautista, de piedra local."
+      ]
+    ]
+  },
+  "tenerife": {
+    "intro": "Desde las cumbres volcánicas hasta la costa de Anaga y el sur ventoso, Tenerife reúne paisajes muy distintos en una sola isla.",
+    "sea": "El Médano es una referencia del viento; Las Américas y El Socorro forman parte del directorio de olas. Consulta el parte y el nivel de cada spot.",
+    "tip": "Antes de acceder al Teide o a senderos regulados, consulta permisos, equipamiento y avisos oficiales.",
+    "food": "Papas con mojo, gofio y cocina tradicional de los guachinches.",
+    "places": [
+      [
+        "Parque Nacional del Teide",
+        "Naturaleza",
+        "El gran paisaje volcánico de las Cañadas y la montaña emblemática de Tenerife."
+      ],
+      [
+        "Parque Rural de Anaga",
+        "Naturaleza",
+        "Laurisilva, barrancos y miradores sobre el litoral."
+      ],
+      [
+        "San Cristóbal de La Laguna",
+        "Cultura",
+        "Conjunto histórico reconocido por la UNESCO."
+      ],
+      [
+        "Garachico",
+        "Cultura",
+        "Villa costera con arquitectura histórica y piscinas naturales volcánicas."
+      ],
+      [
+        "El Médano",
+        "Costa",
+        "Costa abierta al viento y punto de encuentro de deportes náuticos."
+      ],
+      [
+        "Playa de Las Teresitas",
+        "Costa",
+        "Una amplia playa junto a San Andrés, con vistas al macizo de Anaga."
+      ]
+    ]
+  },
+  "lanzarote": {
+    "intro": "Lava, arquitectura integrada en el paisaje y una costa de fuertes contrastes definen Lanzarote. Es una isla para conocer desde el mar y desde tierra.",
+    "sea": "Famara, San Juan y La Santa son referencias de olas de la guía. Consulta las condiciones antes de entrar al agua y respeta a la comunidad local.",
+    "tip": "En Timanfaya y los espacios volcánicos protegidos utiliza exclusivamente los accesos y visitas autorizados.",
+    "food": "Pescado local, quesos de cabra y vinos de La Geria.",
+    "places": [
+      [
+        "Playa de Famara",
+        "Costa",
+        "Extensa costa arenosa al pie del risco, expuesta al oleaje atlántico."
+      ],
+      [
+        "Parque Nacional de Timanfaya",
+        "Naturaleza",
+        "Campos de lava y paisajes volcánicos que se conocen mediante recorridos autorizados."
+      ],
+      [
+        "La Geria",
+        "Naturaleza",
+        "Paisaje agrícola volcánico en el que se cultiva la vid."
+      ],
+      [
+        "Jameos del Agua",
+        "Cultura",
+        "Espacio donde el tubo volcánico dialoga con la obra de César Manrique."
+      ],
+      [
+        "Cueva de los Verdes",
+        "Cultura",
+        "Tramo visitable del sistema volcánico del norte de la isla."
+      ],
+      [
+        "Playas de Papagayo",
+        "Costa",
+        "Calas de arena y paisaje árido en el entorno de Los Ajaches."
+      ]
+    ]
+  },
+  "fuerteventura": {
+    "intro": "Arena, montañas áridas y horizonte abierto: Fuerteventura ofrece una relación singular con el Atlántico, marcada también por el viento.",
+    "sea": "Corralejo, El Cotillo y Sotavento conectan con surf, windsurf y kitesurf. Distingue las playas de visita de las zonas aptas para cada práctica.",
+    "tip": "Cofete es una costa expuesta y remota: disfruta del paisaje sin entrar al mar con oleaje o corrientes. Consulta restricciones para visitar Lobos.",
+    "food": "Queso majorero, pescado y productos de la ganadería local.",
+    "places": [
+      [
+        "Playa de Cofete",
+        "Costa",
+        "Playa abierta de Jandía, rodeada por un paisaje montañoso y salvaje."
+      ],
+      [
+        "Dunas de Corralejo",
+        "Naturaleza",
+        "Sistema dunar protegido frente al océano y al islote de Lobos."
+      ],
+      [
+        "Islote de Lobos",
+        "Naturaleza",
+        "Espacio volcánico protegido accesible por mar desde Corralejo."
+      ],
+      [
+        "Betancuria",
+        "Cultura",
+        "Villa histórica del interior majorero, rodeada de montañas."
+      ],
+      [
+        "El Cotillo",
+        "Costa",
+        "Pueblo marinero con calas y sectores de costa abierta."
+      ],
+      [
+        "Calderón Hondo",
+        "Naturaleza",
+        "Volcán del norte de la isla con senderos y panorámicas del paisaje árido."
+      ]
+    ]
+  },
+  "la-palma": {
+    "intro": "Bosques, volcanes, cielos oscuros y costa de origen volcánico hacen de La Palma un destino que combina naturaleza y tradición marinera.",
+    "sea": "La costa de Tazacorte y otros enclaves permiten conocer el entorno marítimo. La guía aún no contiene spots de esta isla verificados; consulta profesionales locales.",
+    "tip": "Verifica el estado de senderos y accesos en zonas afectadas por actividad volcánica antes de desplazarte.",
+    "food": "Quesos palmeros, almendras y pescado de temporada.",
+    "places": [
+      [
+        "Caldera de Taburiente",
+        "Naturaleza",
+        "Gran depresión montañosa con barrancos, pinares y rutas señalizadas."
+      ],
+      [
+        "Roque de los Muchachos",
+        "Naturaleza",
+        "Cumbre de la isla y enclave de referencia para la astronomía."
+      ],
+      [
+        "Santa Cruz de La Palma",
+        "Cultura",
+        "Balcones de madera y patrimonio histórico de la capital insular."
+      ],
+      [
+        "Salinas y Faro de Fuencaliente",
+        "Costa",
+        "Paisaje de sal, lava y océano en el extremo sur."
+      ],
+      [
+        "Puerto de Tazacorte",
+        "Costa",
+        "Pueblo costero junto a una playa de arena oscura."
+      ],
+      [
+        "Bosque de Los Tilos",
+        "Naturaleza",
+        "Laurisilva y barrancos húmedos en el nordeste de la isla."
+      ]
+    ]
+  },
+  "la-gomera": {
+    "intro": "Barrancos profundos, bosques húmedos y pueblos marítimos dibujan un territorio que invita a combinar naturaleza y cultura local.",
+    "sea": "Valle Gran Rey y Playa Santiago permiten acercarse a la vida marinera. Para actividades náuticas, consulta operadores locales y condiciones; no disponemos aún de fichas de spots verificadas.",
+    "tip": "En Garajonay y los barrancos sigue los senderos habilitados y consulta avisos de acceso y meteorología.",
+    "food": "Almogrote, miel de palma de origen autorizado y platos tradicionales.",
+    "places": [
+      [
+        "Parque Nacional de Garajonay",
+        "Naturaleza",
+        "Bosque de laurisilva protegido y Patrimonio Mundial."
+      ],
+      [
+        "Bosque de El Cedro",
+        "Naturaleza",
+        "Entorno húmedo de senderos y vegetación del parque nacional."
+      ],
+      [
+        "San Sebastián de La Gomera",
+        "Cultura",
+        "Capital portuaria con patrimonio histórico y el Torreón del Conde."
+      ],
+      [
+        "Valle Gran Rey",
+        "Costa",
+        "Barranco que desemboca en núcleos costeros y playas."
+      ],
+      [
+        "Agulo",
+        "Cultura",
+        "Pueblo del norte con arquitectura tradicional y vistas al entorno."
+      ],
+      [
+        "Playa Santiago",
+        "Costa",
+        "Localidad marinera del sur de la isla."
+      ]
+    ]
+  },
+  "el-hierro": {
+    "intro": "Acantilados, fondos volcánicos y pueblos pequeños hacen de El Hierro un destino para explorar con especial atención a su entorno natural.",
+    "sea": "La Restinga y el Mar de las Calmas destacan por la cultura del buceo. Consulta centros autorizados y restricciones de la reserva marina antes de practicar actividades.",
+    "tip": "El oleaje en piscinas y costas volcánicas puede cambiar rápidamente; respeta cierres, señalización y avisos.",
+    "food": "Quesadillas herreñas, quesos y productos del mar.",
+    "places": [
+      [
+        "El Sabinar",
+        "Naturaleza",
+        "Sabinas modeladas por el viento en el paisaje de La Dehesa."
+      ],
+      [
+        "Faro de Orchilla",
+        "Costa",
+        "Faro junto a la costa volcánica occidental, ligado a la historia de la navegación."
+      ],
+      [
+        "Árbol Garoé",
+        "Cultura",
+        "Lugar asociado a la memoria bimbache y la captación tradicional de agua."
+      ],
+      [
+        "La Restinga",
+        "Costa",
+        "Puerto marinero y referencia del buceo en el sur de la isla."
+      ],
+      [
+        "Charco Azul",
+        "Costa",
+        "Enclave de piscinas naturales entre formaciones de lava."
+      ],
+      [
+        "Mirador de La Peña",
+        "Naturaleza",
+        "Panorámica sobre el valle de El Golfo."
+      ]
+    ]
+  },
+  "la-graciosa": {
+    "intro": "Senderos arenosos, pequeñas localidades y el paisaje del archipiélago Chinijo conforman una isla estrechamente vinculada al mar.",
+    "sea": "Las actividades náuticas deben adaptarse a las zonas permitidas de la reserva marina. Consulta operadores autorizados y condiciones; la guía no incluye aún spots verificados.",
+    "tip": "No te bañes en Las Conchas por sus corrientes y oleaje. Respeta las pistas habilitadas y las normas del espacio protegido.",
+    "food": "Cocina marinera y pescado de temporada en Caleta de Sebo.",
+    "places": [
+      [
+        "Caleta de Sebo",
+        "Cultura",
+        "Localidad portuaria de calles de arena y tradición pesquera."
+      ],
+      [
+        "Playa de Las Conchas",
+        "Costa",
+        "Playa abierta con vistas a los islotes; no recomendada para el baño."
+      ],
+      [
+        "Playa de La Francesa",
+        "Costa",
+        "Ensenada del sur con vistas al risco de Famara."
+      ],
+      [
+        "Montaña Amarilla y La Cocina",
+        "Naturaleza",
+        "Relieve volcánico de tonos ocres junto a una pequeña cala."
+      ],
+      [
+        "Pedro Barba",
+        "Cultura",
+        "Pequeño núcleo de viviendas junto al litoral oriental."
+      ],
+      [
+        "Montaña Bermeja",
+        "Naturaleza",
+        "Relieve volcánico junto a la costa de Las Conchas."
+      ]
+    ]
+  }
+}

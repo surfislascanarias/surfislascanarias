@@ -53,3 +53,25 @@ h1,h2,h3{overflow-wrap:break-word}.hero{height:auto;min-height:640px;max-height:
 .island-slideshow-toggle{border:1px solid var(--line);border-radius:4px;padding:8px 14px;min-height:44px;background:white;color:var(--navy);font-size:.83rem;font-weight:700}
 .island-slideshow-toggle:hover{border-color:var(--navy);background:var(--mist)}
 @media(prefers-reduced-motion:reduce){.island-card .island-photo .island-slide{transition:none}}
+
+/* Guías editoriales de destino — independiente de las tarjetas de portada. */
+.destination-intro h2{margin:12px 0 18px}.destination-intro .eyebrow{color:var(--ocean)}
+.destination-jump{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.destination-jump a{border:1px solid var(--line);border-radius:4px;padding:12px 18px;font-size:.9rem;font-weight:700;background:white}
+.destination-jump a:hover{background:var(--navy);color:white}
+.destination-lead{color:var(--muted);margin:0 0 30px}
+.destination-category{margin-top:32px}.destination-category>h3{font-size:1.55rem;margin-bottom:16px}
+.destination-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.destination-card{background:white;border:1px solid var(--line);border-top:3px solid var(--ocean);border-radius:4px;padding:24px;min-width:0;display:flex;flex-direction:column;align-items:flex-start;gap:14px}
+.destination-kind{color:var(--ocean);font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;font-weight:800}
+.destination-card h3{font-size:1.45rem;line-height:1.15;letter-spacing:-.03em}.destination-card p{color:var(--muted);font-size:.95rem;flex:1}
+.destination-card .underlink{margin-top:8px}
+.destination-gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.destination-gallery figure{margin:0;overflow:hidden;border-radius:4px;background:var(--mist)}
+.destination-gallery img{width:100%;aspect-ratio:3/2;object-fit:cover}
+.destination-gallery a:focus-visible{outline-offset:-4px}
+.destination-planning{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.destination-caption{margin-top:18px;max-width:90ch}.destination-sea{margin:18px 0}
+#imprescindibles,#galeria-isla,#planifica,#mar-y-deporte{scroll-margin-top:100px}
+@media(max-width:850px){.destination-grid,.destination-gallery{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:550px){.destination-grid,.destination-planning{grid-template-columns:1fr}.destination-gallery{gap:8px}.destination-card{padding:20px}.destination-jump{gap:8px}.destination-jump a{padding:10px 12px}.destination-gallery img{aspect-ratio:4/3}}
