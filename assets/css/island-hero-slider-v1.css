@@ -1,0 +1,11 @@
+/* Cabeceras de isla: las mismas seis fotos de la cuadrícula, sin mover el contenido. */
+.island-hero-editorial .island-hero-photos{position:absolute;inset:0;overflow:hidden;z-index:-2;pointer-events:none}
+.island-hero-editorial .island-hero-slide{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;opacity:0;transition:opacity 1s ease}
+.island-hero-editorial .island-hero-slide.is-active{opacity:1}
+.island-hero-editorial .island-hero-controls{position:absolute;right:max(24px,calc((100% - 1280px)/2));bottom:24px;z-index:2;display:flex;align-items:center;gap:8px;color:white}
+.island-hero-controls button{min-width:44px;min-height:44px;padding:8px 13px;border:1px solid #ffffff99;border-radius:4px;background:#082d43b8;color:white;font-size:.88rem;font-weight:700;line-height:1.2}
+.island-hero-controls button[data-hero-prev],.island-hero-controls button[data-hero-next]{font-size:1.65rem;line-height:1}
+.island-hero-controls button:hover{background:white;color:var(--navy)}
+.island-hero-count{font-size:.85rem;font-weight:700;min-width:40px;text-align:center;text-shadow:0 1px 5px #000}
+@media(max-width:800px){.island-hero-editorial>.container{padding-bottom:100px}.island-hero-editorial .island-hero-controls{right:24px;bottom:20px}}
+@media(prefers-reduced-motion:reduce){.island-hero-editorial .island-hero-slide{transition:none}}
