@@ -1,0 +1,46 @@
+name: Regenerar islas y mejorar fotografías
+on:
+  push:
+    branches: [mejora-10-islas-calidad]
+    paths: ['.github/workflows/mejorar-islas.yml']
+permissions:
+  contents: write
+jobs:
+  regenerate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Recuperar originales, comprobar licencias y regenerar
+        run: |
+          set -euo pipefail
+          git fetch --no-tags origin refs/heads/respaldo-web-2026-11-30
+          python -m pip show Pillow >/dev/null 2>&1 || python -m pip install Pillow
+          python scripts/import-island-photos.py
+          python scripts/build.py
+          python scripts/validate.py
+          node --check assets/js/app.js
+          node --check assets/js/island-hero-slider-v1.js
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          from PIL import Image
+          d=json.loads(Path('data/island-photos.json').read_text())
+          assert len(d)==8
+          for island,photos in d.items():
+              assert len(photos)==6
+              for p in photos:
+                  with Image.open(Path('assets/img')/p['path']) as im:
+                      assert im.size==(p['width'],p['height'])
+                      im.verify()
+              html=Path('islas/'+island+'.html').read_text()
+              assert html.count('class="destination-card destination-place"')==6
+              assert html.index('id="mar-y-deporte"')<html.index('id="planifica"')
+              assert 'destination-photo-break' not in html
+          print('48 archivos legibles, 8 guías, 48 lugares, orden de secciones verificado')
+          PY
+          git add -A
+          git diff --cached --exit-code -- .github
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Regenerar guías e imágenes optimizadas con créditos"
+          git push origin HEAD:refs/heads/mejora-10-islas-calidad
