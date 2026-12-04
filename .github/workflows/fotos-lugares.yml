@@ -38,6 +38,7 @@ jobs:
                   assert h not in seen
                   seen.add(h)
               print(island,len(items),'/ 6')
+          assert len(seen)==48, 'Faltan fotografías de lugares'
           print('VERIFICADAS',len(seen),'fotografías y 48 tarjetas')
           PY
           git add -A

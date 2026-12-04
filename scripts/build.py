@@ -55,7 +55,7 @@ def destination_guide(i):
             query=quote_plus(name+', '+i['name']+', Canarias, España')
             url='https://www.google.com/maps/search/?api=1&query='+query
             p=PLACE_PHOTOS[i['id']].get(name)
-            media=f'<figure class="destination-place-photo"><img src="assets/img/{esc(p["path"])}" alt="{esc(name)}" width="{p["width"]}" height="{p["height"]}" loading="lazy" decoding="async"></figure>' if p else '<div class="destination-place-photo destination-photo-pending"><span>Fotografía pendiente de incorporar</span></div>'
+            media=f'<figure class="destination-place-photo"><img src="assets/img/{esc(p["path"])}" alt="{esc(p.get("alt",name))}" width="{p["width"]}" height="{p["height"]}" loading="lazy" decoding="async"></figure>' if p else '<div class="destination-place-photo destination-photo-pending"><span>Fotografía pendiente de incorporar</span></div>'
             cards.append(f'<article class="destination-card destination-place">{media}<div class="destination-place-copy"><h3>{esc(name)}</h3><p>{esc(desc)}</p><a class="underlink" href="{esc(url)}" target="_blank" rel="noopener noreferrer">Localizar en el mapa <span aria-hidden="true">↗</span></a></div></article>')
         headline,story=EDITORIAL[i['id']][index]
         groups.append(f'<section class="destination-chapter" id="{anchor}"><div class="destination-chapter-heading"><span class="destination-chapter-number">0{index+1}</span><div><h2>{esc(label)}</h2><p>{esc(headline)}. {esc(story)}</p></div></div><div class="destination-grid">{"".join(cards)}</div></section>')
