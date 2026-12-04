@@ -85,3 +85,33 @@ h1,h2,h3{overflow-wrap:break-word}.hero{height:auto;min-height:640px;max-height:
 .forecast-widget-footer{padding:14px 20px}.forecast-dashboard .forecast-table{min-width:760px}.forecast-dashboard .forecast-table-panel>.micro{margin:10px 0}
 @media(max-width:900px){.forecast-widget-grid{grid-template-columns:1fr}.forecast-widget iframe{height:420px}}
 @media(max-width:550px){.forecast-widget iframe{height:360px}.forecast-widget-head{padding:16px}.forecast-visual{margin-block:36px}}
+
+/* Islas: composición editorial alterna, fotografía integrada en cada capítulo. */
+.island-hero-editorial{min-height:clamp(460px,66svh,690px)}
+.island-hero-editorial:after{background:linear-gradient(180deg,#082d4310 15%,#082d4360 58%,#052336eb 100%)}
+.island-hero-editorial h1{font-size:clamp(3.2rem,8vw,7.2rem);font-weight:900;letter-spacing:-.055em}
+.island-hero-editorial>.container{padding-bottom:clamp(50px,7vw,100px)}
+.destination-intro.destination-editorial{padding-block:64px 58px}
+.destination-intro-copy{max-width:980px;margin:auto;text-align:center}
+.destination-intro-copy .lead{max-width:760px;margin:auto;font-size:clamp(1.15rem,2vw,1.45rem);line-height:1.75;color:var(--text)}
+.destination-intro-copy .destination-jump{justify-content:center;margin-top:30px}
+.destination-chapter{padding-block:70px;background:var(--mist)}
+.destination-chapter-alt{background:white}
+.destination-story{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.12fr);gap:clamp(28px,6vw,80px);align-items:center}
+.destination-chapter-alt .destination-story-copy{order:2}
+.destination-story-copy .eyebrow{color:var(--ocean);margin-bottom:16px}
+.destination-story-copy h2{font-size:clamp(2rem,4vw,3.8rem);line-height:1.12;margin-bottom:24px}
+.destination-story-copy>p:not(.eyebrow){font-size:1.1rem;line-height:1.8;color:var(--muted)}
+.destination-photo{position:relative;margin:0;min-width:0;background:var(--navy);overflow:hidden;border-radius:4px}
+.destination-photo img{width:100%;aspect-ratio:3/2;object-fit:cover}
+.destination-photo figcaption{position:absolute;bottom:0;left:0;right:0;padding:24px 16px 12px;color:white;background:linear-gradient(transparent,#082d43df);font-size:.77rem;letter-spacing:.025em;line-height:1.4}
+.destination-chapter .destination-category{margin-top:42px}
+.destination-chapter .destination-category>h3{font-size:1.3rem;letter-spacing:-.01em;margin-bottom:18px}
+.destination-chapter .destination-grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr))}
+.destination-chapter .destination-card{border:1px solid var(--line);border-left:3px solid var(--ocean);border-radius:3px;box-shadow:0 6px 18px #082d4308}
+.destination-photo-break{display:grid;grid-template-columns:1.25fr 1fr;gap:18px;padding-block:40px}
+.destination-photo-break .destination-photo img{height:clamp(210px,28vw,380px);aspect-ratio:auto}
+.destination-sport-intro .actions{margin-top:22px}
+#costa,#naturaleza,#cultura{scroll-margin-top:96px}
+@media(max-width:800px){.island-hero-editorial{min-height:440px}.destination-story{grid-template-columns:1fr;gap:24px}.destination-chapter-alt .destination-story-copy{order:0}.destination-chapter{padding-block:48px}.destination-intro.destination-editorial{padding-block:48px}.destination-photo-break{grid-template-columns:1fr 1fr;gap:12px;padding-block:25px}.destination-photo-break .destination-photo img{height:clamp(135px,30vw,250px)}}
+@media(max-width:450px){.island-hero-editorial h1{font-size:clamp(2.7rem,12vw,4rem)}.destination-photo figcaption{padding:18px 9px 8px;font-size:.67rem}.destination-photo-break{gap:8px}.destination-story-copy>p:not(.eyebrow){font-size:1rem}}
