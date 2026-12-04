@@ -1,5 +1,5 @@
 {
-  "updated": "2026-10-08",
+  "updated": "2026-12-04",
   "brand": {
     "name": "Surf Islas Canarias",
     "instagram": "https://www.instagram.com/surfislascanarias/",
@@ -432,6 +432,34 @@
       "status": "Proyecto en desarrollo",
       "text": "Propuesta impulsada por ANSA bajo la marca Surf Islas Canarias para conectar deporte náutico, inclusión social y sostenibilidad.",
       "source": "proyectos.html#lwf2027"
+    },
+    {
+      "id": "lpa-surf-city-2026",
+      "name": "Open LPA Surf City 2026",
+      "island": "gran-canaria",
+      "sport": "surf",
+      "category": "Surf Open",
+      "start": "2026-12-11",
+      "end": "2026-12-13",
+      "dateLabel": "11–13 diciembre 2026",
+      "place": "La Cícer · Las Palmas de Gran Canaria",
+      "status": "Fechas anunciadas",
+      "text": "Novena edición, integrada en las Ligas Pro Surfing.es e Iberdrola. Consulta el programa actualizado de la organización.",
+      "source": "https://www.fesurf.es/2026/10/29/abiertas-las-inscripciones-para-el-open-lpa-surf-city-isla-de-gran-canaria-2026-nueva-cita-de-las-ligas-pro-surfing-es-e-iberdrola/"
+    },
+    {
+      "id": "punta-blanca-open-2026",
+      "name": "Punta Blanca Open 2026",
+      "island": "tenerife",
+      "sport": "surf",
+      "category": "Surf Open",
+      "start": "2026-12-05",
+      "end": "2026-12-07",
+      "dateLabel": "5–6 diciembre · 7 alternativo",
+      "place": "Punta Blanca · Guía de Isora",
+      "status": "Fechas anunciadas",
+      "text": "Prueba de las Ligas PRO, con el día 7 como alternativa según las condiciones. Consulta las comunicaciones oficiales.",
+      "source": "https://www.fesurf.es/2026/11/27/punta-blanca-acogera-la-tercera-prueba-de-las-ligas-pro-surfing-es-e-iberdrola-2026/"
     }
   ],
   "forecastLocations": [

@@ -1,0 +1,21 @@
+{
+  "gran-canaria": [
+    "Agaete"
+  ],
+  "tenerife": [
+    "Candelaria",
+    "Icod de los Vinos"
+  ],
+  "lanzarote": [
+    "Jardín de Cactus",
+    "Playa de San Juan"
+  ],
+  "fuerteventura": [
+    "Antigua",
+    "La Oliva",
+    "Pájara"
+  ],
+  "la-gomera": [
+    "Playa de Alojera"
+  ]
+}

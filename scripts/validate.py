@@ -53,6 +53,24 @@ for island in data['islands']:
         if not sub.is_file():errors.append(f'{iid}: falta {slug}');continue
         if not any(a.get('href')==f'../islas/{iid}/{slug}.html' for a in tiles):errors.append(f'{iid}: falta enlace {slug}')
         if not any(a.get('href')==f'../../islas/{iid}.html' for t,a in parse(sub).nodes if t=='a'):errors.append(f'{iid}/{slug}: sin enlace de regreso')
+# Las guías de lugares se excluyen entre sí y cada recurso tiene un crédito en el footer.
+guides=json.loads((ROOT/'data/island-guides.json').read_text())
+photos=json.loads((ROOT/'data/place-photos.json').read_text())
+for iid,g in guides.items():
+    names=[p[0] for p in g['places']]
+    if len(set(names))!=len(names):errors.append(f'{iid}: lugares repetidos')
+    seen=set()
+    for slug in ['visitar-la-isla','spots-y-playas','naturaleza']:
+        nodes=parse(ROOT/'islas'/iid/f'{slug}.html').nodes
+        for t,a in nodes:
+            if 'data-place-key' not in a:continue
+            key=a['data-place-key']
+            if key in seen:errors.append(f'{iid}: lugar repetido entre categorías: {key}')
+            seen.add(key)
+            if key not in photos[iid]:errors.append(f'{iid}: fotografía ausente {key}')
+    if seen!=set(names):errors.append(f'{iid}: lugares no distribuidos correctamente')
+for p in pages:
+    if 'Todos los créditos fotográficos' not in p.read_text():errors.append(f'{p.name}: falta enlace de créditos en footer')
 if errors:
     print('\n'.join(errors));raise SystemExit(1)
 print(f'OK: {len(pages)} páginas; rutas, anclas, recursos e integridad del contenido comprobados.')
