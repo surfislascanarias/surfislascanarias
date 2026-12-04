@@ -1,0 +1,438 @@
+{
+  "gran-canaria": [
+    [
+      "Teror",
+      "Cultura",
+      "Villa de balcones tradicionales y patrimonio religioso.",
+      "Teror"
+    ],
+    [
+      "Tejeda",
+      "Cultura",
+      "Pueblo de cumbre entre barrancos y almendros.",
+      "Tejeda"
+    ],
+    [
+      "Agaete",
+      "Cultura",
+      "Villa del noroeste de tradición marinera.",
+      "Agaete"
+    ],
+    [
+      "Playa de Amadores",
+      "Costa",
+      "Ensenada de arena clara del suroeste.",
+      "Playa de Amadores"
+    ],
+    [
+      "El Confital",
+      "Costa",
+      "Costa volcánica de La Isleta y entorno de surf exigente.",
+      "El Confital"
+    ],
+    [
+      "Pozo Izquierdo",
+      "Costa",
+      "Litoral vinculado a los alisios y al windsurf.",
+      "Pozo Izquierdo"
+    ],
+    [
+      "El Frontón",
+      "Costa",
+      "Sector rocoso de Gáldar conocido por el bodyboard.",
+      "El Frontón (Gáldar)"
+    ],
+    [
+      "Caldera de Bandama",
+      "Naturaleza",
+      "Caldera volcánica con panorámicas del entorno agrícola.",
+      "Caldera de Bandama"
+    ],
+    [
+      "Tamadaba",
+      "Naturaleza",
+      "Pinar y macizo del oeste insular.",
+      "Parque natural de Tamadaba"
+    ],
+    [
+      "Barranco de Guayadeque",
+      "Naturaleza",
+      "Barranco con vegetación y asentamientos trogloditas.",
+      "Barranco de Guayadeque"
+    ]
+  ],
+  "tenerife": [
+    [
+      "La Orotava",
+      "Cultura",
+      "Villa histórica con arquitectura tradicional.",
+      "La Orotava"
+    ],
+    [
+      "Icod de los Vinos",
+      "Cultura",
+      "Casco histórico asociado al drago y la tradición vitivinícola.",
+      "Icod de los Vinos"
+    ],
+    [
+      "Candelaria",
+      "Cultura",
+      "Villa de destacado patrimonio religioso.",
+      "Candelaria (Tenerife)"
+    ],
+    [
+      "Playa de Benijo",
+      "Costa",
+      "Playa de arena oscura y roques frente al Atlántico.",
+      "Playa de Benijo"
+    ],
+    [
+      "Playa del Socorro",
+      "Costa",
+      "Costa de Los Realejos ligada a los deportes de olas.",
+      "Playa del Socorro (Los Realejos)"
+    ],
+    [
+      "Playa de las Américas",
+      "Costa",
+      "Litoral deportivo del sur con sectores de surf sobre roca.",
+      "Playa de las Américas"
+    ],
+    [
+      "Los Gigantes",
+      "Naturaleza",
+      "Acantilados volcánicos del oeste.",
+      "Acantilados de Los Gigantes"
+    ],
+    [
+      "Parque Rural de Teno",
+      "Naturaleza",
+      "Macizo del noroeste de barrancos y paisajes rurales.",
+      "Parque rural de Teno"
+    ],
+    [
+      "Paisaje lunar de Vilaflor",
+      "Naturaleza",
+      "Formaciones erosionadas de materiales volcánicos claros.",
+      "Paisaje lunar (Tenerife)"
+    ]
+  ],
+  "lanzarote": [
+    [
+      "Teguise",
+      "Cultura",
+      "Antigua capital con plazas y edificios históricos.",
+      "Teguise"
+    ],
+    [
+      "Haría",
+      "Cultura",
+      "Pueblo del norte rodeado de palmeras.",
+      "Haría"
+    ],
+    [
+      "Jardín de Cactus",
+      "Cultura",
+      "Jardín diseñado por César Manrique en Guatiza.",
+      "Jardín de Cactus"
+    ],
+    [
+      "Caletón Blanco",
+      "Costa",
+      "Calas de arena clara junto a lava negra.",
+      "Caletón Blanco"
+    ],
+    [
+      "Playa Quemada",
+      "Costa",
+      "Pequeña localidad costera de paisaje volcánico.",
+      "Playa Quemada"
+    ],
+    [
+      "La Santa",
+      "Costa",
+      "Localidad marinera próxima a la ola de El Quemao.",
+      "La Santa (Lanzarote)"
+    ],
+    [
+      "Playa de San Juan",
+      "Costa",
+      "Costa abierta próxima a Caleta de Famara.",
+      "Playa de San Juan (Lanzarote)"
+    ],
+    [
+      "Charco de los Clicos",
+      "Naturaleza",
+      "Laguna de color verde en un cráter costero.",
+      "Charco de los Clicos"
+    ],
+    [
+      "Volcán del Cuervo",
+      "Naturaleza",
+      "Cono volcánico del paisaje de las erupciones históricas.",
+      "Volcán del Cuervo"
+    ],
+    [
+      "Volcán de la Corona",
+      "Naturaleza",
+      "Cono volcánico destacado del norte insular.",
+      "Volcán de La Corona"
+    ]
+  ],
+  "fuerteventura": [
+    [
+      "Antigua",
+      "Cultura",
+      "Villa del interior con molinos y tradición agrícola.",
+      "Antigua (Fuerteventura)"
+    ],
+    [
+      "La Oliva",
+      "Cultura",
+      "Localidad histórica del norte majorero.",
+      "La Oliva"
+    ],
+    [
+      "Pájara",
+      "Cultura",
+      "Pueblo interior con patrimonio arquitectónico.",
+      "Pájara"
+    ],
+    [
+      "Playa de Sotavento",
+      "Costa",
+      "Extenso litoral de Jandía relacionado con deportes de viento.",
+      "Playa de Sotavento"
+    ],
+    [
+      "Playa de Ajuy",
+      "Costa",
+      "Playa oscura junto a un pequeño pueblo pesquero.",
+      "Ajuy"
+    ],
+    [
+      "Morro Jable",
+      "Costa",
+      "Litoral del sur con playas y tradición marinera.",
+      "Morro Jable"
+    ],
+    [
+      "Montaña de Tindaya",
+      "Naturaleza",
+      "Montaña de especial valor arqueológico y natural.",
+      "Montaña de Tindaya"
+    ],
+    [
+      "Parque Natural de Jandía",
+      "Naturaleza",
+      "Macizo meridional de paisajes áridos y cumbres.",
+      "Parque natural de Jandía"
+    ],
+    [
+      "Barranco de las Peñitas",
+      "Naturaleza",
+      "Barranco rocoso y palmeral del interior majorero.",
+      "Barranco de las Peñitas"
+    ]
+  ],
+  "la-palma": [
+    [
+      "Los Llanos de Aridane",
+      "Cultura",
+      "Núcleo urbano del oeste con plazas y arquitectura tradicional.",
+      "Los Llanos de Aridane"
+    ],
+    [
+      "El Paso",
+      "Cultura",
+      "Municipio del interior con tradición sedera.",
+      "El Paso (La Palma)"
+    ],
+    [
+      "San Andrés",
+      "Cultura",
+      "Casco histórico de calles empedradas y casas tradicionales.",
+      "San Andrés (La Palma)"
+    ],
+    [
+      "Playa de Nogales",
+      "Costa",
+      "Playa de arena negra al pie de un acantilado.",
+      "Playa de Nogales"
+    ],
+    [
+      "Puerto Naos",
+      "Costa",
+      "Núcleo costero del oeste; consulta las condiciones de acceso.",
+      "Puerto Naos"
+    ],
+    [
+      "Charco Azul",
+      "Costa",
+      "Piscinas naturales del nordeste palmero.",
+      "Charco Azul (La Palma)"
+    ],
+    [
+      "Los Cancajos",
+      "Costa",
+      "Litoral volcánico de Breña Baja.",
+      "Los Cancajos"
+    ],
+    [
+      "Cumbre Vieja",
+      "Naturaleza",
+      "Dorsal volcánica del sur insular.",
+      "Cumbre Vieja"
+    ],
+    [
+      "Volcán de San Antonio",
+      "Naturaleza",
+      "Cono volcánico de Fuencaliente.",
+      "Volcán de San Antonio"
+    ],
+    [
+      "Marcos y Cordero",
+      "Naturaleza",
+      "Nacientes y barrancos de la vertiente nororiental.",
+      "Marcos y Cordero"
+    ]
+  ],
+  "la-gomera": [
+    [
+      "Hermigua",
+      "Cultura",
+      "Valle agrícola con caseríos tradicionales.",
+      "Hermigua"
+    ],
+    [
+      "Vallehermoso",
+      "Cultura",
+      "Villa del norte en un entorno rural.",
+      "Vallehermoso (Santa Cruz de Tenerife)"
+    ],
+    [
+      "El Cercado",
+      "Cultura",
+      "Localidad asociada a la alfarería tradicional.",
+      "El Cercado (La Gomera)"
+    ],
+    [
+      "Playa de Alojera",
+      "Costa",
+      "Costa abierta del oeste, junto a un caserío.",
+      "Alojera"
+    ],
+    [
+      "Playa de la Cueva",
+      "Costa",
+      "Playa junto al puerto de la capital.",
+      "Playa de la Cueva (La Gomera)"
+    ],
+    [
+      "Roque de Agando",
+      "Naturaleza",
+      "Roque volcánico que destaca sobre el relieve central.",
+      "Roque de Agando"
+    ],
+    [
+      "Los Órganos",
+      "Naturaleza",
+      "Formaciones de columnas basálticas del litoral norte, visibles desde el mar.",
+      "Monumento natural de Los Órganos"
+    ],
+    [
+      "Roque Cano",
+      "Naturaleza",
+      "Relieve volcánico sobre el entorno de Vallehermoso.",
+      "Roque Cano"
+    ]
+  ],
+  "el-hierro": [
+    [
+      "Valverde",
+      "Cultura",
+      "Capital insular situada en las medianías.",
+      "Valverde (El Hierro)"
+    ],
+    [
+      "Tigaday",
+      "Cultura",
+      "Localidad del valle de El Golfo.",
+      "Tigaday"
+    ],
+    [
+      "Guarazoca",
+      "Cultura",
+      "Pueblo del norte con arquitectura tradicional.",
+      "Guarazoca"
+    ],
+    [
+      "Tamaduste",
+      "Costa",
+      "Ensenada del nordeste junto a un núcleo costero.",
+      "Tamaduste"
+    ],
+    [
+      "La Maceta",
+      "Costa",
+      "Piscinas naturales del valle de El Golfo.",
+      "La Maceta"
+    ],
+    [
+      "Tacorón",
+      "Costa",
+      "Enclave de lava junto al Mar de las Calmas.",
+      "Tacorón"
+    ],
+    [
+      "Pico de Malpaso",
+      "Naturaleza",
+      "Cumbre insular de origen volcánico.",
+      "Pico de Malpaso"
+    ],
+    [
+      "Hoya del Morcillo",
+      "Naturaleza",
+      "Entorno de pinar de las medianías.",
+      "Hoya del Morcillo"
+    ]
+  ],
+  "la-graciosa": [
+    [
+      "Iglesia de Nuestra Señora del Carmen",
+      "Cultura",
+      "Templo de la localidad marinera de Caleta de Sebo.",
+      "Iglesia de Nuestra Señora del Carmen (Caleta de Sebo)"
+    ],
+    [
+      "Museo Chinijo",
+      "Cultura",
+      "Espacio dedicado al patrimonio natural y cultural graciosero.",
+      "Museo Chinijo"
+    ],
+    [
+      "Playa del Ámbar",
+      "Costa",
+      "También conocida como Lambra, costa del nordeste.",
+      "Playa del Ámbar"
+    ],
+    [
+      "Bahía del Salado",
+      "Costa",
+      "Litoral arenoso del sur, próximo al núcleo poblado.",
+      "Bahía del Salado"
+    ],
+    [
+      "Arco de los Caletones",
+      "Naturaleza",
+      "Formaciones basálticas modeladas por el oleaje; observa desde distancia segura.",
+      "Arco de los Caletones"
+    ],
+    [
+      "Montaña del Mojón",
+      "Naturaleza",
+      "Relieve volcánico del interior graciosero.",
+      "Montaña del Mojón"
+    ]
+  ]
+}
