@@ -108,21 +108,6 @@
       "matchedArticle": "Tejeda",
       "matchTitle": "House - Tejeda.jpg"
     },
-    "Agaete": {
-      "path": "places/gran-canaria-agaete.webp",
-      "width": 960,
-      "height": 720,
-      "originalWidth": 1280,
-      "originalHeight": 853,
-      "author": "Agaeteoficial",
-      "license": "CC0",
-      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-      "source": "https://commons.wikimedia.org/wiki/File:Bandera_oficial_agaete.png",
-      "changes": "Recorte a 4:3, redimensionada y convertida a WebP.",
-      "place": "Agaete",
-      "matchedArticle": "Agaete",
-      "matchTitle": "Bandera_oficial_agaete.png"
-    },
     "Playa de Amadores": {
       "path": "places/gran-canaria-playa-de-amadores.webp",
       "width": 960,
@@ -227,6 +212,20 @@
       "place": "Barranco de Guayadeque",
       "matchedArticle": "Barranco de Guayadeque",
       "matchTitle": "Barranco_de_Guayadeque_2016_06.jpg"
+    },
+    "Agaete": {
+      "path": "places/gran-canaria-agaete.webp",
+      "width": 960,
+      "height": 720,
+      "originalWidth": 1280,
+      "originalHeight": 720,
+      "author": "Mormig",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Agaete.jpg",
+      "changes": "Recorte a 4:3, redimensionada y convertida a WebP.",
+      "place": "Agaete",
+      "matchTitle": "Agaete.jpg"
     }
   },
   "tenerife": {
@@ -323,36 +322,6 @@
       "matchedArticle": "La Orotava",
       "matchTitle": "Valle de La Orotava qtl1.jpg"
     },
-    "Icod de los Vinos": {
-      "path": "places/tenerife-icod-de-los-vinos.webp",
-      "width": 960,
-      "height": 720,
-      "originalWidth": 1280,
-      "originalHeight": 1505,
-      "author": "Diego Delso",
-      "license": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Dryas_iulia,_Mariposario_de_Icod_de_los_Vinos,_Tenerife,_Espa%C3%B1a,_2012-12-13,_DD_01.jpg",
-      "changes": "Recorte a 4:3, redimensionada y convertida a WebP.",
-      "place": "Icod de los Vinos",
-      "matchedArticle": "Icod de los Vinos",
-      "matchTitle": "Dryas iulia, Mariposario de Icod de los Vinos, Tenerife, España, 2012-12-13, DD 01.jpg"
-    },
-    "Candelaria": {
-      "path": "places/tenerife-candelaria.webp",
-      "width": 960,
-      "height": 720,
-      "originalWidth": 1280,
-      "originalHeight": 837,
-      "author": "BM0098",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Bandera_de_Candelaria.png",
-      "changes": "Recorte a 4:3, redimensionada y convertida a WebP.",
-      "place": "Candelaria",
-      "matchedArticle": "Candelaria (Tenerife)",
-      "matchTitle": "Bandera_de_Candelaria.png"
-    },
     "Playa de Benijo": {
       "path": "places/tenerife-playa-de-benijo.webp",
       "width": 800,
@@ -427,6 +396,34 @@
       "place": "Parque Rural de Teno",
       "matchedArticle": "Parque rural de Teno",
       "matchTitle": "Finca_de_guergues.jpg"
+    },
+    "Candelaria": {
+      "path": "places/tenerife-candelaria.webp",
+      "width": 960,
+      "height": 720,
+      "originalWidth": 1280,
+      "originalHeight": 937,
+      "author": "Xauxa (Håkan Svensson)",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Candelaria_Basilica.jpg",
+      "changes": "Recorte a 4:3, redimensionada y convertida a WebP.",
+      "place": "Candelaria",
+      "matchTitle": "Candelaria Basilica.jpg"
+    },
+    "Icod de los Vinos": {
+      "path": "places/tenerife-icod-de-los-vinos.webp",
+      "width": 960,
+      "height": 720,
+      "originalWidth": 1280,
+      "originalHeight": 1055,
+      "author": "Xavigivax",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Icod_de_los_vinos_-_Drago_milenario.jpg",
+      "changes": "Recorte a 4:3, redimensionada y convertida a WebP.",
+      "place": "Icod de los Vinos",
+      "matchTitle": "Icod de los vinos - Drago milenario.jpg"
     }
   },
   "lanzarote": {
@@ -538,21 +535,6 @@
       "matchedArticle": "Haría",
       "matchTitle": "Haria - Lanzarote 02.jpg"
     },
-    "Jardín de Cactus": {
-      "path": "places/lanzarote-jardin-de-cactus.webp",
-      "width": 960,
-      "height": 720,
-      "originalWidth": 1280,
-      "originalHeight": 853,
-      "author": "Photograph by Mike Peel (www.mikepeel.net).",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:At_Jardin_de_Cactus_2022_074_-_Euphorbia_caput-medusae.jpg",
-      "changes": "Recorte a 4:3, redimensionada y convertida a WebP.",
-      "place": "Jardín de Cactus",
-      "matchedArticle": "Jardín de Cactus",
-      "matchTitle": "At Jardin de Cactus 2022 074 - Euphorbia caput-medusae.jpg"
-    },
     "Caletón Blanco": {
       "path": "places/lanzarote-caleton-blanco.webp",
       "width": 960,
@@ -598,21 +580,6 @@
       "matchedArticle": "La Santa (Lanzarote)",
       "matchTitle": "Tinajo_La_Santa_-_Lugar_la_Santa_01_ies.jpg"
     },
-    "Playa de San Juan": {
-      "path": "places/lanzarote-playa-de-san-juan.webp",
-      "width": 960,
-      "height": 720,
-      "originalWidth": 1280,
-      "originalHeight": 850,
-      "author": "Wilfredo Rodríguez (Wilfredor)",
-      "license": "CC0",
-      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-      "source": "https://commons.wikimedia.org/wiki/File:San_Juan_Valley.jpg",
-      "changes": "Recorte a 4:3, redimensionada y convertida a WebP.",
-      "place": "Playa de San Juan",
-      "matchedArticle": "Playa de San Juan (Lanzarote)",
-      "matchTitle": "San Juan Valley.jpg"
-    },
     "Charco de los Clicos": {
       "path": "places/lanzarote-charco-de-los-clicos.webp",
       "width": 852,
@@ -657,6 +624,20 @@
       "place": "Volcán de la Corona",
       "matchedArticle": "Volcán de La Corona",
       "matchTitle": "Volcán de la Corona desde Jameos del Agua - Lanzarote - A10.jpg"
+    },
+    "Jardín de Cactus": {
+      "path": "places/lanzarote-jardin-de-cactus.webp",
+      "width": 960,
+      "height": 720,
+      "originalWidth": 1280,
+      "originalHeight": 1707,
+      "author": "DeepBluC",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Jardin_de_Cactus._Lanzarote.jpg",
+      "changes": "Recorte a 4:3, redimensionada y convertida a WebP.",
+      "place": "Jardín de Cactus",
+      "matchTitle": "Jardin de Cactus. Lanzarote.jpg"
     }
   },
   "fuerteventura": {
@@ -738,51 +719,6 @@
       "changes": "Recorte a 4:3, redimensionada y convertida a WebP.",
       "place": "Calderón Hondo"
     },
-    "Antigua": {
-      "path": "places/fuerteventura-antigua.webp",
-      "width": 960,
-      "height": 720,
-      "originalWidth": 1280,
-      "originalHeight": 800,
-      "author": "Dietmar Rabich",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Antigua_(Fuerteventura,_Spain),_Museo_de_las_Salinas_del_Carmen,_Kristallisierungsbecken_--_2025_--_7216.jpg",
-      "changes": "Recorte a 4:3, redimensionada y convertida a WebP.",
-      "place": "Antigua",
-      "matchedArticle": "Antigua (Fuerteventura)",
-      "matchTitle": "Antigua (Fuerteventura, Spain), Museo de las Salinas del Carmen, Kristallisierungsbecken -- 2025 -- 7216.jpg"
-    },
-    "La Oliva": {
-      "path": "places/fuerteventura-la-oliva.webp",
-      "width": 960,
-      "height": 720,
-      "originalWidth": 1280,
-      "originalHeight": 853,
-      "author": "Frank Vincentz",
-      "license": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-      "source": "https://commons.wikimedia.org/wiki/File:La_Oliva_Corallejo_-_Calle_de_la_Pina_01_ies.jpg",
-      "changes": "Recorte a 4:3, redimensionada y convertida a WebP.",
-      "place": "La Oliva",
-      "matchedArticle": "La Oliva",
-      "matchTitle": "La Oliva Corallejo - Calle de la Pina 01 ies.jpg"
-    },
-    "Pájara": {
-      "path": "places/fuerteventura-pajara.webp",
-      "width": 960,
-      "height": 720,
-      "originalWidth": 1280,
-      "originalHeight": 853,
-      "author": "Dietmar Rabich",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Pajara_(Fuerteventura,_Spain),_Mirador_Astron%C3%B3mico_de_Sicasumbre,_Ausblick_--_2025_--_7140.jpg",
-      "changes": "Recorte a 4:3, redimensionada y convertida a WebP.",
-      "place": "Pájara",
-      "matchedArticle": "Pájara",
-      "matchTitle": "Pajara (Fuerteventura, Spain), Mirador Astronómico de Sicasumbre, Ausblick -- 2025 -- 7140.jpg"
-    },
     "Playa de Sotavento": {
       "path": "places/fuerteventura-playa-de-sotavento.webp",
       "width": 960,
@@ -857,6 +793,48 @@
       "place": "Barranco de las Peñitas",
       "matchedArticle": "Barranco de las Peñitas",
       "matchTitle": "Barranco de las Peñitas - Fuerteventura 01.jpg"
+    },
+    "Antigua": {
+      "path": "places/fuerteventura-antigua.webp",
+      "width": 960,
+      "height": 720,
+      "originalWidth": 1280,
+      "originalHeight": 1547,
+      "author": "H. Zell",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Nuestra_Se%C3%B1ora_de_la_Antigua_-_Fuerteventura.JPG",
+      "changes": "Recorte a 4:3, redimensionada y convertida a WebP.",
+      "place": "Antigua",
+      "matchTitle": "Nuestra Señora de la Antigua - Fuerteventura.JPG"
+    },
+    "La Oliva": {
+      "path": "places/fuerteventura-la-oliva.webp",
+      "width": 960,
+      "height": 720,
+      "originalWidth": 1280,
+      "originalHeight": 1707,
+      "author": "Norbert Nagel, Mörfelden-Walldorf, Germany",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Plaza_de_la_Iglesia_-_La_Oliva_-_Fuerteventura_-_Canary_islands_-_Spain.jpg",
+      "changes": "Recorte a 4:3, redimensionada y convertida a WebP.",
+      "place": "La Oliva",
+      "matchTitle": "Plaza de la Iglesia - La Oliva - Fuerteventura - Canary islands - Spain.jpg"
+    },
+    "Pájara": {
+      "path": "places/fuerteventura-pajara.webp",
+      "width": 960,
+      "height": 720,
+      "originalWidth": 1280,
+      "originalHeight": 853,
+      "author": "Frank Vincentz",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:P%C3%A1jara_village_-_Plaza_de_Nuestra_Se%C3%B1ora_de_Regla-FV-30_-_Iglesia_ex_01_ies.jpg",
+      "changes": "Recorte a 4:3, redimensionada y convertida a WebP.",
+      "place": "Pájara",
+      "matchTitle": "Pájara village - Plaza de Nuestra Señora de Regla-FV-30 - Iglesia ex 01 ies.jpg"
     }
   },
   "la-palma": {
@@ -952,6 +930,62 @@
       "place": "San Andrés",
       "matchedArticle": "San Andrés (La Palma)",
       "matchTitle": "La_Palma_-_San_Andres_y_Sauces_-_San_Andres_-_Calle_Plaza_02_ies.jpg"
+    },
+    "El Paso": {
+      "path": "places/la-palma-el-paso.webp",
+      "width": 960,
+      "height": 720,
+      "originalWidth": 1280,
+      "originalHeight": 853,
+      "author": "Frank Vincentz",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:La_Palma_-_El_Paso_-_Calle_Jos%C3%A9_Mar%C3%ADa_Brito_P%C3%A9rez_-_Antigua_Iglesia_Nuestra_Se%C3%B1ora_de_Bonanza_01_ies.jpg",
+      "changes": "Recorte a 4:3, redimensionada y convertida a WebP.",
+      "place": "El Paso",
+      "matchTitle": "La Palma - El Paso - Calle José María Brito Pérez - Antigua Iglesia Nuestra Señora de Bonanza 01 ies.jpg"
+    },
+    "Playa de Nogales": {
+      "path": "places/la-palma-playa-de-nogales.webp",
+      "width": 960,
+      "height": 720,
+      "originalWidth": 1280,
+      "originalHeight": 960,
+      "author": "Gerda Arendt",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source": "https://commons.wikimedia.org/wiki/File:Playa_de_Nogales,_La_Palma,_overview.jpg",
+      "changes": "Recorte a 4:3, redimensionada y convertida a WebP.",
+      "place": "Playa de Nogales",
+      "matchTitle": "Playa de Nogales, La Palma, overview.jpg"
+    },
+    "Puerto Naos": {
+      "path": "places/la-palma-puerto-naos.webp",
+      "width": 960,
+      "height": 720,
+      "originalWidth": 1280,
+      "originalHeight": 831,
+      "author": "Justraveling.com",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Puerto_Naos_Beach.jpg",
+      "changes": "Recorte a 4:3, redimensionada y convertida a WebP.",
+      "place": "Puerto Naos",
+      "matchTitle": "Puerto Naos Beach.jpg"
+    },
+    "Los Cancajos": {
+      "path": "places/la-palma-los-cancajos.webp",
+      "width": 960,
+      "height": 720,
+      "originalWidth": 1280,
+      "originalHeight": 833,
+      "author": "Marc Ryckaert",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:La_Palma_Los_Cancajos_Beach_R01.jpg",
+      "changes": "Recorte a 4:3, redimensionada y convertida a WebP.",
+      "place": "Los Cancajos",
+      "matchTitle": "La Palma Los Cancajos Beach R01.jpg"
     }
   },
   "la-gomera": {
@@ -1063,21 +1097,6 @@
       "matchedArticle": "El Cercado (La Gomera)",
       "matchTitle": "El Cercado, Vallehermoso.jpg"
     },
-    "Playa de Alojera": {
-      "path": "places/la-gomera-playa-de-alojera.webp",
-      "width": 960,
-      "height": 720,
-      "originalWidth": 1200,
-      "originalHeight": 900,
-      "author": "Canarina",
-      "license": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Vera_y_Vincent_en_la_Playa_de_Alojera_-_panoramio.jpg",
-      "changes": "Recorte a 4:3, redimensionada y convertida a WebP.",
-      "place": "Playa de Alojera",
-      "matchedArticle": "Alojera",
-      "matchTitle": "Vera y Vincent en la Playa de Alojera - panoramio.jpg"
-    },
     "Roque de Agando": {
       "path": "places/la-gomera-roque-de-agando.webp",
       "width": 960,
@@ -1092,6 +1111,48 @@
       "place": "Roque de Agando",
       "matchedArticle": "Roque de Agando",
       "matchTitle": "View_from_Mirador_Del_Morro_De_Agando_observation_deck_to_Roque_de_Agando_and_the_Garajonay_National_Park_on_La_Gomera,_Spain_(48293692201).jpg"
+    },
+    "Playa de Alojera": {
+      "path": "places/la-gomera-playa-de-alojera.webp",
+      "width": 932,
+      "height": 699,
+      "originalWidth": 1280,
+      "originalHeight": 699,
+      "author": "Gerd W. Zinke",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Alojera1.jpg",
+      "changes": "Recorte a 4:3, redimensionada y convertida a WebP.",
+      "place": "Playa de Alojera",
+      "matchTitle": "Alojera1.jpg"
+    },
+    "Hermigua": {
+      "path": "places/la-gomera-hermigua.webp",
+      "width": 960,
+      "height": 720,
+      "originalWidth": 1280,
+      "originalHeight": 960,
+      "author": "Oliver Raupach",
+      "license": "CC BY-SA 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+      "source": "https://commons.wikimedia.org/wiki/File:Hermigua.jpg",
+      "changes": "Recorte a 4:3, redimensionada y convertida a WebP.",
+      "place": "Hermigua",
+      "matchTitle": "Hermigua.jpg"
+    },
+    "Roque Cano": {
+      "path": "places/la-gomera-roque-cano.webp",
+      "width": 960,
+      "height": 720,
+      "originalWidth": 1280,
+      "originalHeight": 853,
+      "author": "Javier Sánchez Portero",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Roque_Cano.jpg",
+      "changes": "Recorte a 4:3, redimensionada y convertida a WebP.",
+      "place": "Roque Cano",
+      "matchTitle": "Roque Cano.jpg"
     }
   },
   "el-hierro": {
@@ -1172,6 +1233,62 @@
       "source": "https://commons.wikimedia.org/wiki/File:Mirador_de_la_Pe%C3%B1a,_El_Hierro,_Islas_Canarias.jpg",
       "changes": "Recorte a 4:3, redimensionada y convertida a WebP.",
       "place": "Mirador de La Peña"
+    },
+    "Valverde": {
+      "path": "places/el-hierro-valverde.webp",
+      "width": 952,
+      "height": 714,
+      "originalWidth": 1280,
+      "originalHeight": 716,
+      "author": "Mataparda",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Valverde,_en_El_Hierro_(Santa_Cruz_de_Tenerife,_Espa%C3%B1a).jpg",
+      "changes": "Recorte a 4:3, redimensionada y convertida a WebP.",
+      "place": "Valverde",
+      "matchTitle": "Valverde, en El Hierro (Santa Cruz de Tenerife, España).jpg"
+    },
+    "Tamaduste": {
+      "path": "places/el-hierro-tamaduste.webp",
+      "width": 960,
+      "height": 720,
+      "originalWidth": 1280,
+      "originalHeight": 720,
+      "author": "Icodense",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Tamaduste_2018.jpg",
+      "changes": "Recorte a 4:3, redimensionada y convertida a WebP.",
+      "place": "Tamaduste",
+      "matchTitle": "Tamaduste 2018.jpg"
+    },
+    "Tacorón": {
+      "path": "places/el-hierro-tacoron.webp",
+      "width": 960,
+      "height": 720,
+      "originalWidth": 1280,
+      "originalHeight": 720,
+      "author": "DRONE_ANDO13",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Tacor%C3%B3n_foto_principal.jpg",
+      "changes": "Recorte a 4:3, redimensionada y convertida a WebP.",
+      "place": "Tacorón",
+      "matchTitle": "Tacorón foto principal.jpg"
+    },
+    "Pico de Malpaso": {
+      "path": "places/el-hierro-pico-de-malpaso.webp",
+      "width": 960,
+      "height": 720,
+      "originalWidth": 1280,
+      "originalHeight": 960,
+      "author": "Tbachner",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Malpaso_el_hierro.jpg",
+      "changes": "Recorte a 4:3, redimensionada y convertida a WebP.",
+      "place": "Pico de Malpaso",
+      "matchTitle": "Malpaso el hierro.jpg"
     }
   },
   "la-graciosa": {
@@ -1253,6 +1370,34 @@
       "changes": "Recorte a 4:3, redimensionada y convertida a WebP.",
       "place": "Playa de La Francesa",
       "alt": "Vista desde la bahía de La Francesa hacia Montaña Amarilla"
+    },
+    "Playa del Ámbar": {
+      "path": "places/la-graciosa-playa-del-ambar.webp",
+      "width": 960,
+      "height": 720,
+      "originalWidth": 1280,
+      "originalHeight": 853,
+      "author": "Alberto-g-rovi",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Playa_Lambra_(1).jpg",
+      "changes": "Recorte a 4:3, redimensionada y convertida a WebP.",
+      "place": "Playa del Ámbar",
+      "matchTitle": "Playa Lambra (1).jpg"
+    },
+    "Montaña del Mojón": {
+      "path": "places/la-graciosa-montana-del-mojon.webp",
+      "width": 960,
+      "height": 720,
+      "originalWidth": 1280,
+      "originalHeight": 960,
+      "author": "Enric",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:08_La_Graciosa,_la_Caleta_del_Sebo_i_Monta%C3%B1a_del_Moj%C3%B3n.jpg",
+      "changes": "Recorte a 4:3, redimensionada y convertida a WebP.",
+      "place": "Montaña del Mojón",
+      "matchTitle": "08 La Graciosa, la Caleta del Sebo i Montaña del Mojón.jpg"
     }
   }
 }

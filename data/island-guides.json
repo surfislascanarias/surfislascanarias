@@ -46,11 +46,6 @@
         "Pueblo de cumbre entre barrancos y almendros."
       ],
       [
-        "Agaete",
-        "Cultura",
-        "Villa del noroeste de tradición marinera."
-      ],
-      [
         "Playa de Amadores",
         "Costa",
         "Ensenada de arena clara del suroeste."
@@ -84,6 +79,11 @@
         "Barranco de Guayadeque",
         "Naturaleza",
         "Barranco con vegetación y asentamientos trogloditas."
+      ],
+      [
+        "Agaete",
+        "Cultura",
+        "Villa del noroeste de tradición marinera."
       ]
     ]
   },
@@ -129,16 +129,6 @@
         "Villa histórica con arquitectura tradicional."
       ],
       [
-        "Icod de los Vinos",
-        "Cultura",
-        "Casco histórico asociado al drago y la tradición vitivinícola."
-      ],
-      [
-        "Candelaria",
-        "Cultura",
-        "Villa de destacado patrimonio religioso."
-      ],
-      [
         "Playa de Benijo",
         "Costa",
         "Playa de arena oscura y roques frente al Atlántico."
@@ -162,6 +152,16 @@
         "Parque Rural de Teno",
         "Naturaleza",
         "Macizo del noroeste de barrancos y paisajes rurales."
+      ],
+      [
+        "Candelaria",
+        "Cultura",
+        "Villa de destacado patrimonio religioso."
+      ],
+      [
+        "Icod de los Vinos",
+        "Cultura",
+        "Casco histórico asociado al drago y la tradición vitivinícola."
       ]
     ]
   },
@@ -212,11 +212,6 @@
         "Pueblo del norte rodeado de palmeras."
       ],
       [
-        "Jardín de Cactus",
-        "Cultura",
-        "Jardín diseñado por César Manrique en Guatiza."
-      ],
-      [
         "Caletón Blanco",
         "Costa",
         "Calas de arena clara junto a lava negra."
@@ -232,11 +227,6 @@
         "Localidad marinera próxima a la ola de El Quemao."
       ],
       [
-        "Playa de San Juan",
-        "Costa",
-        "Costa abierta próxima a Caleta de Famara."
-      ],
-      [
         "Charco de los Clicos",
         "Naturaleza",
         "Laguna de color verde en un cráter costero."
@@ -250,6 +240,11 @@
         "Volcán de la Corona",
         "Naturaleza",
         "Cono volcánico destacado del norte insular."
+      ],
+      [
+        "Jardín de Cactus",
+        "Cultura",
+        "Jardín diseñado por César Manrique en Guatiza."
       ]
     ]
   },
@@ -290,21 +285,6 @@
         "Volcán del norte de la isla con senderos y panorámicas del paisaje árido."
       ],
       [
-        "Antigua",
-        "Cultura",
-        "Villa del interior con molinos y tradición agrícola."
-      ],
-      [
-        "La Oliva",
-        "Cultura",
-        "Localidad histórica del norte majorero."
-      ],
-      [
-        "Pájara",
-        "Cultura",
-        "Pueblo interior con patrimonio arquitectónico."
-      ],
-      [
         "Playa de Sotavento",
         "Costa",
         "Extenso litoral de Jandía relacionado con deportes de viento."
@@ -328,6 +308,21 @@
         "Barranco de las Peñitas",
         "Naturaleza",
         "Barranco rocoso y palmeral del interior majorero."
+      ],
+      [
+        "Antigua",
+        "Cultura",
+        "Villa del interior con molinos y tradición agrícola."
+      ],
+      [
+        "La Oliva",
+        "Cultura",
+        "Localidad histórica del norte majorero."
+      ],
+      [
+        "Pájara",
+        "Cultura",
+        "Pueblo interior con patrimonio arquitectónico."
       ]
     ]
   },
@@ -371,6 +366,26 @@
         "San Andrés",
         "Cultura",
         "Casco histórico de calles empedradas y casas tradicionales."
+      ],
+      [
+        "El Paso",
+        "Cultura",
+        "Municipio del interior con tradición sedera."
+      ],
+      [
+        "Playa de Nogales",
+        "Costa",
+        "Playa de arena negra al pie de un acantilado."
+      ],
+      [
+        "Puerto Naos",
+        "Costa",
+        "Núcleo costero del oeste; consulta las condiciones de acceso."
+      ],
+      [
+        "Los Cancajos",
+        "Costa",
+        "Litoral volcánico de Breña Baja."
       ]
     ]
   },
@@ -421,14 +436,24 @@
         "Localidad asociada a la alfarería tradicional."
       ],
       [
+        "Roque de Agando",
+        "Naturaleza",
+        "Roque volcánico que destaca sobre el relieve central."
+      ],
+      [
         "Playa de Alojera",
         "Costa",
         "Costa abierta del oeste, junto a un caserío."
       ],
       [
-        "Roque de Agando",
+        "Hermigua",
+        "Cultura",
+        "Valle agrícola con caseríos tradicionales."
+      ],
+      [
+        "Roque Cano",
         "Naturaleza",
-        "Roque volcánico que destaca sobre el relieve central."
+        "Relieve volcánico sobre el entorno de Vallehermoso."
       ]
     ]
   },
@@ -467,6 +492,26 @@
         "Mirador de La Peña",
         "Naturaleza",
         "Panorámica sobre el valle de El Golfo."
+      ],
+      [
+        "Valverde",
+        "Cultura",
+        "Capital insular situada en las medianías."
+      ],
+      [
+        "Tamaduste",
+        "Costa",
+        "Ensenada del nordeste junto a un núcleo costero."
+      ],
+      [
+        "Tacorón",
+        "Costa",
+        "Enclave de lava junto al Mar de las Calmas."
+      ],
+      [
+        "Pico de Malpaso",
+        "Naturaleza",
+        "Cumbre insular de origen volcánico."
       ]
     ]
   },
@@ -505,6 +550,16 @@
         "Montaña Bermeja",
         "Naturaleza",
         "Relieve volcánico junto a la costa de Las Conchas."
+      ],
+      [
+        "Playa del Ámbar",
+        "Costa",
+        "También conocida como Lambra, costa del nordeste."
+      ],
+      [
+        "Montaña del Mojón",
+        "Naturaleza",
+        "Relieve volcánico del interior graciosero."
       ]
     ]
   }
