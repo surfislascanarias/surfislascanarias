@@ -21,7 +21,7 @@ def heading(label,title,link=None):
     return f'<div class="section-heading"><div><p class="eyebrow">{label}</p><h2>{title}</h2></div>'+ (f'<a class="underlink" href="{link[0]}">{link[1]}</a>' if link else '')+'</div>'
 def island_card(i):
     count=sum(s['island']==i['id'] for s in D['spots'])
-    slides=[i['image']]+[f'slides/{i["id"]}-{n}.jpg' for n in (2,3)]
+    slides=[i['image']]+[f'slides/{i["id"]}-{n}.jpg' for n in range(2,7)]
     frames=''.join(f'<img src="assets/img/{name}" alt="{esc("Paisaje de "+i["name"]) if n==0 else ""}" class="island-slide{" is-active" if n==0 else ""}" loading="lazy" decoding="async"'+(' aria-hidden="true"' if n else '')+'>' for n,name in enumerate(slides))
     return f'<a class="island-card" href="islas/{i["id"]}.html"><span class="island-photo" data-island-slideshow>{frames}</span><div><span class="card-caption">{str(count)+" spots en la guía" if count else "Explorar el territorio"}</span><h3>{i["name"]}</h3><p>{i["title"]}</p></div></a>'
 def island_grid():

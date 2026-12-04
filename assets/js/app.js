@@ -105,10 +105,13 @@
       cards.forEach(card=>{
         if(!card.visible||now<card.due)return;
         card.due=now+5000;
-        if(card.frame.closest('a').matches(':focus-within,:hover'))return;
-        const next=(card.current+1)%card.slides.length;
+        const link=card.frame.closest('a');
+        if(link.matches(':focus-within')||(matchMedia('(hover: hover)').matches&&link.matches(':hover')))return;
+        let next=(card.current+1)%card.slides.length;
+        // Una imagen dañada no debe detener el resto del slideshow.
+        while(next!==card.current&&card.slides[next].complete&&!card.slides[next].naturalWidth)next=(next+1)%card.slides.length;
         const image=card.slides[next];
-        if(!image.complete||!image.naturalWidth)return;
+        if(next===card.current||!image.complete||!image.naturalWidth)return;
         card.slides[card.current].classList.remove('is-active');
         image.classList.add('is-active');
         card.current=next;
