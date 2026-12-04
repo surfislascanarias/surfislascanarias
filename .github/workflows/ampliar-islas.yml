@@ -14,7 +14,7 @@ jobs:
         run: |
           set -euo pipefail
           python -m pip show Pillow >/dev/null 2>&1 || python -m pip install Pillow
-          python scripts/import-island-expansion.py
+          python scripts/curate-island-photos.py
           python scripts/build.py
           python scripts/validate.py
           node --check assets/js/app.js
