@@ -1,0 +1,28 @@
+name: Comprobar versión pública del portal
+on:
+  push:
+    branches: [diagnostico-publicacion-8ccebce]
+    paths: ['.github/workflows/comprobar-publicacion.yml']
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Comparar dominio y versiones desplegadas
+        run: |
+          python - <<'PY'
+          import urllib.request, urllib.error, hashlib, re
+          hosts=['https://www.surfislascanarias.com','https://surfislascanarias.com','https://surfislascanarias.pages.dev','https://surfislascanarias.github.io/surfislascanarias']
+          paths=['/islas/lanzarote/visitar-la-isla.html','/creditos-fotograficos.html']
+          for host in hosts:
+              for path in paths:
+                  for suffix in ('','?v=8ccebce'):
+                      url=host+path+suffix
+                      try:
+                          req=urllib.request.Request(url,headers={'User-Agent':'Mozilla/5.0','Cache-Control':'no-cache'})
+                          with urllib.request.urlopen(req,timeout=12) as res:
+                              body=res.read().decode('utf-8',errors='replace')
+                              print(url,'status',res.status,'final',res.url,'cache',res.headers.get('cf-cache-status'),'age',res.headers.get('age'),'cards',body.count('data-place-key='),'footer', 'Todos los créditos fotográficos' in body,'new_css','island-portal-v2.css' in body,'title',re.findall(r'<title>(.*?)</title>',body)[:1],flush=True)
+                      except Exception as e: print(url,str(e),flush=True)
+          PY
