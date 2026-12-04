@@ -1,0 +1,44 @@
+name: Regenerar previsión marítima
+on:
+  push:
+    branches: [mejora-05-prevision-windy]
+    paths: ['.github/workflows/regenerar-prevision.yml']
+permissions:
+  contents: write
+jobs:
+  regenerate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Generar y verificar
+        run: |
+          set -euo pipefail
+          python scripts/build.py
+          python scripts/validate.py
+          node --check assets/js/app.js
+          node --check assets/js/content.js
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          from html.parser import HTMLParser
+          class Parser(HTMLParser):
+              def __init__(self): super().__init__();self.options=[];self.groups=[];self.frames=[]
+              def handle_starttag(self,tag,attrs):
+                  a=dict(attrs)
+                  if tag=='option':self.options.append(a['value'])
+                  if tag=='optgroup':self.groups.append(a['label'])
+                  if tag=='iframe':self.frames.append(a['id'])
+          d=json.loads(Path('data/content.json').read_text())
+          spots=d['spots']+d['forecastLocations']
+          assert len(spots)==45 and len({s['id'] for s in spots})==45
+          assert all(27<=s['lat']<=30 and -19<=s['lon']<=-13 for s in spots)
+          p=Parser();p.feed(Path('prevision.html').read_text())
+          assert len(p.options)==45 and len(p.groups)==8 and set(p.frames)=={'windy-wind','windy-waves'}
+          print('45 ubicaciones, 8 grupos de islas, 2 widgets Windy')
+          PY
+          git add -A
+          git diff --cached --exit-code -- .github
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Regenerar previsión y recursos versionados"
+          git push origin HEAD:refs/heads/mejora-05-prevision-windy

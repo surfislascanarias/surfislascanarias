@@ -75,3 +75,13 @@ h1,h2,h3{overflow-wrap:break-word}.hero{height:auto;min-height:640px;max-height:
 #imprescindibles,#galeria-isla,#planifica,#mar-y-deporte{scroll-margin-top:100px}
 @media(max-width:850px){.destination-grid,.destination-gallery{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:550px){.destination-grid,.destination-planning{grid-template-columns:1fr}.destination-gallery{gap:8px}.destination-card{padding:20px}.destination-jump{gap:8px}.destination-jump a{padding:10px 12px}.destination-gallery img{aspect-ratio:4/3}}
+
+/* Previsión: mapas independientes y responsive */
+.forecast-location-note{margin-top:12px;max-width:90ch}.forecast-visual{margin:48px 0}.forecast-visual-intro{margin:0 0 24px;color:var(--muted);max-width:90ch}
+.forecast-widget-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin-bottom:12px}
+.forecast-widget{min-width:0;overflow:hidden;border:1px solid var(--line);border-radius:5px;background:white}
+.forecast-widget-head{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:20px}.forecast-widget-head .eyebrow{color:var(--ocean);margin-bottom:8px}.forecast-widget-head h3{font-size:1.55rem}
+.forecast-widget iframe{display:block;width:100%;height:440px;border:0;background:var(--mist)}
+.forecast-widget-footer{padding:14px 20px}.forecast-dashboard .forecast-table{min-width:760px}.forecast-dashboard .forecast-table-panel>.micro{margin:10px 0}
+@media(max-width:900px){.forecast-widget-grid{grid-template-columns:1fr}.forecast-widget iframe{height:420px}}
+@media(max-width:550px){.forecast-widget iframe{height:360px}.forecast-widget-head{padding:16px}.forecast-visual{margin-block:36px}}
