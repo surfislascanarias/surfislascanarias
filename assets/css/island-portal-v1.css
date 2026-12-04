@@ -1,0 +1,84 @@
+/* Cabeceras de isla: las mismas seis fotos de la cuadrícula, sin mover el contenido. */
+.island-hero-editorial .island-hero-photos{position:absolute;inset:0;overflow:hidden;z-index:-2;pointer-events:none}
+.island-hero-editorial .island-hero-slide{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;opacity:0;transition:opacity 1s ease}
+.island-hero-editorial .island-hero-slide.is-active{opacity:1}
+.island-hero-editorial .island-hero-controls{position:absolute;right:max(24px,calc((100% - 1280px)/2));bottom:24px;z-index:2;display:flex;align-items:center;gap:8px;color:white}
+.island-hero-controls button{min-width:44px;min-height:44px;padding:8px 13px;border:1px solid #ffffff99;border-radius:4px;background:#082d43b8;color:white;font-size:.88rem;font-weight:700;line-height:1.2}
+.island-hero-controls button[data-hero-prev],.island-hero-controls button[data-hero-next]{font-size:1.65rem;line-height:1}
+.island-hero-controls button:hover{background:white;color:var(--navy)}
+.island-hero-count{font-size:.85rem;font-weight:700;min-width:40px;text-align:center;text-shadow:0 1px 5px #000}
+@media(max-width:800px){.island-hero-editorial>.container{padding-bottom:100px}.island-hero-editorial .island-hero-controls{right:24px;bottom:20px}}
+@media(prefers-reduced-motion:reduce){.island-hero-editorial .island-hero-slide{transition:none}}
+
+/* Fichas: ritmo editorial único, capítulos ordenados y fotos únicamente asociadas al lugar. */
+.island-hero-editorial .island-hero-slide.is-lowres{inset:auto;left:50%;top:50%;transform:translate(-50%,-50%);width:auto;height:auto;max-width:100%;max-height:100%;object-fit:contain}
+.island-hero-editorial .island-hero-controls[hidden]{display:none}
+.island-hero-editorial .island-hero-controls{bottom:18px}
+.destination-intro.destination-editorial{padding-block:52px 32px}
+.destination-intro-copy .destination-jump{gap:8px}
+.destination-organized{padding-bottom:22px}
+.destination-organized .destination-chapter{background:transparent;padding:36px 0;border-top:1px solid var(--line);scroll-margin-top:96px}
+.destination-chapter-heading{display:grid;grid-template-columns:52px minmax(0,1fr);gap:18px;margin:0 0 25px;align-items:start}
+.destination-chapter-number{color:var(--ocean);font-size:1.05rem;font-weight:800;letter-spacing:.08em;padding-top:9px}
+.destination-chapter-heading h2{font-size:clamp(1.75rem,3vw,2.7rem);margin-bottom:10px}
+.destination-chapter-heading p{color:var(--muted);max-width:95ch;font-size:1rem;line-height:1.7}
+.destination-organized .destination-grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:18px}
+.destination-organized .destination-place{padding:0;gap:0;overflow:hidden;border:1px solid var(--line);border-radius:5px;display:flex;align-items:stretch}
+.destination-place-copy{padding:22px;display:flex;flex-direction:column;align-items:flex-start;gap:10px;flex:1}
+.destination-place-copy h3{margin:0;font-size:1.35rem}
+.destination-place-copy p{margin:0;flex:1}
+.destination-place-photo{margin:0;background:var(--mist)}
+.destination-place-photo img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.destination-place-photo figcaption{font-size:.68rem;line-height:1.4;padding:7px 10px;color:var(--muted);overflow-wrap:anywhere}
+.destination-place-photo a,.destination-credits a{color:var(--ocean);text-decoration:underline}
+.destination-credits{font-size:.78rem;color:var(--muted);margin-top:24px;overflow-wrap:anywhere}
+.destination-credits summary{cursor:pointer;font-weight:700}
+.destination-credits li{margin-top:8px}
+@media(max-width:550px){.destination-chapter-heading{grid-template-columns:30px minmax(0,1fr);gap:9px}.destination-organized .destination-chapter{padding:25px 0}.destination-place-copy{padding:18px}}
+
+/* Cada lugar tiene la misma tarjeta vertical, sin bloques partidos de imagen y texto. */
+.destination-organized .destination-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;align-items:stretch}
+.destination-organized .destination-place{display:flex;flex-direction:column;align-items:stretch;min-width:0;height:100%}
+.destination-organized .destination-place-photo{width:100%;aspect-ratio:4/3;overflow:hidden;flex:none;margin:0}
+.destination-organized .destination-place-photo img{display:block;width:100%;height:100%;aspect-ratio:4/3;object-fit:cover}
+.destination-organized .destination-place-copy{flex:1;padding:20px;gap:12px}
+.destination-organized .destination-place-copy p{flex:1}
+.destination-organized .destination-place-copy .underlink{margin-top:auto}
+.destination-photo-pending{display:grid;place-items:center;background:var(--mist);color:var(--muted);padding:16px;text-align:center;font-size:.85rem}
+@media(max-width:850px){.destination-organized .destination-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:550px){.destination-organized .destination-grid{grid-template-columns:1fr;gap:16px}.destination-organized .destination-place-copy{padding:18px}}
+
+/* Portada editorial: una sola cuadrícula de cinco categorías independientes. */
+.island-portal{padding-block:42px 52px}
+.island-portal-intro{max-width:900px;margin:0 auto 30px;text-align:center;font-size:clamp(1.05rem,1.6vw,1.25rem);line-height:1.75;color:var(--text)}
+.island-portal-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px;align-items:stretch}
+.island-portal-tile{display:flex;flex-direction:column;min-width:0;background:#fff;border:1px solid #dfe5e7;border-radius:6px;overflow:hidden;text-decoration:none;color:var(--navy);transition:box-shadow .2s,transform .2s}
+.island-portal-tile:hover{transform:translateY(-3px);box-shadow:0 10px 24px #082d4315}
+.island-portal-tile:focus-visible{outline:3px solid var(--ocean);outline-offset:3px}
+.island-portal-tile img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;display:block}
+.island-portal-copy{padding:16px;display:flex;flex-direction:column;flex:1;gap:8px}
+.island-portal-copy h2{font-size:clamp(1rem,1.55vw,1.32rem);margin:0;line-height:1.2;letter-spacing:-.02em}
+.island-portal-copy p{font-size:.87rem;line-height:1.5;color:var(--muted);margin:0;flex:1}
+.island-portal-arrow{font-size:1.4rem;line-height:1;color:var(--ocean);font-weight:800;align-self:flex-end;margin-top:8px}
+.island-portal .actions{margin-top:22px}
+.island-sub-hero{position:relative;isolation:isolate;overflow:hidden;background:#082d43;color:white;min-height:clamp(270px,37vh,390px);display:flex;align-items:flex-end}
+.island-sub-hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.island-sub-hero:after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,#082d4318,#082d43dd);z-index:-1}
+.island-sub-hero>.container{padding-block:42px}
+.island-sub-hero h1{color:white;font-size:clamp(2.4rem,5vw,4.2rem);line-height:1.1;margin:8px 0 12px}
+.island-sub-hero p{color:white;max-width:680px}
+.island-sub-navigation{display:flex;align-items:center;gap:22px;padding-block:18px;border-bottom:1px solid #dfe5e7}
+.island-back{font-weight:800;color:var(--navy);white-space:nowrap}
+.island-sub-navigation nav{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.island-sub-navigation nav a{padding:8px 12px;border-radius:4px;font-size:.86rem;font-weight:700;color:var(--navy);background:#f1f5f6}
+.island-sub-navigation nav a[aria-current=page]{background:#082d43;color:#fff}
+.island-sub-content{padding-block:36px 48px}
+.island-sub-content>h2{font-size:clamp(1.5rem,2.4vw,2.05rem);margin:34px 0 18px}
+.island-sub-lead{font-size:1.12rem;line-height:1.75;max-width:90ch}
+.island-sub-actions,.island-sub-bottom,.island-practical{margin-top:24px}
+.island-event-list{display:grid;gap:16px}
+.island-event-list [hidden]{display:none}
+@media(max-width:1050px){.island-portal-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:720px){.island-portal{padding-block:28px 36px}.island-portal-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.island-portal-copy{padding:12px}.island-sub-navigation{align-items:flex-start;flex-direction:column;gap:12px}}
+@media(max-width:360px){.island-portal-grid{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){.island-portal-tile{transition:none}}

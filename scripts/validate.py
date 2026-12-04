@@ -40,6 +40,19 @@ for key in ['islands','sports','spots','events']:
 for spot in data['spots']:
     if spot['island'] not in {i['id'] for i in data['islands']}:errors.append(f'Isla desconocida en {spot["id"]}')
     if not set(spot['sports']).issubset({i['id'] for i in data['sports']}):errors.append(f'Modalidad desconocida en {spot["id"]}')
+slugs=['visitar-la-isla','spots-y-playas','ultimas-noticias','proximos-eventos','naturaleza']
+for island in data['islands']:
+    iid=island['id']
+    home=ROOT/'islas'/f'{iid}.html'
+    nodes=parse(home).nodes
+    tiles=[a for t,a in nodes if t=='a' and 'island-portal-tile' in a.get('class','').split()]
+    if len(tiles)!=5:errors.append(f'{iid}: portada sin cinco tarjetas')
+    if any('destination-chapter' in a.get('class','').split() for t,a in nodes):errors.append(f'{iid}: capítulos antiguos en portada')
+    for slug in slugs:
+        sub=ROOT/'islas'/iid/f'{slug}.html'
+        if not sub.is_file():errors.append(f'{iid}: falta {slug}');continue
+        if not any(a.get('href')==f'../islas/{iid}/{slug}.html' for a in tiles):errors.append(f'{iid}: falta enlace {slug}')
+        if not any(a.get('href')==f'../../islas/{iid}.html' for t,a in parse(sub).nodes if t=='a'):errors.append(f'{iid}/{slug}: sin enlace de regreso')
 if errors:
     print('\n'.join(errors));raise SystemExit(1)
 print(f'OK: {len(pages)} páginas; rutas, anclas, recursos e integridad del contenido comprobados.')

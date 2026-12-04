@@ -43,26 +43,58 @@ def photo_credit(p):
     if not p.get('source'):return 'Archivo fotográfico insular · procedencia pendiente de revisión'
     return f'{esc(p["place"])} · {esc(p["author"])} · <a href="{esc(p["licenseUrl"])}" target="_blank" rel="noopener noreferrer">{esc(p["license"])}</a> · <a href="{esc(p["source"])}" target="_blank" rel="noopener noreferrer">Original</a> · {esc(p["changes"])}'
 
-def destination_guide(i):
-    g=GUIDES[i['id']]
-    photos=PHOTOS[i['id']]
-    categories=[('Costa','Costa y playas','costa'),('Naturaleza','Naturaleza y paisajes','naturaleza'),('Cultura','Cultura y pueblos','cultura')]
-    groups=[]
-    for index,(category,label,anchor) in enumerate(categories):
-        cards=[]
-        for name,kind,desc in g['places']:
-            if kind!=category:continue
-            query=quote_plus(name+', '+i['name']+', Canarias, España')
-            url='https://www.google.com/maps/search/?api=1&query='+query
-            p=PLACE_PHOTOS[i['id']].get(name)
-            media=f'<figure class="destination-place-photo"><img src="assets/img/{esc(p["path"])}" alt="{esc(p.get("alt",name))}" width="{p["width"]}" height="{p["height"]}" loading="lazy" decoding="async"></figure>' if p else '<div class="destination-place-photo destination-photo-pending"><span>Fotografía pendiente de incorporar</span></div>'
-            cards.append(f'<article class="destination-card destination-place">{media}<div class="destination-place-copy"><h3>{esc(name)}</h3><p>{esc(desc)}</p><a class="underlink" href="{esc(url)}" target="_blank" rel="noopener noreferrer">Localizar en el mapa <span aria-hidden="true">↗</span></a></div></article>')
-        headline,story=EDITORIAL[i['id']][index]
-        groups.append(f'<section class="destination-chapter" id="{anchor}"><div class="destination-chapter-heading"><span class="destination-chapter-number">0{index+1}</span><div><h2>{esc(label)}</h2><p>{esc(headline)}. {esc(story)}</p></div></div><div class="destination-grid">{"".join(cards)}</div></section>')
-    credited={p['source']:p for p in photos+list(PLACE_PHOTOS[i['id']].values()) if p.get('source')}
+ISLAND_SECTIONS=[
+    ('visitar-la-isla','Visitar la isla','Pueblos, lugares imprescindibles y gastronomía.'),
+    ('spots-y-playas','Spots y playas','Litoral, spots y previsión marítima.'),
+    ('ultimas-noticias','Últimas noticias','Actualidad y publicaciones de la isla.'),
+    ('proximos-eventos','Próximos eventos','Competiciones y calendario.'),
+    ('naturaleza','Naturaleza','Paisajes y espacios protegidos.'),
+]
+def island_url(i,slug=''):
+    return f'islas/{i["id"]}/{slug}.html' if slug else f'islas/{i["id"]}.html'
+
+def island_nav(i,current=None):
+    links=''.join(f'<a href="{island_url(i,slug)}"'+(' aria-current="page"' if slug==current else '')+f'>{label}</a>' for slug,label,_ in ISLAND_SECTIONS)
+    return f'<div class="container island-sub-navigation"><a class="island-back" href="{island_url(i)}">← {esc(i["name"])}</a><nav aria-label="Explorar {esc(i["name"])}">{links}</nav></div>'
+
+def island_credits(i,include_hero=False):
+    photos=(PHOTOS[i['id']] if include_hero else [])+list(PLACE_PHOTOS[i['id']].values())
+    credited={p['source']:p for p in photos if p.get('source')}
     credits=''.join(f'<li>{photo_credit(p)}</li>' for p in credited.values())
-    credits=f'<details class="destination-credits"><summary>Créditos de las fotografías</summary><ul>{credits}</ul><p>El resto pertenece al archivo histórico; autoría y derechos pendientes de revisión.</p></details>' if credits else '<p class="micro">Fotografías del archivo insular; autoría y derechos pendientes de revisión.</p>'
-    return f'''<section class="section container destination-intro destination-editorial"><div class="destination-intro-copy"><p class="eyebrow">GUÍA DE DESTINO · {esc(i["name"].upper())}</p><h2>Descubre la isla.</h2><p class="lead">{esc(g["intro"])}</p><nav class="destination-jump" aria-label="Explorar la guía de la isla"><a href="#costa">Playas y costa</a><a href="#naturaleza">Naturaleza</a><a href="#cultura">Cultura</a><a href="#mar-y-deporte">Mar y deporte</a><a href="#planifica">Planifica tu visita</a></nav></div></section><div class="container destination-organized" id="imprescindibles">{"".join(groups)}</div>''', f'''<section class="section section-pale" id="planifica"><div class="container">{heading("ANTES DE SALIR","Planifica tu visita.")}<div class="destination-planning"><article class="info-panel"><h3>Recomendaciones</h3><p>{esc(g["tip"])}</p>{source("https://www.holaislascanarias.com/","Turismo oficial de Canarias")}</article><article class="info-panel"><h3>Sabores locales</h3><p>{esc(g["food"])}</p>{source("https://www.holaislascanarias.com/directorio-de-servicios/","Directorio turístico oficial")}</article></div>{credits}<p class="micro destination-caption">Textos propios de Surf Islas Canarias. Referencias editoriales: Turismo de Canarias y Viajeros Callejeros. Consulta las fuentes oficiales para permisos y accesos.</p></div></section>'''
+    archive='<p>Las fotografías del archivo histórico de las cabeceras tienen autoría y derechos pendientes de revisión.</p>' if include_hero else ''
+    return f'<details class="destination-credits"><summary>Créditos de las fotografías</summary><ul>{credits}</ul>{archive}</details>'
+
+def island_cover(i,slug):
+    places=GUIDES[i['id']]['places']
+    kind={'visitar-la-isla':'Cultura','spots-y-playas':'Costa','ultimas-noticias':'Cultura','proximos-eventos':'Costa','naturaleza':'Naturaleza'}[slug]
+    matches=[name for name,k,_ in places if k==kind]
+    if slug in ('ultimas-noticias','proximos-eventos') and len(matches)>1: name=matches[1]
+    elif slug=='ultimas-noticias' and len(matches)==1:
+        name=next(name for name,k,_ in places if k=='Naturaleza')
+    else:name=matches[0]
+    return PLACE_PHOTOS[i['id']][name]
+
+def island_portal(i):
+    g=GUIDES[i['id']]
+    tiles=[]
+    for slug,label,desc in ISLAND_SECTIONS:
+        p=island_cover(i,slug)
+        tiles.append(f'<a class="island-portal-tile" href="{island_url(i,slug)}"><img src="assets/img/{esc(p["path"])}" alt="" width="{p["width"]}" height="{p["height"]}" loading="lazy" decoding="async"><div class="island-portal-copy"><h2>{label}</h2><p>{desc}</p><span class="island-portal-arrow" aria-hidden="true">→</span></div></a>')
+    return f'<section class="island-hero island-hero-editorial">{island_hero_slideshow(i)}<div class="container"><p class="eyebrow">ISLAS CANARIAS</p><h1>{esc(i["name"])}</h1><p>{esc(i["title"])}</p></div></section><section class="container island-portal"><p class="island-portal-intro">{esc(g["intro"])}</p><nav class="island-portal-grid" aria-label="Explorar {esc(i["name"])}">{"".join(tiles)}</nav>{island_credits(i,True)}<div class="actions"><a class="underlink" href="islas.html">← Todas las islas</a></div></section>'
+
+def place_cards(i,kinds=None):
+    cards=[]
+    for name,kind,desc in GUIDES[i['id']]['places']:
+        if kinds and kind not in kinds:continue
+        p=PLACE_PHOTOS[i['id']][name]
+        url='https://www.google.com/maps/search/?api=1&query='+quote_plus(name+', '+i['name']+', Canarias, España')
+        cards.append(f'<article class="destination-card destination-place"><figure class="destination-place-photo"><img src="assets/img/{esc(p["path"])}" alt="{esc(p.get("alt",name))}" width="{p["width"]}" height="{p["height"]}" loading="lazy" decoding="async"></figure><div class="destination-place-copy"><h3>{esc(name)}</h3><p>{esc(desc)}</p><a class="underlink" href="{esc(url)}" target="_blank" rel="noopener noreferrer">Localizar en el mapa <span aria-hidden="true">↗</span></a></div></article>')
+    return f'<div class="destination-grid">{"".join(cards)}</div>'
+
+def island_subpage(i,slug,label,desc,content):
+    p=island_cover(i,slug)
+    hero=f'<section class="island-sub-hero"><img src="assets/img/{esc(p["path"])}" alt="" width="{p["width"]}" height="{p["height"]}" fetchpriority="high" decoding="async"><div class="container"><p class="eyebrow">{esc(i["name"].upper())}</p><h1>{esc(label)}</h1><p>{esc(desc)}</p></div></section>'
+    return hero+island_nav(i,slug)+f'<div class="container island-sub-content destination-organized">{content}{island_credits(i)}<div class="actions island-sub-bottom">{button(island_url(i),"Volver a "+i["name"],"outline")}</div></div>'
 
 def spot_card(s):
     return f'<article class="spot-card" data-island="{s["island"]}" data-sports="{" ".join(s["sports"])}" data-level="{s["group"]}" data-name="{esc(s["name"].lower())}"><div class="card-meta"><span>{ISLANDS[s["island"]]["name"]}</span><span>{s["bottom"]}</span></div><h3><a href="spots/{s["id"]}.html">{s["name"]}</a></h3><p>{s["text"]}</p><div class="tag-row">'+''.join(f'<span class="tag">{SPORTS[x]["name"]}</span>' for x in s['sports'])+f'</div><p class="level">{s["level"]}</p><div class="card-actions"><a class="underlink" href="spots/{s["id"]}.html">Ver ficha</a><button class="map-link" data-map-spot="{s["id"]}">Ver en mapa</button></div></article>'
@@ -104,7 +136,7 @@ def page(path,title,body,description,active=None,map_enabled=False):
     def versioned(asset):
         return prefix+asset+'?v='+sha256((ROOT/asset).read_bytes()).hexdigest()[:12]
     forecast_assets='<link rel="stylesheet" href="assets/css/forecast-notices-v2.css">' if path=='prevision.html' else ''
-    island_hero_assets=f'<link rel="stylesheet" href="{prefix}assets/css/island-hero-slider-v3.css"><script src="{prefix}assets/js/island-hero-slider-v1.js" defer></script>' if path.startswith('islas/') else ''
+    island_hero_assets=f'<link rel="stylesheet" href="{prefix}assets/css/island-portal-v1.css"><script src="{prefix}assets/js/island-hero-slider-v1.js" defer></script><script src="{prefix}assets/js/island-portal-v1.js" defer></script>' if path.startswith('islas/') else ''
     html=f'''<!doctype html>
 <html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#082d43"><meta name="description" content="{esc(description)}"><title>{esc(title)} · Surf Islas Canarias</title><meta property="og:title" content="{esc(title)} · Surf Islas Canarias"><meta property="og:description" content="{esc(description)}"><meta property="og:type" content="website"><meta property="og:url" content="{absolute}"><meta property="og:image" content="https://{B['domain']}/assets/img/hero.webp"><link rel="canonical" href="{absolute}"><link rel="icon" type="image/png" href="{prefix}assets/img/logo.png"><link rel="stylesheet" href="{versioned("assets/css/style.css")}">{f'<link rel="stylesheet" href="{prefix}assets/vendor/leaflet/leaflet.css"><script src="{prefix}assets/vendor/leaflet/leaflet.js" defer></script>' if map_enabled else ''}<script type="application/ld+json">{json.dumps(structured,ensure_ascii=False)}</script><script src="{versioned("assets/js/content.js")}" defer></script><script src="{versioned("assets/js/app.js")}" defer></script>{forecast_assets}{island_hero_assets}</head>
 <body data-root="{prefix or './'}"><a class="skip-link" href="#contenido">Saltar al contenido</a><div class="topbar"><div class="container"><span>CANARIAS · OLAS · VIENTO · COMUNIDAD</span><a href="{B['instagram']}" target="_blank" rel="noopener noreferrer">@surfislascanarias</a></div></div><header class="site-header"><div class="container header-inner"><a class="brand" href="{prefix}index.html"><img src="{prefix}assets/img/logo.png" width="58" height="58" alt=""><span>SURF ISLAS<small>CANARIAS</small></span></a><nav class="desktop-nav" aria-label="Navegación principal">{nav}</nav><button type="button" class="menu-button" aria-controls="site-menu" aria-expanded="false" aria-label="Abrir menú"><span class="menu-label">Menú</span><span class="menu-symbol" aria-hidden="true">☰</span></button></div><nav id="site-menu" class="site-menu container" aria-label="Todas las secciones">{menu}</nav></header><main id="contenido">{body}</main>
@@ -121,12 +153,10 @@ page('index.html','Inicio',home,'La comunidad de Surf Islas Canarias: descubre i
 
 page('islas.html','Las ocho islas',intro('DESCUBRE EL ARCHIPIÉLAGO','Ocho islas.<br>Un mismo océano.','Cada isla tiene su ritmo, su costa y su forma de acercarse al Atlántico.')+f'<section class="section container">{island_grid()}</section>','Guía de las ocho Islas Canarias y su relación con el surf, los deportes náuticos y el territorio.','islas.html')
 for i in D['islands']:
-    spots=[s for s in D['spots'] if s['island']==i['id']]
-    body=f'<section class="island-hero island-hero-editorial">{island_hero_slideshow(i)}<div class="container"><p class="eyebrow">ISLAS CANARIAS</p><h1>{i["name"]}</h1><p>{i["title"]}</p></div></section>'+destination_guide(i)[0]+f'<section class="section container" id="mar-y-deporte"><div class="island-intro destination-sport-intro"><div><p class="eyebrow">MAR Y DEPORTE</p><h2>Vive el Atlántico.</h2></div><div><p>{i["text"]}</p><p class="destination-sea">{esc(GUIDES[i["id"]]["sea"])}</p><div class="actions">{button("prevision.html?spot="+(spots[0]["id"] if spots else next(s["id"] for s in D["forecastLocations"] if s["island"]==i["id"])),"Consultar previsión marítima","primary")}</div></div></div>'+ (f'<div class="spot-grid">{"".join(spot_card(s) for s in spots)}</div>' if spots else '<div class="info-panel"><h3>Explora con información local.</h3><p>Esta guía todavía no incluye fichas verificadas de spots en esta isla. Consulta los servicios deportivos y la información turística local para planificar tu actividad.</p>'+source('https://www.holaislascanarias.com/','Información turística oficial')+'</div>')+f'<div class="actions island-bottom">{button("spots.html?isla="+i["id"],"Ver el directorio","outline")}{button("islas.html","Volver a las islas","text-button")}</div></section>'+destination_guide(i)[1]
-    page(f'islas/{i["id"]}.html',i['name'],body,GUIDES[i['id']]['intro'],'islas.html')
-    legacy_name=i['legacy']
-    if legacy_name!=i['id']:
-        page(f'islas/{legacy_name}.html',i['name'],body,GUIDES[i['id']]['intro'],'islas.html')
+    body=island_portal(i)
+    page(island_url(i),i['name'],body,GUIDES[i['id']]['intro'],'islas.html')
+    if i['legacy']!=i['id']:
+        page(f'islas/{i["legacy"]}.html',i['name'],body,GUIDES[i['id']]['intro'],'islas.html')
 
 filters=f'''<form id="spot-filters" class="filter-bar" aria-label="Filtrar spots"><label>Buscar spot<input type="search" id="spot-search" placeholder="Famara, El Confital…"></label><label>Isla<select id="spot-island"><option value="">Todas las islas</option>{select_options(D['islands'])}</select></label><label>Modalidad<select id="spot-sport"><option value="">Todas</option>{select_options(D['sports'])}</select></label><label>Nivel orientativo<select id="spot-level"><option value="">Todos</option><option value="iniciacion">Iniciación acompañada</option><option value="intermedio">Intermedio</option><option value="experto">Experto</option></select></label><button type="reset" class="button outline">Limpiar</button></form>'''
 body=intro('DIRECTORIO DE SPOTS','Encuentra tu próximo entorno.','Busca por isla, modalidad y nivel. La selección del spot también depende de las condiciones del día.')+f'<section class="section container">{filters}<p id="spot-count" class="result-count" aria-live="polite">13 spots en la guía</p><div class="spot-grid" id="spot-results">{"".join(spot_card(s) for s in D["spots"])}</div><div id="spot-empty" class="info-panel" hidden><h2>No hay fichas con esos filtros.</h2><p>Prueba otra isla o modalidad. La guía irá creciendo con información contrastada.</p></div>{map_block()}<p class="editorial-note">Los niveles son orientativos y no garantizan condiciones aptas. Si empiezas, aprende con una escuela y sigue las indicaciones locales.</p></section>'
@@ -170,6 +200,33 @@ article_contents={
 for slug,tag,title,txt,im in articles:
     body=intro(tag,title,txt)+f'<article class="article-content container"><p class="article-meta">Surf Islas Canarias · Revisado el 8 octubre 2026</p>{article_contents[slug]}<div class="actions">{button("prevision.html" if slug=="leer-la-prevision" else "eventos.html" if slug=="fronton-king-2026" else "spots.html","Explorar la web","outline")}</div></article>'
     page(f'articulos/{slug}.html',title,body,txt,'blog.html')
+
+# Catálogo editorial existente, sin inventar noticias ni fechas.
+ARTICLE_ISLANDS={'fronton-king-2026':'gran-canaria'}
+EVENT_SNAPSHOT='2026-12-04'
+for i in D['islands']:
+    g=GUIDES[i['id']]
+    spots=[s for s in D['spots'] if s['island']==i['id']]
+    forecast_id=spots[0]['id'] if spots else next(s['id'] for s in D['forecastLocations'] if s['island']==i['id'])
+    visit=f'<p class="island-sub-lead">{esc(g["intro"])}</p><h2>Lugares imprescindibles</h2>{place_cards(i)}<div class="destination-planning island-practical"><article class="info-panel"><h3>Recomendaciones</h3><p>{esc(g["tip"])}</p>{source("https://www.holaislascanarias.com/","Turismo oficial de Canarias")}</article><article class="info-panel"><h3>Sabores locales</h3><p>{esc(g["food"])}</p>{source("https://www.holaislascanarias.com/directorio-de-servicios/","Directorio turístico oficial")}</article></div>'
+    sport_cards=''.join(spot_card(s).replace(f'<button class="map-link" data-map-spot="{s["id"]}">Ver en mapa</button>',f'<a class="map-link" href="spots.html?isla={i["id"]}#spot-map">Ver mapa de la isla</a>') for s in spots)
+    sports_section=f'<div class="spot-grid">{sport_cards}</div>' if spots else '<p class="info-panel">Todavía no hay fichas deportivas verificadas de esta isla. Consulta profesionales locales antes de practicar actividades en el mar.</p>'
+    beaches=f'<p class="island-sub-lead">{esc(g["sea"])}</p><div class="actions island-sub-actions">{button("prevision.html?spot="+forecast_id,"Consultar previsión marítima","primary")}{button("spots.html?isla="+i["id"],"Directorio y mapa","outline")}</div><h2>Playas y litoral</h2>{place_cards(i,{"Costa"})}<h2>Spots deportivos de la guía</h2>{sports_section}<p class="micro">Los lugares de visita no son necesariamente spots deportivos ni zonas seguras para el baño. Consulta condiciones, accesos y avisos oficiales.</p>'
+    local_articles=[a for a in articles if ARTICLE_ISLANDS.get(a[0])==i['id']]
+    news_cards=''.join(f'<article class="news-card">{image(im,"Imagen de archivo")}<div><p class="eyebrow">{tag} · ARCHIVO EDITORIAL</p><h2><a href="articulos/{slug}.html">{title}</a></h2><p>{txt}</p><a class="underlink" href="articulos/{slug}.html">Leer artículo</a></div></article>' for slug,tag,title,txt,im in local_articles)
+    news=f'<div class="news-grid">{news_cards}</div>' if news_cards else '<div class="info-panel"><h2>Sin noticias locales publicadas</h2><p>Por ahora no hay noticias de esta isla en nuestro catálogo editorial.</p></div>'
+    news+='<div class="actions island-sub-actions">'+button('blog.html','Ver todas las noticias y guías','outline')+button(B['instagram'],'Seguir la actualidad en Instagram','primary',True)+'</div>'
+    local=[e for e in D['events'] if e['island']==i['id']]
+    confirmed=sorted([e for e in local if e['start'] and (e['end'] or e['start'])>=EVENT_SNAPSHOT],key=lambda e:e['start'])
+    pending=[e for e in local if not e['start']]
+    events='<div class="island-event-list" data-island-upcoming>'
+    events+=''.join(f'<div data-event-until="{esc(e["end"] or e["start"])}">{event_card(e)}</div>' for e in confirmed)
+    events+=f'<div class="info-panel" data-island-event-empty{" hidden" if confirmed else ""}><h2>Sin próximas fechas confirmadas</h2><p>No hay próximas fechas publicadas en nuestro calendario para esta isla.</p></div></div>'
+    if pending:events+='<h2>Próximas ediciones y proyectos por confirmar</h2><p class="micro">Las siguientes citas no tienen fecha confirmada en nuestro catálogo. Los proyectos no equivalen a eventos autorizados.</p><div class="island-event-list">'+''.join(event_card(e) for e in pending)+'</div>'
+    events+='<div class="actions island-sub-actions">'+button('eventos.html','Ver calendario general','outline')+button('campeonatos.html','Calendarios federativos','outline')+'</div>'
+    nature=f'<p class="island-sub-lead">{esc(EDITORIAL[i["id"]][1][1])}</p><h2>Paisajes y espacios naturales</h2>{place_cards(i,{"Naturaleza"})}<div class="info-panel island-practical"><h3>Antes de salir</h3><p>{esc(g["tip"])}</p>{source("https://www.holaislascanarias.com/","Información turística oficial")}</div>'
+    for (slug,label,desc),section in zip(ISLAND_SECTIONS,[visit,beaches,news,events,nature]):
+        page(island_url(i,slug),label+' · '+i['name'],island_subpage(i,slug,label,desc,section),desc+' '+i['name']+'.','islas.html')
 
 body=intro('IMÁGENES Y CULTURA DEL MAR','Nuestra mirada, en imágenes.','Material visual de Surf Islas Canarias y acceso a la conversación en nuestras redes.')+f'<section class="section container"><div class="gallery"><button class="gallery-item" data-lightbox="assets/img/hero.webp" data-caption="El Confital · Archivo de la marca">{image("hero.webp","Ola en El Confital")}<span>El Confital · Gran Canaria</span></button>'+''.join(f'<button class="gallery-item" data-lightbox="assets/img/mapa-comunidad-{n}.jpg" data-caption="Mapa de {name} · Material del archivo de la marca">{image(f"mapa-comunidad-{n}.jpg",f"Mapa gráfico de spots de {name}")}<span>{name} · Mapas de la comunidad</span></button>' for n,name in [(2,'Lanzarote'),(3,'Fuerteventura'),(4,'Tenerife'),(5,'Gran Canaria'),(6,'Lanzarote')])+f'</div><div class="social-links">{button(B["instagram"],"Instagram","primary",True)}{button(B["tiktok"],"TikTok","outline",True)}{button(B["facebook"],"Facebook","outline",True)}</div></section><dialog id="lightbox" class="lightbox"><button class="dialog-close" aria-label="Cerrar imagen">×</button><img id="lightbox-image" alt=""><p id="lightbox-caption"></p></dialog>'
 page('multimedia.html','Multimedia',body,'Fotografías, mapas gráficos y canales sociales de Surf Islas Canarias.','multimedia.html')
