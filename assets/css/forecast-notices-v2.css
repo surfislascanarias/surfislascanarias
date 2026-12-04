@@ -1,9 +1,10 @@
 /* Previsión: ayuda antes del selector y avisos discretos a ancho completo. */
-.forecast-dashboard .forecast-help{display:flex;align-items:center;margin:0 0 20px}
-.forecast-dashboard .forecast-help .underlink{font-size:.95rem;font-weight:700;color:var(--ocean);padding-bottom:3px}
+.section.forecast-dashboard{padding-top:36px}
+.forecast-dashboard .forecast-help{display:flex;align-items:center;margin:0 0 24px}
+.forecast-dashboard .forecast-help .underlink{font-size:clamp(1.5rem,2.6vw,2.25rem);font-weight:800;letter-spacing:-.025em;line-height:1.2;color:var(--navy);padding-bottom:5px;border-bottom:2px solid var(--orange)}
 .forecast-dashboard .forecast-help .underlink:hover{color:var(--navy)}
 .forecast-dashboard .forecast-notes{font-size:.78rem;line-height:1.65;color:var(--muted);margin-top:24px;padding:0;border:0;background:transparent;width:100%}
 .forecast-dashboard .forecast-notes p{font-size:inherit;line-height:inherit;max-width:none;width:100%;margin:0 0 5px}
 .forecast-dashboard .forecast-notes .forecast-notes-label{font-weight:700;margin-bottom:6px;color:var(--muted)}
 .forecast-dashboard .forecast-notes .source-link{display:inline;font-size:inherit;line-height:inherit;margin:0}
-@media(max-width:550px){.forecast-dashboard .forecast-help{margin-bottom:16px}.forecast-dashboard .forecast-notes{font-size:.78rem;line-height:1.7}}
+@media(max-width:550px){.section.forecast-dashboard{padding-top:24px}.forecast-dashboard .forecast-help{margin-bottom:20px}.forecast-dashboard .forecast-notes{font-size:.78rem;line-height:1.7}}
