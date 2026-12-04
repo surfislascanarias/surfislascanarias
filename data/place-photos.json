@@ -624,6 +624,20 @@
       "source": "https://commons.wikimedia.org/wiki/File:Monta%C3%B1a_Bermeja-La_Graciosa_02.jpg",
       "changes": "Recorte a 4:3, redimensionada y convertida a WebP.",
       "place": "Montaña Bermeja"
+    },
+    "Playa de La Francesa": {
+      "path": "places/la-graciosa-playa-de-la-francesa.webp",
+      "width": 960,
+      "height": 720,
+      "originalWidth": 1280,
+      "originalHeight": 960,
+      "author": "Robertpba",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source": "https://commons.wikimedia.org/wiki/File:Monta%C3%B1a_Amarilla_as_viewed_from_Baya_Francesa,_La_Graciosa,_Canary_Islands.jpg",
+      "changes": "Recorte a 4:3, redimensionada y convertida a WebP.",
+      "place": "Playa de La Francesa",
+      "alt": "Vista desde la bahía de La Francesa hacia Montaña Amarilla"
     }
   }
 }
