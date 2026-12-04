@@ -1,46 +1,695 @@
 {
   "updated": "2026-10-08",
-  "brand": {"name":"Surf Islas Canarias","instagram":"https://www.instagram.com/surfislascanarias/","facebook":"https://www.facebook.com/surfcanaria","tiktok":"https://www.tiktok.com/@surfislascanarias","domain":"www.surfislascanarias.com"},
+  "brand": {
+    "name": "Surf Islas Canarias",
+    "instagram": "https://www.instagram.com/surfislascanarias/",
+    "facebook": "https://www.facebook.com/surfcanaria",
+    "tiktok": "https://www.tiktok.com/@surfislascanarias",
+    "domain": "www.surfislascanarias.com"
+  },
   "islands": [
-    {"id":"gran-canaria","name":"Gran Canaria","legacy":"gran-canaria","image":"gran-canaria.webp","title":"Ciudad, costa y olas con carácter.","text":"La vida de Las Canteras y los fondos volcánicos de El Confital conviven con el bodyboard de Gáldar y el windsurf de Pozo Izquierdo.","lat":28.10,"lon":-15.55},
-    {"id":"tenerife","name":"Tenerife","legacy":"tenerife","image":"tenerife.webp","title":"Del norte atlántico al viento del sur.","text":"Las Américas, El Socorro y El Médano muestran distintas formas de vivir el mar: surf sobre fondo volcánico, playas abiertas y deportes de viento.","lat":28.30,"lon":-16.56},
-    {"id":"lanzarote","name":"Lanzarote","legacy":"lanzarote","image":"lanzarote.webp","title":"El océano encuentra el paisaje volcánico.","text":"Famara, San Juan y La Santa forman parte de una costa con identidad propia. Lanzarote es también el territorio previsto para el proyecto LWF2027.","lat":29.04,"lon":-13.63},
-    {"id":"fuerteventura","name":"Fuerteventura","legacy":"fuerteventura","image":"fuerteventura.webp","title":"Arena, viento y horizontes abiertos.","text":"El Cotillo y el entorno de Corralejo son referencias del surf. Sotavento conecta la isla con la escena internacional de los deportes de viento.","lat":28.40,"lon":-14.00},
-    {"id":"la-palma","name":"La Palma","legacy":"lapalma","image":"la-palma.webp","title":"Una costa para conocer despacio.","text":"La isla bonita tiene una estrecha relación con el Atlántico. Para practicar actividades náuticas, consulta los accesos, las condiciones y la oferta local autorizada.","lat":28.68,"lon":-17.85},
-    {"id":"la-gomera","name":"La Gomera","legacy":"lagomera","image":"la-gomera.webp","title":"El mar, a otra escala.","text":"Acantilados y localidades costeras definen su relación con el océano. Explora el litoral con información local y respeto a los espacios naturales.","lat":28.10,"lon":-17.20},
-    {"id":"el-hierro","name":"El Hierro","legacy":"elhierro","image":"el-hierro.webp","title":"Volcán y Atlántico, sin atajos.","text":"Un territorio marcado por su costa volcánica. El conocimiento del entorno y las indicaciones locales son esenciales para acercarse al mar.","lat":27.75,"lon":-18.00},
-    {"id":"la-graciosa","name":"La Graciosa","legacy":"lagraciosa","image":"la-graciosa.webp","title":"Un pequeño territorio, un gran océano.","text":"Parte del archipiélago Chinijo, con un litoral que merece especial cuidado. Consulta las actividades permitidas y las condiciones antes de organizar una visita.","lat":29.25,"lon":-13.51}
+    {
+      "id": "gran-canaria",
+      "name": "Gran Canaria",
+      "legacy": "gran-canaria",
+      "image": "gran-canaria.webp",
+      "title": "Ciudad, costa y olas con carácter.",
+      "text": "La vida de Las Canteras y los fondos volcánicos de El Confital conviven con el bodyboard de Gáldar y el windsurf de Pozo Izquierdo.",
+      "lat": 28.1,
+      "lon": -15.55
+    },
+    {
+      "id": "tenerife",
+      "name": "Tenerife",
+      "legacy": "tenerife",
+      "image": "tenerife.webp",
+      "title": "Del norte atlántico al viento del sur.",
+      "text": "Las Américas, El Socorro y El Médano muestran distintas formas de vivir el mar: surf sobre fondo volcánico, playas abiertas y deportes de viento.",
+      "lat": 28.3,
+      "lon": -16.56
+    },
+    {
+      "id": "lanzarote",
+      "name": "Lanzarote",
+      "legacy": "lanzarote",
+      "image": "lanzarote.webp",
+      "title": "El océano encuentra el paisaje volcánico.",
+      "text": "Famara, San Juan y La Santa forman parte de una costa con identidad propia. Lanzarote es también el territorio previsto para el proyecto LWF2027.",
+      "lat": 29.04,
+      "lon": -13.63
+    },
+    {
+      "id": "fuerteventura",
+      "name": "Fuerteventura",
+      "legacy": "fuerteventura",
+      "image": "fuerteventura.webp",
+      "title": "Arena, viento y horizontes abiertos.",
+      "text": "El Cotillo y el entorno de Corralejo son referencias del surf. Sotavento conecta la isla con la escena internacional de los deportes de viento.",
+      "lat": 28.4,
+      "lon": -14
+    },
+    {
+      "id": "la-palma",
+      "name": "La Palma",
+      "legacy": "lapalma",
+      "image": "la-palma.webp",
+      "title": "Una costa para conocer despacio.",
+      "text": "La isla bonita tiene una estrecha relación con el Atlántico. Para practicar actividades náuticas, consulta los accesos, las condiciones y la oferta local autorizada.",
+      "lat": 28.68,
+      "lon": -17.85
+    },
+    {
+      "id": "la-gomera",
+      "name": "La Gomera",
+      "legacy": "lagomera",
+      "image": "la-gomera.webp",
+      "title": "El mar, a otra escala.",
+      "text": "Acantilados y localidades costeras definen su relación con el océano. Explora el litoral con información local y respeto a los espacios naturales.",
+      "lat": 28.1,
+      "lon": -17.2
+    },
+    {
+      "id": "el-hierro",
+      "name": "El Hierro",
+      "legacy": "elhierro",
+      "image": "el-hierro.webp",
+      "title": "Volcán y Atlántico, sin atajos.",
+      "text": "Un territorio marcado por su costa volcánica. El conocimiento del entorno y las indicaciones locales son esenciales para acercarse al mar.",
+      "lat": 27.75,
+      "lon": -18
+    },
+    {
+      "id": "la-graciosa",
+      "name": "La Graciosa",
+      "legacy": "lagraciosa",
+      "image": "la-graciosa.webp",
+      "title": "Un pequeño territorio, un gran océano.",
+      "text": "Parte del archipiélago Chinijo, con un litoral que merece especial cuidado. Consulta las actividades permitidas y las condiciones antes de organizar una visita.",
+      "lat": 29.25,
+      "lon": -13.51
+    }
   ],
-  "sports":[
-    {"id":"surf","name":"Surf","tag":"OLAS","text":"Lectura del mar, remada y equilibrio. Desde la primera espuma hasta las olas de fondo volcánico.","detail":"Una tabla, una ola y muchas formas de progresar. Empieza con una escuela y elige un entorno acorde a tu experiencia. En los spots compartidos, respeta las prioridades y a las personas que ya están en el agua."},
-    {"id":"bodyboard","name":"Bodyboard","tag":"OLAS","text":"Una forma directa de conectar con la ola, con una fuerte tradición en Canarias.","detail":"Se practica tumbado sobre una tabla corta, con aletas para impulsarse. El nivel de exigencia cambia mucho entre una playa de arena y un arrecife como El Frontón. La Cícer, El Confital y Gáldar representan distintos entornos del bodyboard canario."},
-    {"id":"longboard","name":"Longboard","tag":"OLAS","text":"Líneas amplias y estilo sobre una tabla larga. Otra manera de leer la pared.","detail":"Su mayor longitud permite una experiencia distinta sobre la ola. La elección de material, la técnica y las condiciones deben acompañar tu nivel. Comparte el pico con cuidado: las tablas largas necesitan espacio y control."},
-    {"id":"sup","name":"SUP","tag":"REMO","text":"Stand Up Paddle: remar de pie, explorar la costa o entrar en las olas.","detail":"El SUP combina equilibrio y propulsión con remo. Las travesías y el SUP de olas requieren preparación diferente. Consulta el viento y la distancia a la costa antes de salir; el viento de tierra puede alejarte rápidamente."},
-    {"id":"windsurf","name":"Windsurf","tag":"VIENTO","text":"Tabla y vela para navegar con los alisios. Pozo Izquierdo forma parte de su identidad.","detail":"Una vela unida a la tabla transforma el viento en navegación. Existen modalidades de iniciación, freeride, slalom y olas. Elige una zona adecuada al nivel, con conocimiento de entradas, salidas y direcciones del viento."},
-    {"id":"kitesurf","name":"Kitesurf","tag":"VIENTO","text":"Una cometa, una tabla y espacio para navegar. Viento y técnica en equilibrio.","detail":"La cometa genera la tracción. El aprendizaje con profesionales, el espacio para lanzar y aterrizar y el respeto a las zonas de baño son esenciales. Consulta las restricciones locales antes de preparar tu material."},
-    {"id":"wingfoil","name":"Wingfoil","tag":"VIENTO + FOIL","text":"Navegar con un ala de mano y una tabla con hidroala.","detail":"El wing genera tracción y el foil eleva la tabla. La profundidad, el espacio disponible y la separación de otros usuarios importan especialmente. El proyecto LWF2027 contempla los deportes de viento dentro de una propuesta todavía en desarrollo."},
-    {"id":"foil","name":"Surf foil","tag":"OLAS + FOIL","text":"Una hidroala bajo la tabla cambia la forma de aprovechar la energía del agua.","detail":"El foil requiere control específico y espacio libre alrededor. Sus componentes rígidos y la profundidad necesaria hacen imprescindible escoger un lugar compatible con esta práctica y con los demás usuarios."},
-    {"id":"skimboard","name":"Skimboard","tag":"ORILLA","text":"Deslizarse desde la orilla sobre una fina capa de agua.","detail":"Se practica en la orilla con una tabla compacta. El estado de la arena, la pendiente de la playa y la presencia de bañistas determinan la zona de práctica. Mantén distancia de las personas y evita zonas concurridas."}
+  "sports": [
+    {
+      "id": "surf",
+      "name": "Surf",
+      "tag": "OLAS",
+      "text": "Lectura del mar, remada y equilibrio. Desde la primera espuma hasta las olas de fondo volcánico.",
+      "detail": "Una tabla, una ola y muchas formas de progresar. Empieza con una escuela y elige un entorno acorde a tu experiencia. En los spots compartidos, respeta las prioridades y a las personas que ya están en el agua."
+    },
+    {
+      "id": "bodyboard",
+      "name": "Bodyboard",
+      "tag": "OLAS",
+      "text": "Una forma directa de conectar con la ola, con una fuerte tradición en Canarias.",
+      "detail": "Se practica tumbado sobre una tabla corta, con aletas para impulsarse. El nivel de exigencia cambia mucho entre una playa de arena y un arrecife como El Frontón. La Cícer, El Confital y Gáldar representan distintos entornos del bodyboard canario."
+    },
+    {
+      "id": "longboard",
+      "name": "Longboard",
+      "tag": "OLAS",
+      "text": "Líneas amplias y estilo sobre una tabla larga. Otra manera de leer la pared.",
+      "detail": "Su mayor longitud permite una experiencia distinta sobre la ola. La elección de material, la técnica y las condiciones deben acompañar tu nivel. Comparte el pico con cuidado: las tablas largas necesitan espacio y control."
+    },
+    {
+      "id": "sup",
+      "name": "SUP",
+      "tag": "REMO",
+      "text": "Stand Up Paddle: remar de pie, explorar la costa o entrar en las olas.",
+      "detail": "El SUP combina equilibrio y propulsión con remo. Las travesías y el SUP de olas requieren preparación diferente. Consulta el viento y la distancia a la costa antes de salir; el viento de tierra puede alejarte rápidamente."
+    },
+    {
+      "id": "windsurf",
+      "name": "Windsurf",
+      "tag": "VIENTO",
+      "text": "Tabla y vela para navegar con los alisios. Pozo Izquierdo forma parte de su identidad.",
+      "detail": "Una vela unida a la tabla transforma el viento en navegación. Existen modalidades de iniciación, freeride, slalom y olas. Elige una zona adecuada al nivel, con conocimiento de entradas, salidas y direcciones del viento."
+    },
+    {
+      "id": "kitesurf",
+      "name": "Kitesurf",
+      "tag": "VIENTO",
+      "text": "Una cometa, una tabla y espacio para navegar. Viento y técnica en equilibrio.",
+      "detail": "La cometa genera la tracción. El aprendizaje con profesionales, el espacio para lanzar y aterrizar y el respeto a las zonas de baño son esenciales. Consulta las restricciones locales antes de preparar tu material."
+    },
+    {
+      "id": "wingfoil",
+      "name": "Wingfoil",
+      "tag": "VIENTO + FOIL",
+      "text": "Navegar con un ala de mano y una tabla con hidroala.",
+      "detail": "El wing genera tracción y el foil eleva la tabla. La profundidad, el espacio disponible y la separación de otros usuarios importan especialmente. El proyecto LWF2027 contempla los deportes de viento dentro de una propuesta todavía en desarrollo."
+    },
+    {
+      "id": "foil",
+      "name": "Surf foil",
+      "tag": "OLAS + FOIL",
+      "text": "Una hidroala bajo la tabla cambia la forma de aprovechar la energía del agua.",
+      "detail": "El foil requiere control específico y espacio libre alrededor. Sus componentes rígidos y la profundidad necesaria hacen imprescindible escoger un lugar compatible con esta práctica y con los demás usuarios."
+    },
+    {
+      "id": "skimboard",
+      "name": "Skimboard",
+      "tag": "ORILLA",
+      "text": "Deslizarse desde la orilla sobre una fina capa de agua.",
+      "detail": "Se practica en la orilla con una tabla compacta. El estado de la arena, la pendiente de la playa y la presencia de bañistas determinan la zona de práctica. Mantén distancia de las personas y evita zonas concurridas."
+    }
   ],
-  "spots":[
-    {"id":"la-cicer","name":"La Cícer","island":"gran-canaria","sports":["surf","bodyboard","longboard"],"level":"Iniciación acompañada / intermedio","group":"iniciacion","bottom":"Arena","lat":28.127,"lon":-15.449,"image":"hero.webp","text":"La zona sur de Las Canteras reúne escuelas y una comunidad que vive el surf dentro de la ciudad.","source":"https://www.holaislascanarias.com/experiencias/teletrabajar-en-las-islas-canarias-meca-del-surf-en-europa/"},
-    {"id":"el-confital","name":"El Confital","island":"gran-canaria","sports":["surf","bodyboard"],"level":"Experto","group":"experto","bottom":"Reef volcánico","lat":28.167,"lon":-15.434,"image":"hero.webp","text":"Una derecha exigente sobre fondo volcánico al norte de Las Canteras. El conocimiento local es especialmente importante.","source":"https://www.holaislascanarias.com/surf/gran-canaria/el-confital/"},
-    {"id":"el-fronton","name":"El Frontón","island":"gran-canaria","sports":["bodyboard"],"level":"Experto","group":"experto","bottom":"Arrecife volcánico","lat":28.159104,"lon":-15.668467,"image":"confital.webp","text":"Una ola de referencia del bodyboard en Gáldar. Escenario del Frontón King, con fondo poco profundo y gran exigencia técnica.","source":"https://frontonking.com/es"},
-    {"id":"pozo-izquierdo","name":"Pozo Izquierdo","island":"gran-canaria","sports":["windsurf"],"level":"Intermedio / experto","group":"intermedio","bottom":"Piedra y costa volcánica","lat":27.823,"lon":-15.423,"image":"gran-canaria.webp","text":"Un enclave vinculado al windsurf y a los alisios, con servicios especializados y una comunidad deportiva consolidada.","source":"https://www.holaislascanarias.com/windsurf/gran-canaria/pozo-izquierdo/"},
-    {"id":"las-palmeras","name":"Las Palmeras · Las Américas","island":"tenerife","sports":["surf","bodyboard","sup"],"level":"Intermedio / experto","group":"intermedio","bottom":"Reef volcánico","lat":28.061,"lon":-16.736,"image":"tenerife.webp","text":"La izquierda de Las Palmeras, en Playa de las Américas, es una de las referencias del surf del sur de Tenerife.","source":"https://www.holaislascanarias.com/surf/tenerife/izquierda-de-las-palmeras/"},
-    {"id":"el-socorro","name":"El Socorro","island":"tenerife","sports":["surf","bodyboard"],"level":"Intermedio / experto","group":"intermedio","bottom":"Playa de arena","lat":28.395,"lon":-16.601,"image":"tenerife.webp","text":"Una referencia del norte de Tenerife para acercarse a su escena de surf, siempre según el estado del mar.","source":"https://www.holaislascanarias.com/experiencias/luis-diaz-la-conexion-con-el-mar-sobre-una-tabla-es-casi-mistica/"},
-    {"id":"el-medano","name":"El Médano","island":"tenerife","sports":["windsurf","kitesurf"],"level":"Según zona y condiciones","group":"intermedio","bottom":"Arena y zonas rocosas","lat":28.043,"lon":-16.538,"image":"tenerife.webp","text":"Una localidad estrechamente ligada al windsurf y al kitesurf. Respeta las zonas de práctica y de baño.","source":"https://www.holaislascanarias.com/playas/tenerife/el-medano/"},
-    {"id":"famara","name":"Famara","island":"lanzarote","sports":["surf","bodyboard","kitesurf"],"level":"Iniciación acompañada / intermedio","group":"iniciacion","bottom":"Arena","lat":29.119,"lon":-13.556,"image":"lanzarote.webp","text":"Una extensa playa al pie del risco de Famara, con actividad deportiva y escuelas en su entorno.","source":"https://www.holaislascanarias.com/rutas-para-cruceristas/lanzarote/excursion-a-playa-de-famara/"},
-    {"id":"san-juan","name":"San Juan","island":"lanzarote","sports":["surf"],"level":"Intermedio / experto","group":"intermedio","bottom":"Reef volcánico","lat":29.122,"lon":-13.580,"image":"lanzarote.webp","text":"Una izquierda sobre fondo volcánico cerca de Caleta de Famara, conocida por su recorrido y sus diferentes secciones.","source":"https://www.holaislascanarias.com/surf/lanzarote/izquierda-de-san-juan/"},
-    {"id":"el-quemao","name":"El Quemao","island":"lanzarote","sports":["surf","bodyboard"],"level":"Experto","group":"experto","bottom":"Reef volcánico","lat":29.109,"lon":-13.662,"image":"lanzarote.webp","text":"Frente a La Santa, una ola potente y técnica que requiere experiencia. Referencia del surf y el bodyboard de Lanzarote.","source":"https://www.holaislascanarias.com/surf/lanzarote/el-quemao/"},
-    {"id":"el-cotillo","name":"El Cotillo","island":"fuerteventura","sports":["surf","bodyboard"],"level":"Según playa y condiciones","group":"iniciacion","bottom":"Playas de arena","lat":28.677,"lon":-14.011,"image":"fuerteventura.webp","text":"Un entorno de playas abiertas en el noroeste de Fuerteventura, con distintas zonas y condiciones de oleaje.","source":"https://www.holaislascanarias.com/experiencias/teletrabajar-en-las-islas-canarias-meca-del-surf-en-europa/"},
-    {"id":"lobos","name":"Derecha de Lobos","island":"fuerteventura","sports":["surf"],"level":"Intermedio / experto","group":"intermedio","bottom":"Reef","lat":28.742,"lon":-13.829,"image":"fuerteventura.webp","text":"Una derecha larga en el entorno de Corralejo. Planifica el acceso al espacio natural y consulta las autorizaciones de visita.","source":"https://www.holaislascanarias.com/experiencias/teletrabajar-en-las-islas-canarias-meca-del-surf-en-europa/"},
-    {"id":"sotavento","name":"Sotavento","island":"fuerteventura","sports":["windsurf","kitesurf"],"level":"Según zona y condiciones","group":"intermedio","bottom":"Arena","lat":28.103,"lon":-14.262,"image":"fuerteventura.webp","text":"Un territorio de viento y grandes playas asociado a la competición internacional de deportes de vela y tabla.","source":"https://www.holaislascanarias.com/experiencias/los-vientos-alisios-el-motor-de-las-islas-canarias/"}
+  "spots": [
+    {
+      "id": "la-cicer",
+      "name": "La Cícer",
+      "island": "gran-canaria",
+      "sports": [
+        "surf",
+        "bodyboard",
+        "longboard"
+      ],
+      "level": "Iniciación acompañada / intermedio",
+      "group": "iniciacion",
+      "bottom": "Arena",
+      "lat": 28.127,
+      "lon": -15.449,
+      "image": "hero.webp",
+      "text": "La zona sur de Las Canteras reúne escuelas y una comunidad que vive el surf dentro de la ciudad.",
+      "source": "https://www.holaislascanarias.com/experiencias/teletrabajar-en-las-islas-canarias-meca-del-surf-en-europa/"
+    },
+    {
+      "id": "el-confital",
+      "name": "El Confital",
+      "island": "gran-canaria",
+      "sports": [
+        "surf",
+        "bodyboard"
+      ],
+      "level": "Experto",
+      "group": "experto",
+      "bottom": "Reef volcánico",
+      "lat": 28.167,
+      "lon": -15.434,
+      "image": "hero.webp",
+      "text": "Una derecha exigente sobre fondo volcánico al norte de Las Canteras. El conocimiento local es especialmente importante.",
+      "source": "https://www.holaislascanarias.com/surf/gran-canaria/el-confital/"
+    },
+    {
+      "id": "el-fronton",
+      "name": "El Frontón",
+      "island": "gran-canaria",
+      "sports": [
+        "bodyboard"
+      ],
+      "level": "Experto",
+      "group": "experto",
+      "bottom": "Arrecife volcánico",
+      "lat": 28.159104,
+      "lon": -15.668467,
+      "image": "confital.webp",
+      "text": "Una ola de referencia del bodyboard en Gáldar. Escenario del Frontón King, con fondo poco profundo y gran exigencia técnica.",
+      "source": "https://frontonking.com/es"
+    },
+    {
+      "id": "pozo-izquierdo",
+      "name": "Pozo Izquierdo",
+      "island": "gran-canaria",
+      "sports": [
+        "windsurf"
+      ],
+      "level": "Intermedio / experto",
+      "group": "intermedio",
+      "bottom": "Piedra y costa volcánica",
+      "lat": 27.823,
+      "lon": -15.423,
+      "image": "gran-canaria.webp",
+      "text": "Un enclave vinculado al windsurf y a los alisios, con servicios especializados y una comunidad deportiva consolidada.",
+      "source": "https://www.holaislascanarias.com/windsurf/gran-canaria/pozo-izquierdo/"
+    },
+    {
+      "id": "las-palmeras",
+      "name": "Las Palmeras · Las Américas",
+      "island": "tenerife",
+      "sports": [
+        "surf",
+        "bodyboard",
+        "sup"
+      ],
+      "level": "Intermedio / experto",
+      "group": "intermedio",
+      "bottom": "Reef volcánico",
+      "lat": 28.061,
+      "lon": -16.736,
+      "image": "tenerife.webp",
+      "text": "La izquierda de Las Palmeras, en Playa de las Américas, es una de las referencias del surf del sur de Tenerife.",
+      "source": "https://www.holaislascanarias.com/surf/tenerife/izquierda-de-las-palmeras/"
+    },
+    {
+      "id": "el-socorro",
+      "name": "El Socorro",
+      "island": "tenerife",
+      "sports": [
+        "surf",
+        "bodyboard"
+      ],
+      "level": "Intermedio / experto",
+      "group": "intermedio",
+      "bottom": "Playa de arena",
+      "lat": 28.395,
+      "lon": -16.601,
+      "image": "tenerife.webp",
+      "text": "Una referencia del norte de Tenerife para acercarse a su escena de surf, siempre según el estado del mar.",
+      "source": "https://www.holaislascanarias.com/experiencias/luis-diaz-la-conexion-con-el-mar-sobre-una-tabla-es-casi-mistica/"
+    },
+    {
+      "id": "el-medano",
+      "name": "El Médano",
+      "island": "tenerife",
+      "sports": [
+        "windsurf",
+        "kitesurf"
+      ],
+      "level": "Según zona y condiciones",
+      "group": "intermedio",
+      "bottom": "Arena y zonas rocosas",
+      "lat": 28.043,
+      "lon": -16.538,
+      "image": "tenerife.webp",
+      "text": "Una localidad estrechamente ligada al windsurf y al kitesurf. Respeta las zonas de práctica y de baño.",
+      "source": "https://www.holaislascanarias.com/playas/tenerife/el-medano/"
+    },
+    {
+      "id": "famara",
+      "name": "Famara",
+      "island": "lanzarote",
+      "sports": [
+        "surf",
+        "bodyboard",
+        "kitesurf"
+      ],
+      "level": "Iniciación acompañada / intermedio",
+      "group": "iniciacion",
+      "bottom": "Arena",
+      "lat": 29.119,
+      "lon": -13.556,
+      "image": "lanzarote.webp",
+      "text": "Una extensa playa al pie del risco de Famara, con actividad deportiva y escuelas en su entorno.",
+      "source": "https://www.holaislascanarias.com/rutas-para-cruceristas/lanzarote/excursion-a-playa-de-famara/"
+    },
+    {
+      "id": "san-juan",
+      "name": "San Juan",
+      "island": "lanzarote",
+      "sports": [
+        "surf"
+      ],
+      "level": "Intermedio / experto",
+      "group": "intermedio",
+      "bottom": "Reef volcánico",
+      "lat": 29.122,
+      "lon": -13.58,
+      "image": "lanzarote.webp",
+      "text": "Una izquierda sobre fondo volcánico cerca de Caleta de Famara, conocida por su recorrido y sus diferentes secciones.",
+      "source": "https://www.holaislascanarias.com/surf/lanzarote/izquierda-de-san-juan/"
+    },
+    {
+      "id": "el-quemao",
+      "name": "El Quemao",
+      "island": "lanzarote",
+      "sports": [
+        "surf",
+        "bodyboard"
+      ],
+      "level": "Experto",
+      "group": "experto",
+      "bottom": "Reef volcánico",
+      "lat": 29.109,
+      "lon": -13.662,
+      "image": "lanzarote.webp",
+      "text": "Frente a La Santa, una ola potente y técnica que requiere experiencia. Referencia del surf y el bodyboard de Lanzarote.",
+      "source": "https://www.holaislascanarias.com/surf/lanzarote/el-quemao/"
+    },
+    {
+      "id": "el-cotillo",
+      "name": "El Cotillo",
+      "island": "fuerteventura",
+      "sports": [
+        "surf",
+        "bodyboard"
+      ],
+      "level": "Según playa y condiciones",
+      "group": "iniciacion",
+      "bottom": "Playas de arena",
+      "lat": 28.677,
+      "lon": -14.011,
+      "image": "fuerteventura.webp",
+      "text": "Un entorno de playas abiertas en el noroeste de Fuerteventura, con distintas zonas y condiciones de oleaje.",
+      "source": "https://www.holaislascanarias.com/experiencias/teletrabajar-en-las-islas-canarias-meca-del-surf-en-europa/"
+    },
+    {
+      "id": "lobos",
+      "name": "Derecha de Lobos",
+      "island": "fuerteventura",
+      "sports": [
+        "surf"
+      ],
+      "level": "Intermedio / experto",
+      "group": "intermedio",
+      "bottom": "Reef",
+      "lat": 28.742,
+      "lon": -13.829,
+      "image": "fuerteventura.webp",
+      "text": "Una derecha larga en el entorno de Corralejo. Planifica el acceso al espacio natural y consulta las autorizaciones de visita.",
+      "source": "https://www.holaislascanarias.com/experiencias/teletrabajar-en-las-islas-canarias-meca-del-surf-en-europa/"
+    },
+    {
+      "id": "sotavento",
+      "name": "Sotavento",
+      "island": "fuerteventura",
+      "sports": [
+        "windsurf",
+        "kitesurf"
+      ],
+      "level": "Según zona y condiciones",
+      "group": "intermedio",
+      "bottom": "Arena",
+      "lat": 28.103,
+      "lon": -14.262,
+      "image": "fuerteventura.webp",
+      "text": "Un territorio de viento y grandes playas asociado a la competición internacional de deportes de vela y tabla.",
+      "source": "https://www.holaislascanarias.com/experiencias/los-vientos-alisios-el-motor-de-las-islas-canarias/"
+    }
   ],
-  "events":[
-    {"id":"fronton-king-2026","name":"Gran Canaria Frontón King 2026","island":"gran-canaria","sport":"bodyboard","category":"Bodyboard","start":"2026-10-17","end":"2026-10-31","dateLabel":"17–31 octubre 2026","place":"El Frontón · Gáldar","status":"Fechas anunciadas","text":"La competición de bodyboard vuelve a El Frontón. Las jornadas de competición se deciden dentro de la ventana según las condiciones del mar.","source":"https://frontonking.com/es"},
-    {"id":"las-americas-pro","name":"Spring Surfest Las Américas Pro","island":"tenerife","sport":"surf","category":"Surf / Junior / Kids","start":null,"end":null,"dateLabel":"Consultar próxima edición","place":"Las Américas · Arona","status":"Seguimiento de calendario","text":"Un encuentro que conecta distintas categorías de surf con la cultura de Las Américas. Consulta la organización para conocer la próxima edición.","source":"https://www.holaislascanarias.com/eventos/tenerife/spring-surfest-las-americas-pro/"},
-    {"id":"quemao-class","name":"Quemao Class","island":"lanzarote","sport":"surf","category":"Surf / Bodyboard","start":null,"end":null,"dateLabel":"Consultar ventana oficial","place":"La Santa · Lanzarote","status":"Seguimiento de calendario","text":"Surf y bodyboard en una ola de gran exigencia técnica. Las condiciones del mar son parte central de este encuentro.","source":"https://www.holaislascanarias.com/eventos/lanzarote/quemao-class/"},
-    {"id":"lwf2027","name":"Lanzarote Wind Festival 2027","island":"lanzarote","sport":"windsurf","category":"Proyecto / Deportes de viento","start":null,"end":null,"dateLabel":"Horizonte 2027 · fecha por confirmar","place":"Arrecife · territorio previsto","status":"Proyecto en desarrollo","text":"Propuesta impulsada por ANSA bajo la marca Surf Islas Canarias para conectar deporte náutico, inclusión social y sostenibilidad.","source":"proyectos.html#lwf2027"}
+  "events": [
+    {
+      "id": "fronton-king-2026",
+      "name": "Gran Canaria Frontón King 2026",
+      "island": "gran-canaria",
+      "sport": "bodyboard",
+      "category": "Bodyboard",
+      "start": "2026-10-17",
+      "end": "2026-10-31",
+      "dateLabel": "17–31 octubre 2026",
+      "place": "El Frontón · Gáldar",
+      "status": "Fechas anunciadas",
+      "text": "La competición de bodyboard vuelve a El Frontón. Las jornadas de competición se deciden dentro de la ventana según las condiciones del mar.",
+      "source": "https://frontonking.com/es"
+    },
+    {
+      "id": "las-americas-pro",
+      "name": "Spring Surfest Las Américas Pro",
+      "island": "tenerife",
+      "sport": "surf",
+      "category": "Surf / Junior / Kids",
+      "start": null,
+      "end": null,
+      "dateLabel": "Consultar próxima edición",
+      "place": "Las Américas · Arona",
+      "status": "Seguimiento de calendario",
+      "text": "Un encuentro que conecta distintas categorías de surf con la cultura de Las Américas. Consulta la organización para conocer la próxima edición.",
+      "source": "https://www.holaislascanarias.com/eventos/tenerife/spring-surfest-las-americas-pro/"
+    },
+    {
+      "id": "quemao-class",
+      "name": "Quemao Class",
+      "island": "lanzarote",
+      "sport": "surf",
+      "category": "Surf / Bodyboard",
+      "start": null,
+      "end": null,
+      "dateLabel": "Consultar ventana oficial",
+      "place": "La Santa · Lanzarote",
+      "status": "Seguimiento de calendario",
+      "text": "Surf y bodyboard en una ola de gran exigencia técnica. Las condiciones del mar son parte central de este encuentro.",
+      "source": "https://www.holaislascanarias.com/eventos/lanzarote/quemao-class/"
+    },
+    {
+      "id": "lwf2027",
+      "name": "Lanzarote Wind Festival 2027",
+      "island": "lanzarote",
+      "sport": "windsurf",
+      "category": "Proyecto / Deportes de viento",
+      "start": null,
+      "end": null,
+      "dateLabel": "Horizonte 2027 · fecha por confirmar",
+      "place": "Arrecife · territorio previsto",
+      "status": "Proyecto en desarrollo",
+      "text": "Propuesta impulsada por ANSA bajo la marca Surf Islas Canarias para conectar deporte náutico, inclusión social y sostenibilidad.",
+      "source": "proyectos.html#lwf2027"
+    }
+  ],
+  "forecastLocations": [
+    {
+      "id": "la-laja",
+      "name": "La Laja",
+      "island": "gran-canaria",
+      "lat": 28.061,
+      "lon": -15.418,
+      "kind": "coast"
+    },
+    {
+      "id": "vargas",
+      "name": "Vargas",
+      "island": "gran-canaria",
+      "lat": 27.889,
+      "lon": -15.393,
+      "kind": "coast"
+    },
+    {
+      "id": "arinaga",
+      "name": "Arinaga",
+      "island": "gran-canaria",
+      "lat": 27.856,
+      "lon": -15.392,
+      "kind": "coast"
+    },
+    {
+      "id": "maspalomas",
+      "name": "Maspalomas",
+      "island": "gran-canaria",
+      "lat": 27.735,
+      "lon": -15.597,
+      "kind": "coast"
+    },
+    {
+      "id": "almaciga",
+      "name": "Almáciga",
+      "island": "tenerife",
+      "lat": 28.572,
+      "lon": -16.207,
+      "kind": "coast"
+    },
+    {
+      "id": "martianez",
+      "name": "Martiánez",
+      "island": "tenerife",
+      "lat": 28.418,
+      "lon": -16.539,
+      "kind": "coast"
+    },
+    {
+      "id": "el-bollullo",
+      "name": "El Bollullo",
+      "island": "tenerife",
+      "lat": 28.413,
+      "lon": -16.515,
+      "kind": "coast"
+    },
+    {
+      "id": "la-tejita",
+      "name": "La Tejita",
+      "island": "tenerife",
+      "lat": 28.032,
+      "lon": -16.566,
+      "kind": "coast"
+    },
+    {
+      "id": "la-canteria",
+      "name": "La Cantería · Órzola",
+      "island": "lanzarote",
+      "lat": 29.227,
+      "lon": -13.456,
+      "kind": "coast"
+    },
+    {
+      "id": "caleta-caballo",
+      "name": "Caleta de Caballo",
+      "island": "lanzarote",
+      "lat": 29.122,
+      "lon": -13.631,
+      "kind": "coast"
+    },
+    {
+      "id": "las-cucharas",
+      "name": "Las Cucharas · Costa Teguise",
+      "island": "lanzarote",
+      "lat": 28.999,
+      "lon": -13.484,
+      "kind": "coast"
+    },
+    {
+      "id": "playa-blanca",
+      "name": "Playa Blanca",
+      "island": "lanzarote",
+      "lat": 28.863,
+      "lon": -13.827,
+      "kind": "coast"
+    },
+    {
+      "id": "la-pared",
+      "name": "La Pared · Viejo Rey",
+      "island": "fuerteventura",
+      "lat": 28.211,
+      "lon": -14.226,
+      "kind": "coast"
+    },
+    {
+      "id": "flag-beach",
+      "name": "Flag Beach · Corralejo",
+      "island": "fuerteventura",
+      "lat": 28.709,
+      "lon": -13.839,
+      "kind": "coast"
+    },
+    {
+      "id": "esquinzo-norte",
+      "name": "Esquinzo · La Oliva",
+      "island": "fuerteventura",
+      "lat": 28.632,
+      "lon": -14.025,
+      "kind": "coast"
+    },
+    {
+      "id": "cofete",
+      "name": "Cofete",
+      "island": "fuerteventura",
+      "lat": 28.104,
+      "lon": -14.389,
+      "kind": "coast"
+    },
+    {
+      "id": "nogales",
+      "name": "Nogales",
+      "island": "la-palma",
+      "lat": 28.76,
+      "lon": -17.735,
+      "kind": "coast"
+    },
+    {
+      "id": "tazacorte",
+      "name": "Puerto de Tazacorte",
+      "island": "la-palma",
+      "lat": 28.652,
+      "lon": -17.946,
+      "kind": "coast"
+    },
+    {
+      "id": "puerto-naos",
+      "name": "Puerto Naos",
+      "island": "la-palma",
+      "lat": 28.585,
+      "lon": -17.91,
+      "kind": "coast"
+    },
+    {
+      "id": "los-cancajos",
+      "name": "Los Cancajos",
+      "island": "la-palma",
+      "lat": 28.648,
+      "lon": -17.757,
+      "kind": "coast"
+    },
+    {
+      "id": "valle-gran-rey",
+      "name": "Valle Gran Rey · La Calera",
+      "island": "la-gomera",
+      "lat": 28.096,
+      "lon": -17.343,
+      "kind": "coast"
+    },
+    {
+      "id": "playa-santiago",
+      "name": "Playa Santiago",
+      "island": "la-gomera",
+      "lat": 28.028,
+      "lon": -17.197,
+      "kind": "coast"
+    },
+    {
+      "id": "san-sebastian-gomera",
+      "name": "San Sebastián · costa",
+      "island": "la-gomera",
+      "lat": 28.088,
+      "lon": -17.108,
+      "kind": "coast"
+    },
+    {
+      "id": "hermigua",
+      "name": "Hermigua · costa",
+      "island": "la-gomera",
+      "lat": 28.183,
+      "lon": -17.18,
+      "kind": "coast"
+    },
+    {
+      "id": "la-restinga",
+      "name": "La Restinga",
+      "island": "el-hierro",
+      "lat": 27.641,
+      "lon": -17.982,
+      "kind": "coast"
+    },
+    {
+      "id": "tamaduste",
+      "name": "Tamaduste",
+      "island": "el-hierro",
+      "lat": 27.821,
+      "lon": -17.89,
+      "kind": "coast"
+    },
+    {
+      "id": "timijiraque",
+      "name": "Timijiraque",
+      "island": "el-hierro",
+      "lat": 27.756,
+      "lon": -17.93,
+      "kind": "coast"
+    },
+    {
+      "id": "tacoron",
+      "name": "Tacorón",
+      "island": "el-hierro",
+      "lat": 27.651,
+      "lon": -18.022,
+      "kind": "coast"
+    },
+    {
+      "id": "las-conchas-graciosa",
+      "name": "Las Conchas",
+      "island": "la-graciosa",
+      "lat": 29.291,
+      "lon": -13.534,
+      "kind": "coast"
+    },
+    {
+      "id": "la-francesa",
+      "name": "La Francesa",
+      "island": "la-graciosa",
+      "lat": 29.218,
+      "lon": -13.529,
+      "kind": "coast"
+    },
+    {
+      "id": "la-cocina",
+      "name": "La Cocina",
+      "island": "la-graciosa",
+      "lat": 29.216,
+      "lon": -13.543,
+      "kind": "coast"
+    },
+    {
+      "id": "caleta-de-sebo",
+      "name": "Caleta de Sebo",
+      "island": "la-graciosa",
+      "lat": 29.232,
+      "lon": -13.501,
+      "kind": "coast"
+    }
   ]
 }

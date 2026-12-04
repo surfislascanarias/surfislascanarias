@@ -57,12 +57,49 @@
   const compass=degrees=>{if(!Number.isFinite(degrees))return '—';return ['N','NNE','NE','ENE','E','ESE','SE','SSE','S','SSO','SO','OSO','O','ONO','NO','NNO'][Math.round(degrees/22.5)%16];};
   const display=(value,unit='')=>Number.isFinite(value)?new Intl.NumberFormat('es-ES',{maximumFractionDigits:1}).format(value)+(unit?' '+unit:''):'—';
   if(byId('forecast-form')){
-    const select=byId('forecast-spot');if(params.has('spot'))select.value=params.get('spot');if(!select.value)select.selectedIndex=0;let controller;let sequence=0;
-    const load=async()=>{const spot=data.spots.find(s=>s.id===select.value);if(!spot)return;controller?.abort();controller=new AbortController();const requestController=controller;const current=++sequence;const state=byId('forecast-status');document.querySelector('.forecast-values').setAttribute('aria-busy','true');state.textContent='Consultando oleaje y viento para '+spot.name+'…';['wave-height','wave-period','wave-direction','wind-speed'].forEach(id=>byId(id).textContent='—');byId('wind-direction').textContent='Nudos · procedencia';byId('forecast-rows').innerHTML='<tr><td colspan="5">Consultando datos…</td></tr>';const timeout=setTimeout(()=>requestController.abort(),15000);const marine=new URL('https://marine-api.open-meteo.com/v1/marine');const weather=new URL('https://api.open-meteo.com/v1/forecast');const base={latitude:spot.lat,longitude:spot.lon,timezone:'Atlantic/Canary',timeformat:'unixtime',forecast_days:3};marine.search=new URLSearchParams({...base,current:'wave_height,wave_period,wave_direction',hourly:'wave_height,wave_period,wave_direction',cell_selection:'sea'});weather.search=new URLSearchParams({...base,current:'wind_speed_10m,wind_direction_10m',hourly:'wind_speed_10m',wind_speed_unit:'kn'});
+    const select=byId('forecast-spot');
+    const locations=[...data.spots,...(data.forecastLocations||[])];
+    if(params.has('spot'))select.value=params.get('spot');
+    if(!select.value)select.selectedIndex=0;
+    let controller, sequence=0;
+    const fmt=new Intl.DateTimeFormat('es-ES',{timeZone:'Atlantic/Canary',day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit'});
+    const setMaps=spot=>{
+      for(const [layer,product] of [['wind','ecmwf'],['waves','ecmwfWaves']]){
+        const url=new URL('https://embed.windy.com/embed2.html');
+        url.search=new URLSearchParams({lat:spot.lat,lon:spot.lon,detailLat:spot.lat,detailLon:spot.lon,zoom:'9',level:'surface',overlay:layer,product,menu:'true',message:'true',marker:'true',calendar:'now',type:'map',location:'coordinates',metricWind:'kt',metricTemp:'°C',metricWaves:'m'});
+        const frame=byId('windy-'+layer);
+        if(frame.src!==url.href)frame.src=url.href;
+        byId('windy-'+layer+'-link').href='https://www.windy.com/?'+layer+','+spot.lat+','+spot.lon+',9';
+      }
+    };
+    const load=async()=>{
+      const spot=locations.find(s=>s.id===select.value);if(!spot)return;
+      setMaps(spot);
+      controller?.abort();controller=new AbortController();const requestController=controller;const current=++sequence;
+      const state=byId('forecast-status'), values=document.querySelector('.forecast-values'),rows=byId('forecast-rows');
+      values.setAttribute('aria-busy','true');state.textContent='Consultando oleaje y viento para '+spot.name+'…';
+      ['wave-height','wave-period','wave-direction','wind-speed'].forEach(id=>byId(id).textContent='—');
+      byId('wind-direction').textContent='Nudos · procedencia';rows.innerHTML='<tr><td colspan="7">Consultando datos…</td></tr>';
+      const timeout=setTimeout(()=>requestController.abort(),15000);
+      const marine=new URL('https://marine-api.open-meteo.com/v1/marine'),weather=new URL('https://api.open-meteo.com/v1/forecast');
+      const base={latitude:spot.lat,longitude:spot.lon,timezone:'Atlantic/Canary',timeformat:'unixtime',forecast_days:4};
+      marine.search=new URLSearchParams({...base,current:'wave_height,wave_period,wave_direction',hourly:'wave_height,wave_period,wave_direction',cell_selection:'sea'});
+      weather.search=new URLSearchParams({...base,current:'wind_speed_10m,wind_direction_10m,wind_gusts_10m',hourly:'wind_speed_10m,wind_direction_10m,wind_gusts_10m',wind_speed_unit:'kn'});
       const request=async url=>{const response=await fetch(url,{signal:requestController.signal});if(!response.ok)throw new Error('HTTP '+response.status);const value=await response.json();if(value.error)throw new Error(value.reason);return value;};
-      const results=await Promise.allSettled([request(marine),request(weather)]);clearTimeout(timeout);if(current!==sequence)return;const m=results[0].status==='fulfilled'?results[0].value:null,w=results[1].status==='fulfilled'?results[1].value:null;document.querySelector('.forecast-values').setAttribute('aria-busy','false');if(!m&&!w){state.textContent='No se pudo consultar la previsión. Comprueba la conexión y pulsa Actualizar para volver a intentarlo.';byId('forecast-rows').innerHTML='<tr><td colspan="5">Datos no disponibles.</td></tr>';return;}
-      byId('wave-height').textContent=display(m?.current?.wave_height,'m');byId('wave-period').textContent=display(m?.current?.wave_period,'s');byId('wave-direction').textContent=compass(m?.current?.wave_direction);byId('wind-speed').textContent=display(w?.current?.wind_speed_10m,'kn');byId('wind-direction').textContent=w?'Desde '+compass(w.current?.wind_direction_10m):'Viento no disponible';const stamp=m?.current?.time||w?.current?.time;state.textContent=spot.name+' · '+(stamp?new Intl.DateTimeFormat('es-ES',{timeZone:'Atlantic/Canary',day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'}).format(new Date(stamp*1000)):'Previsión actual')+' · '+(!m?'Oleaje no disponible':!w?'Viento no disponible':'Datos de modelo');
-      const times=m?.hourly?.time||w?.hourly?.time||[];const now=Math.floor(Date.now()/1000);const start=times.findIndex(t=>t>=now);const rows=byId('forecast-rows');rows.replaceChildren();const windByTime=new Map((w?.hourly?.time||[]).map((t,i)=>[t,w.hourly.wind_speed_10m?.[i]]));for(let i=Math.max(0,start);i<Math.min(times.length,Math.max(0,start)+24);i+=3){const tr=document.createElement('tr');const labels=[new Intl.DateTimeFormat('es-ES',{timeZone:'Atlantic/Canary',day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit'}).format(new Date(times[i]*1000)),display(m?.hourly?.wave_height?.[i]),display(m?.hourly?.wave_period?.[i]),compass(m?.hourly?.wave_direction?.[i]),display(windByTime.get(times[i]))];labels.forEach(value=>{const td=document.createElement('td');td.textContent=value;tr.append(td);});rows.append(tr);}if(!rows.children.length)rows.innerHTML='<tr><td colspan="5">No hay datos horarios disponibles.</td></tr>';
+      const results=await Promise.allSettled([request(marine),request(weather)]);clearTimeout(timeout);if(current!==sequence)return;
+      const m=results[0].status==='fulfilled'?results[0].value:null,w=results[1].status==='fulfilled'?results[1].value:null;
+      values.setAttribute('aria-busy','false');
+      if(!m&&!w){state.textContent='No se pudo consultar Open-Meteo. Los mapas externos siguen disponibles. Pulsa Actualizar para reintentar.';rows.innerHTML='<tr><td colspan="7">Datos no disponibles.</td></tr>';return;}
+      byId('wave-height').textContent=display(m?.current?.wave_height,'m');byId('wave-period').textContent=display(m?.current?.wave_period,'s');byId('wave-direction').textContent=compass(m?.current?.wave_direction);byId('wind-speed').textContent=display(w?.current?.wind_speed_10m,'kn');
+      byId('wind-direction').textContent=w?'Desde '+compass(w.current?.wind_direction_10m)+' · racha '+display(w.current?.wind_gusts_10m,'kn'):'Viento no disponible';
+      const stamp=m?.current?.time||w?.current?.time;state.textContent=spot.name+' · '+(stamp?fmt.format(new Date(stamp*1000)):'Previsión actual')+' · '+(!m?'Oleaje no disponible':!w?'Viento no disponible':'Datos de modelo');
+      const mh=m?.hourly,wh=w?.hourly,mi=new Map((mh?.time||[]).map((t,i)=>[t,i])),wi=new Map((wh?.time||[]).map((t,i)=>[t,i]));
+      const times=[...new Set([...mi.keys(),...wi.keys()])].sort((a,b)=>a-b);
+      const now=Math.floor(Date.now()/1000);
+      const upcoming=times.filter(t=>t>=now&&t<now+72*3600);
+      rows.replaceChildren();
+      for(let k=0;k<upcoming.length;k+=3){const t=upcoming[k],i=mi.get(t),j=wi.get(t);const tr=document.createElement('tr');const labels=[fmt.format(new Date(t*1000)),display(mh?.wave_height?.[i]),display(mh?.wave_period?.[i]),compass(mh?.wave_direction?.[i]),display(wh?.wind_speed_10m?.[j]),compass(wh?.wind_direction_10m?.[j]),display(wh?.wind_gusts_10m?.[j])];labels.forEach(value=>{const td=document.createElement('td');td.textContent=value;tr.append(td);});rows.append(tr);}
+      if(!rows.children.length)rows.innerHTML='<tr><td colspan="7">No hay datos horarios disponibles.</td></tr>';
     };
     byId('forecast-form').addEventListener('submit',e=>{e.preventDefault();load();});select.addEventListener('change',load);load();
   }
