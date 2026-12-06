@@ -1,0 +1,68 @@
+{
+  "gran-canaria": {
+    "Playa de Vargas": [],
+    "Agüimes": [
+      "Plaza de los Moros. Agüimes.jpg",
+      "Vista del casco histórico de la Villa de Agüimes coronado por la Parroquia de San Sebastian.JPG"
+    ],
+    "Los Tilos de Moya": [
+      "Tilos de Moya266.JPG"
+    ]
+  },
+  "tenerife": {
+    "Playa de Martiánez": [
+      "Playa Martiánez Puerto de la Cruz.JPG"
+    ]
+  },
+  "lanzarote": {
+    "Playa de La Garita": [
+      "Pláž La Garita, Arrieta, Lanzarote, Kanárské ostrovy, Španělsko 01.jpg",
+      "Arrieta - Playa de la Garita.jpg",
+      "Haría Arrieta - Playa de la Garita 01 ies.jpg"
+    ]
+  },
+  "fuerteventura": {
+    "Tuineje": [
+      "Tuineje village - Calle 13 de Octubre - Iglesia de San Miguel Arcángel 01 ies.jpg"
+    ],
+    "Playa de La Pared": [
+      "Fuerteventura playa de la pared.jpg",
+      "La Pared et sa plage (Pájara).jpg"
+    ],
+    "Playa de Esquinzo": [
+      "Playa de Esquinzo - view from the northern cliff - panoramio.jpg"
+    ]
+  },
+  "la-palma": {
+    "Cubo de la Galga": [
+      "Cubo de la Galga-Puntallana-La Palma.jpg"
+    ],
+    "Puerto Espíndola": [
+      "Puerto Espíndola La Palma 2015-12.JPG",
+      "Playa Puerto Espindola.jpg"
+    ]
+  },
+  "el-hierro": {
+    "La Frontera": [
+      "La Frontera, El Hierro 1.jpg"
+    ],
+    "Playa de Timijiraque": [
+      "Timijiraque, Playa y túnel, El Hierro.jpg"
+    ],
+    "Playa del Verodal": [
+      "Playa del Verodal, El Hierro, Canarias, España.JPG"
+    ],
+    "Pozo de la Salud": [
+      "Vista del Pozo de la Salud, bajando desde Sabinosa, El Hierro, Canarias, España.JPG"
+    ],
+    "Roques de Salmor": [
+      "Roques de Salmor desde Punta Grande.jpg",
+      "Roques de Salmor con la isla de La Palma.jpg"
+    ]
+  },
+  "la-graciosa": {
+    "Los Caletones": [
+      "Arco de los Caletones (1).jpg"
+    ]
+  }
+}
