@@ -87,6 +87,12 @@ for group in covers.values():
         if item.get('preview') and not item['preview']['image'].startswith('https://'):errors.append('Vista previa no segura')
 for n in news:
     if n.get('eventId') and n['eventId'] not in {e['id'] for e in data['events']}:errors.append('Noticia con evento inexistente')
+# Mapa de playas independiente, sin eliminar los spots ni sus filtros.
+spot_nodes=parse(ROOT/'spots.html').nodes
+beach_frames=[a for tag,a in spot_nodes if tag=='iframe' and a.get('src','').startswith('https://www.google.com/maps/d/embed?')]
+if len(beach_frames)!=1 or 'mid=1CzK9hGZ8UoMrjaT1syi_Wbpm0ESUG_A' not in beach_frames[0].get('src',''):errors.append('Mapa de playas ausente o incorrecto')
+elif not beach_frames[0].get('title') or beach_frames[0].get('loading')!='lazy':errors.append('Mapa de playas sin accesibilidad o carga diferida')
+if not {'mapa-spots','mapa-playas','spot-map','spot-filters'}.issubset({a.get('id') for tag,a in spot_nodes}):errors.append('Falta mapa deportivo, filtros o mapa de playas')
 if errors:
     print('\n'.join(errors));raise SystemExit(1)
 print(f'OK: {len(pages)} páginas; rutas, anclas, recursos e integridad del contenido comprobados.')
