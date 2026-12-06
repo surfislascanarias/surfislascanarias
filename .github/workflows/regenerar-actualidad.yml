@@ -1,0 +1,48 @@
+name: Regenerar actualidad y guías de diciembre
+on:
+  push:
+    branches: [mejora-14-actualidad-deportiva-diciembre]
+    paths: ['.github/workflows/regenerar-actualidad.yml']
+permissions:
+  contents: write
+jobs:
+  regenerate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Importar fotos verificables y regenerar
+        run: |
+          set -euo pipefail
+          python -m pip show Pillow >/dev/null 2>&1 || python -m pip install Pillow
+          python scripts/import-new-island-places.py
+          python scripts/build.py
+          python scripts/validate.py
+          node --check assets/js/app.js
+          node --check assets/js/island-portal-v1.js
+          python - <<'PY'
+          import json,hashlib
+          from pathlib import Path
+          from PIL import Image
+          p=json.loads(Path('data/place-photos.json').read_text())
+          d=json.loads(Path('data/content.json').read_text())
+          seen=set()
+          for island,items in p.items():
+              for name,v in items.items():
+                  f=Path('assets/img')/v['path']
+                  with Image.open(f) as im:
+                      assert im.width*3==im.height*4 and im.width>=640
+                      im.verify()
+                  assert v['source'] and v['author'] and v['license']
+                  h=hashlib.sha256(f.read_bytes()).hexdigest()
+                  assert h not in seen
+                  seen.add(h)
+              print(island,len(items))
+          assert len(seen)>=100
+          print('VERIFICADAS',len(seen),'fotos',len(d['spots']),'spots',len(d['events']),'eventos',len(json.loads(Path('data/island-news.json').read_text())),'noticias')
+          PY
+          git add -A
+          git diff --cached --exit-code -- .github
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Generar actualidad, calendario, fichas deportivas y guías ampliadas"
+          git push origin HEAD:refs/heads/mejora-14-actualidad-deportiva-diciembre
