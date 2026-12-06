@@ -88,7 +88,13 @@ def svg_guide(key,title,island,subtitle,stamp,label):
     return path
 islands={i['id']:i['name'] for i in D['islands']}
 def select_preview(item,url):
-    return next((previews[u] for u in [url]+item.get('coverSources',[]) if u in previews),None)
+    candidates=[url]+item.get('coverSources',[])
+    event=item.get('eventId',item.get('id',''))
+    if event=='esf-junior-cup-2026' or 'esf-junior-cup' in url:
+        candidates=[u for u in candidates if u in previews and 'punta-blanca' not in previews[u]['image'].lower()]
+    if event=='landmar-las-conchas-2026' or 'landmar-hotels-las-conchas' in url:
+        candidates.sort(key=lambda u: not ('santiagodelteide.com/noticias/las-conchas' in u))
+    return next((previews[u] for u in candidates if u in previews),None)
 events={}
 for e in D['events']:
     k=e['id'];p=svg_guide(k,e['name'],islands[e['island']],e['place'],e['dateLabel'],e['category'])
