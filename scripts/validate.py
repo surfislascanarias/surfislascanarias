@@ -102,6 +102,12 @@ featured=[a for tag,a in home if tag=='article' and a.get('data-event-priority',
 if not featured:errors.append('Falta selección editorial en portada')
 for e in priorities:
     if 'Seguimiento de Surf Islas Canarias' not in (ROOT/'eventos'/f'{e["id"]}.html').read_text():errors.append(f'{e["id"]}: falta seguimiento editorial')
+# Las guías de eventos reutilizan la portada específica del campeonato.
+for path in ('blog.html','islas/gran-canaria/ultimas-noticias.html','articulos/fronton-king-2026.html'):
+    nodes=parse(ROOT/path).nodes
+    imgs=[a for tag,a in nodes if tag=='img']
+    if not any('fronton-king-2026' in a.get('src','') or 'fronton-king-2026' in a.get('data-cover-fallback','') for a in imgs):errors.append(f'{path}: falta portada específica del Frontón King')
+    if any(a.get('src','').endswith('/gran-canaria.webp') for a in imgs):errors.append(f'{path}: imagen genérica de Gran Canaria en noticias')
 if errors:
     print('\n'.join(errors));raise SystemExit(1)
 print(f'OK: {len(pages)} páginas; rutas, anclas, recursos e integridad del contenido comprobados.')
