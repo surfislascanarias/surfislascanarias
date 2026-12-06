@@ -71,6 +71,11 @@ for iid,g in guides.items():
     if seen!=set(names):errors.append(f'{iid}: lugares no distribuidos correctamente')
 for p in pages:
     if 'Todos los créditos fotográficos' not in p.read_text():errors.append(f'{p.name}: falta enlace de créditos en footer')
+forecast_ids=[x['id'] for x in data['spots']+data['forecastLocations']]
+if len(forecast_ids)!=len(set(forecast_ids)):errors.append('IDs duplicados en previsión')
+for e in data['events']:
+    if e.get('kind') in ('waiting','provisional','watch') and e['start']:errors.append(f'{e["id"]}: no convertir espera en fecha confirmada')
+    if e['start'] and (not e['end'] or e['end']<e['start']):errors.append(f'{e["id"]}: fechas inválidas')
 if errors:
     print('\n'.join(errors));raise SystemExit(1)
 print(f'OK: {len(pages)} páginas; rutas, anclas, recursos e integridad del contenido comprobados.')
