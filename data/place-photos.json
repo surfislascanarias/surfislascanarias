@@ -255,20 +255,6 @@
       "place": "Playa de La Laja",
       "matchTitle": "Playa de La Laja.jpg"
     },
-    "Playa de Vargas": {
-      "path": "places/gran-canaria-playa-de-vargas.webp",
-      "width": 960,
-      "height": 720,
-      "originalWidth": 1155,
-      "originalHeight": 2048,
-      "author": "Irena2705",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Santiago_Vargas_en_su_estudio_de_las_Palmas_de_Gran_Canaria.jpg",
-      "changes": "Recorte a 4:3, redimensionada y convertida a WebP.",
-      "place": "Playa de Vargas",
-      "matchTitle": "Santiago Vargas en su estudio de las Palmas de Gran Canaria.jpg"
-    },
     "Roque Bentayga": {
       "path": "places/gran-canaria-roque-bentayga.webp",
       "width": 868,
@@ -282,6 +268,34 @@
       "changes": "Recorte a 4:3, redimensionada y convertida a WebP.",
       "place": "Roque Bentayga",
       "matchTitle": "Roque Bentayga.jpg"
+    },
+    "Agüimes": {
+      "path": "places/gran-canaria-aguimes.webp",
+      "width": 960,
+      "height": 720,
+      "originalWidth": 1280,
+      "originalHeight": 960,
+      "author": "Yardena67",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Plaza_de_los_Moros._Ag%C3%BCimes.jpg",
+      "changes": "Recorte a 4:3, redimensionada y convertida a WebP.",
+      "place": "Agüimes",
+      "matchTitle": "Plaza de los Moros. Agüimes.jpg"
+    },
+    "Los Tilos de Moya": {
+      "path": "places/gran-canaria-los-tilos-de-moya.webp",
+      "width": 960,
+      "height": 720,
+      "originalWidth": 1000,
+      "originalHeight": 1777,
+      "author": "Nanosanchez",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Tilos_de_Moya266.JPG",
+      "changes": "Recorte a 4:3, redimensionada y convertida a WebP.",
+      "place": "Los Tilos de Moya",
+      "matchTitle": "Tilos de Moya266.JPG"
     }
   },
   "tenerife": {
@@ -523,20 +537,6 @@
       "place": "Playa de Almáciga",
       "matchTitle": "Playa de Almáciga.jpg"
     },
-    "Playa de Martiánez": {
-      "path": "places/tenerife-playa-de-martianez.webp",
-      "width": 768,
-      "height": 576,
-      "originalWidth": 1280,
-      "originalHeight": 576,
-      "author": "freakyman from Puerto de la Cruz, Spain",
-      "license": "CC BY 2.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Lago_Martianez-Monumento_a_las_olas-Tenerife.jpg",
-      "changes": "Recorte a 4:3, redimensionada y convertida a WebP.",
-      "place": "Playa de Martiánez",
-      "matchTitle": "Lago Martianez-Monumento a las olas-Tenerife.jpg"
-    },
     "Playa de La Tejita": {
       "path": "places/tenerife-playa-de-la-tejita.webp",
       "width": 960,
@@ -564,6 +564,20 @@
       "changes": "Recorte a 4:3, redimensionada y convertida a WebP.",
       "place": "Barranco de Masca",
       "matchTitle": "Barranco de Masca.jpg"
+    },
+    "Playa de Martiánez": {
+      "path": "places/tenerife-playa-de-martianez.webp",
+      "width": 960,
+      "height": 720,
+      "originalWidth": 1280,
+      "originalHeight": 853,
+      "author": "El fosilmaníaco",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Playa_Marti%C3%A1nez_Puerto_de_la_Cruz.JPG",
+      "changes": "Recorte a 4:3, redimensionada y convertida a WebP.",
+      "place": "Playa de Martiánez",
+      "matchTitle": "Playa Martiánez Puerto de la Cruz.JPG"
     }
   },
   "lanzarote": {
@@ -821,20 +835,6 @@
       "place": "Playa de Las Cucharas",
       "matchTitle": "Lanzarote - Playa Las Cucharas.jpg"
     },
-    "Playa de La Garita": {
-      "path": "places/lanzarote-playa-de-la-garita.webp",
-      "width": 960,
-      "height": 720,
-      "originalWidth": 1280,
-      "originalHeight": 853,
-      "author": "Frank Vincentz",
-      "license": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Har%C3%ADa_Arrieta_-_Calle_la_Garita_-_port_01_ies.jpg",
-      "changes": "Recorte a 4:3, redimensionada y convertida a WebP.",
-      "place": "Playa de La Garita",
-      "matchTitle": "Haría Arrieta - Calle la Garita - port 01 ies.jpg"
-    },
     "Playa de El Jablillo": {
       "path": "places/lanzarote-playa-de-el-jablillo.webp",
       "width": 960,
@@ -876,6 +876,20 @@
       "changes": "Recorte a 4:3, redimensionada y convertida a WebP.",
       "place": "Caldera Blanca",
       "matchTitle": "Caldera Blanca.jpg"
+    },
+    "Playa de La Garita": {
+      "path": "places/lanzarote-playa-de-la-garita.webp",
+      "width": 960,
+      "height": 720,
+      "originalWidth": 1280,
+      "originalHeight": 722,
+      "author": "Fry72 (Karel Frydrýšek)",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Pl%C3%A1%C5%BE_La_Garita,_Arrieta,_Lanzarote,_Kan%C3%A1rsk%C3%A9_ostrovy,_%C5%A0pan%C4%9Blsko_01.jpg",
+      "changes": "Recorte a 4:3, redimensionada y convertida a WebP.",
+      "place": "Playa de La Garita",
+      "matchTitle": "Pláž La Garita, Arrieta, Lanzarote, Kanárské ostrovy, Španělsko 01.jpg"
     }
   },
   "fuerteventura": {
@@ -1088,34 +1102,6 @@
       "place": "Puerto del Rosario",
       "matchTitle": "Puerto del Rosario, en Fuerteventura (Las Palmas, España).jpg"
     },
-    "Tuineje": {
-      "path": "places/fuerteventura-tuineje.webp",
-      "width": 960,
-      "height": 720,
-      "originalWidth": 1280,
-      "originalHeight": 723,
-      "author": "Frank Vincentz",
-      "license": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Las_Playitas,_en_el_municipio_de_Tuineje_(Fuerteventura,_Las_Palmas,_Espa%C3%B1a).jpg",
-      "changes": "Recorte a 4:3, redimensionada y convertida a WebP.",
-      "place": "Tuineje",
-      "matchTitle": "Las Playitas, en el municipio de Tuineje (Fuerteventura, Las Palmas, España).jpg"
-    },
-    "Playa de La Pared": {
-      "path": "places/fuerteventura-playa-de-la-pared.webp",
-      "width": 960,
-      "height": 720,
-      "originalWidth": 1280,
-      "originalHeight": 1707,
-      "author": "dronepicr",
-      "license": "CC BY 2.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Surfschool_flag_on_Fuerteventura,_La_Pared,_Canary_Islands_(51124135120).jpg",
-      "changes": "Recorte a 4:3, redimensionada y convertida a WebP.",
-      "place": "Playa de La Pared",
-      "matchTitle": "Surfschool flag on Fuerteventura, La Pared, Canary Islands (51124135120).jpg"
-    },
     "Flag Beach": {
       "path": "places/fuerteventura-flag-beach.webp",
       "width": 960,
@@ -1130,20 +1116,6 @@
       "place": "Flag Beach",
       "matchTitle": "Flag Beach (Kite Beach) Corralejo Fuerteventura (33210982284).jpg"
     },
-    "Playa de Esquinzo": {
-      "path": "places/fuerteventura-playa-de-esquinzo.webp",
-      "width": 960,
-      "height": 720,
-      "originalWidth": 1280,
-      "originalHeight": 853,
-      "author": "dronepicr",
-      "license": "CC BY 2.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Hotel_area_in_Esquinzo_on_Fuerteventura,_Canary_Islands_(51122796412).jpg",
-      "changes": "Recorte a 4:3, redimensionada y convertida a WebP.",
-      "place": "Playa de Esquinzo",
-      "matchTitle": "Hotel area in Esquinzo on Fuerteventura, Canary Islands (51122796412).jpg"
-    },
     "Malpaís de La Arena": {
       "path": "places/fuerteventura-malpais-de-la-arena.webp",
       "width": 960,
@@ -1157,6 +1129,48 @@
       "changes": "Recorte a 4:3, redimensionada y convertida a WebP.",
       "place": "Malpaís de La Arena",
       "matchTitle": "Inland northern Fuerteventura, rock formations in Malpais de la Arena.jpg"
+    },
+    "Tuineje": {
+      "path": "places/fuerteventura-tuineje.webp",
+      "width": 960,
+      "height": 720,
+      "originalWidth": 1280,
+      "originalHeight": 853,
+      "author": "Frank Vincentz",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Tuineje_village_-_Calle_13_de_Octubre_-_Iglesia_de_San_Miguel_Arc%C3%A1ngel_01_ies.jpg",
+      "changes": "Recorte a 4:3, redimensionada y convertida a WebP.",
+      "place": "Tuineje",
+      "matchTitle": "Tuineje village - Calle 13 de Octubre - Iglesia de San Miguel Arcángel 01 ies.jpg"
+    },
+    "Playa de La Pared": {
+      "path": "places/fuerteventura-playa-de-la-pared.webp",
+      "width": 960,
+      "height": 720,
+      "originalWidth": 1280,
+      "originalHeight": 720,
+      "author": "wirestock",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source": "https://commons.wikimedia.org/wiki/File:Fuerteventura_playa_de_la_pared.jpg",
+      "changes": "Recorte a 4:3, redimensionada y convertida a WebP.",
+      "place": "Playa de La Pared",
+      "matchTitle": "Fuerteventura playa de la pared.jpg"
+    },
+    "Playa de Esquinzo": {
+      "path": "places/fuerteventura-playa-de-esquinzo.webp",
+      "width": 960,
+      "height": 720,
+      "originalWidth": 1280,
+      "originalHeight": 720,
+      "author": "Jarek Prokop",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Playa_de_Esquinzo_-_view_from_the_northern_cliff_-_panoramio.jpg",
+      "changes": "Recorte a 4:3, redimensionada y convertida a WebP.",
+      "place": "Playa de Esquinzo",
+      "matchTitle": "Playa de Esquinzo - view from the northern cliff - panoramio.jpg"
     }
   },
   "la-palma": {
@@ -1351,34 +1365,6 @@
       "place": "Playa de Charco Verde",
       "matchTitle": "Playa Charco Verde near Puerto Naos (Canary Islands 2015, La Palma) - panoramio.jpg"
     },
-    "Puerto Espíndola": {
-      "path": "places/la-palma-puerto-espindola.webp",
-      "width": 960,
-      "height": 720,
-      "originalWidth": 1280,
-      "originalHeight": 853,
-      "author": "Frank Vincentz",
-      "license": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-      "source": "https://commons.wikimedia.org/wiki/File:La_Palma_-_San_Andr%C3%A9s_y_Sauces_-_Camino_Puerto_Esp%C3%ADndola_01_ies.jpg",
-      "changes": "Recorte a 4:3, redimensionada y convertida a WebP.",
-      "place": "Puerto Espíndola",
-      "matchTitle": "La Palma - San Andrés y Sauces - Camino Puerto Espíndola 01 ies.jpg"
-    },
-    "Cubo de la Galga": {
-      "path": "places/la-palma-cubo-de-la-galga.webp",
-      "width": 960,
-      "height": 720,
-      "originalWidth": 1280,
-      "originalHeight": 853,
-      "author": "Frank Vincentz",
-      "license": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-      "source": "https://commons.wikimedia.org/wiki/File:La_Palma_-_Puntallana_-_LP-1_-_Cubo_de_La_Galga_-_Davallia_canariensis_01_ies.jpg",
-      "changes": "Recorte a 4:3, redimensionada y convertida a WebP.",
-      "place": "Cubo de la Galga",
-      "matchTitle": "La Palma - Puntallana - LP-1 - Cubo de La Galga - Davallia canariensis 01 ies.jpg"
-    },
     "Volcán Teneguía": {
       "path": "places/la-palma-volcan-teneguia.webp",
       "width": 960,
@@ -1392,6 +1378,34 @@
       "changes": "Recorte a 4:3, redimensionada y convertida a WebP.",
       "place": "Volcán Teneguía",
       "matchTitle": "Teneguía, Geografía de Fuentecaliente, La Palma, España, 2015.jpg"
+    },
+    "Cubo de la Galga": {
+      "path": "places/la-palma-cubo-de-la-galga.webp",
+      "width": 960,
+      "height": 720,
+      "originalWidth": 1280,
+      "originalHeight": 851,
+      "author": "Yann from Madrid, Spain",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Cubo_de_la_Galga-Puntallana-La_Palma.jpg",
+      "changes": "Recorte a 4:3, redimensionada y convertida a WebP.",
+      "place": "Cubo de la Galga",
+      "matchTitle": "Cubo de la Galga-Puntallana-La Palma.jpg"
+    },
+    "Puerto Espíndola": {
+      "path": "places/la-palma-puerto-espindola.webp",
+      "width": 960,
+      "height": 720,
+      "originalWidth": 1280,
+      "originalHeight": 944,
+      "author": "Hans-Peter Balfanz",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Puerto_Esp%C3%ADndola_La_Palma_2015-12.JPG",
+      "changes": "Recorte a 4:3, redimensionada y convertida a WebP.",
+      "place": "Puerto Espíndola",
+      "matchTitle": "Puerto Espíndola La Palma 2015-12.JPG"
     }
   },
   "la-gomera": {
@@ -1751,6 +1765,62 @@
       "changes": "Recorte a 4:3, redimensionada y convertida a WebP.",
       "place": "Pico de Malpaso",
       "matchTitle": "Malpaso el hierro.jpg"
+    },
+    "La Frontera": {
+      "path": "places/el-hierro-la-frontera.webp",
+      "width": 960,
+      "height": 720,
+      "originalWidth": 1280,
+      "originalHeight": 960,
+      "author": "Tanrod",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:La_Frontera,_El_Hierro_1.jpg",
+      "changes": "Recorte a 4:3, redimensionada y convertida a WebP.",
+      "place": "La Frontera",
+      "matchTitle": "La Frontera, El Hierro 1.jpg"
+    },
+    "Playa del Verodal": {
+      "path": "places/el-hierro-playa-del-verodal.webp",
+      "width": 960,
+      "height": 720,
+      "originalWidth": 1280,
+      "originalHeight": 960,
+      "author": "CARLOS TEIXIDOR CADENAS",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Playa_del_Verodal,_El_Hierro,_Canarias,_Espa%C3%B1a.JPG",
+      "changes": "Recorte a 4:3, redimensionada y convertida a WebP.",
+      "place": "Playa del Verodal",
+      "matchTitle": "Playa del Verodal, El Hierro, Canarias, España.JPG"
+    },
+    "Pozo de la Salud": {
+      "path": "places/el-hierro-pozo-de-la-salud.webp",
+      "width": 960,
+      "height": 720,
+      "originalWidth": 1280,
+      "originalHeight": 960,
+      "author": "CARLOS TEIXIDOR CADENAS",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Vista_del_Pozo_de_la_Salud,_bajando_desde_Sabinosa,_El_Hierro,_Canarias,_Espa%C3%B1a.JPG",
+      "changes": "Recorte a 4:3, redimensionada y convertida a WebP.",
+      "place": "Pozo de la Salud",
+      "matchTitle": "Vista del Pozo de la Salud, bajando desde Sabinosa, El Hierro, Canarias, España.JPG"
+    },
+    "Roques de Salmor": {
+      "path": "places/el-hierro-roques-de-salmor.webp",
+      "width": 960,
+      "height": 720,
+      "originalWidth": 1280,
+      "originalHeight": 853,
+      "author": "Alexander Geistlinger",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Roques_de_Salmor_desde_Punta_Grande.jpg",
+      "changes": "Recorte a 4:3, redimensionada y convertida a WebP.",
+      "place": "Roques de Salmor",
+      "matchTitle": "Roques de Salmor desde Punta Grande.jpg"
     }
   },
   "la-graciosa": {
@@ -1860,6 +1930,20 @@
       "changes": "Recorte a 4:3, redimensionada y convertida a WebP.",
       "place": "Montaña del Mojón",
       "matchTitle": "08 La Graciosa, la Caleta del Sebo i Montaña del Mojón.jpg"
+    },
+    "Los Caletones": {
+      "path": "places/la-graciosa-los-caletones.webp",
+      "width": 960,
+      "height": 720,
+      "originalWidth": 1280,
+      "originalHeight": 889,
+      "author": "Alberto-g-rovi",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Arco_de_los_Caletones_(1).jpg",
+      "changes": "Recorte a 4:3, redimensionada y convertida a WebP.",
+      "place": "Los Caletones",
+      "matchTitle": "Arco de los Caletones (1).jpg"
     }
   }
 }

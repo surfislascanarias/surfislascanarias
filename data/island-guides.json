@@ -96,14 +96,19 @@
         "Litoral abierto al este de Las Palmas."
       ],
       [
-        "Playa de Vargas",
-        "Costa",
-        "Playa de Agüimes vinculada al windsurf y kitesurf."
-      ],
-      [
         "Roque Bentayga",
         "Naturaleza",
         "Formación rocosa de la cuenca de Tejeda."
+      ],
+      [
+        "Agüimes",
+        "Cultura",
+        "Casco histórico de calles tradicionales y plazas."
+      ],
+      [
+        "Los Tilos de Moya",
+        "Naturaleza",
+        "Enclave de monteverde del norte grancanario."
       ]
     ]
   },
@@ -199,11 +204,6 @@
         "Costa de Anaga abierta a las olas."
       ],
       [
-        "Playa de Martiánez",
-        "Costa",
-        "Playa del Puerto de la Cruz vinculada al surf."
-      ],
-      [
         "Playa de La Tejita",
         "Costa",
         "Costa arenosa próxima a Montaña Roja."
@@ -212,6 +212,11 @@
         "Barranco de Masca",
         "Naturaleza",
         "Barranco del macizo de Teno; consulta el acceso regulado."
+      ],
+      [
+        "Playa de Martiánez",
+        "Costa",
+        "Playa del Puerto de la Cruz vinculada al surf."
       ]
     ]
   },
@@ -312,11 +317,6 @@
         "Bahía de Costa Teguise asociada al windsurf."
       ],
       [
-        "Playa de La Garita",
-        "Costa",
-        "Playa de Arrieta con tradición de competiciones de cantera."
-      ],
-      [
         "Playa de El Jablillo",
         "Costa",
         "Pequeña ensenada urbana de Costa Teguise."
@@ -330,6 +330,11 @@
         "Caldera Blanca",
         "Naturaleza",
         "Gran cráter volcánico del interior insular."
+      ],
+      [
+        "Playa de La Garita",
+        "Costa",
+        "Playa de Arrieta con tradición de competiciones de cantera."
       ]
     ]
   },
@@ -415,6 +420,16 @@
         "Capital majorera y ciudad portuaria."
       ],
       [
+        "Flag Beach",
+        "Costa",
+        "Sector litoral de Corralejo vinculado al kitesurf."
+      ],
+      [
+        "Malpaís de La Arena",
+        "Naturaleza",
+        "Relieve volcánico del norte insular."
+      ],
+      [
         "Tuineje",
         "Cultura",
         "Villa del interior con patrimonio histórico."
@@ -425,19 +440,9 @@
         "Costa occidental abierta; fuerte exposición al oleaje."
       ],
       [
-        "Flag Beach",
-        "Costa",
-        "Sector litoral de Corralejo vinculado al kitesurf."
-      ],
-      [
         "Playa de Esquinzo",
         "Costa",
         "Playa abierta de la costa noroccidental."
-      ],
-      [
-        "Malpaís de La Arena",
-        "Naturaleza",
-        "Relieve volcánico del norte insular."
       ]
     ]
   },
@@ -518,9 +523,9 @@
         "Playa volcánica del oeste palmero."
       ],
       [
-        "Puerto Espíndola",
-        "Costa",
-        "Pequeño puerto del nordeste."
+        "Volcán Teneguía",
+        "Naturaleza",
+        "Cono volcánico del extremo sur."
       ],
       [
         "Cubo de la Galga",
@@ -528,9 +533,9 @@
         "Bosque húmedo de laurisilva en Puntallana."
       ],
       [
-        "Volcán Teneguía",
-        "Naturaleza",
-        "Cono volcánico del extremo sur."
+        "Puerto Espíndola",
+        "Costa",
+        "Pequeño puerto del nordeste."
       ]
     ]
   },
@@ -677,6 +682,26 @@
         "Pico de Malpaso",
         "Naturaleza",
         "Cumbre insular de origen volcánico."
+      ],
+      [
+        "La Frontera",
+        "Cultura",
+        "Municipio del valle de El Golfo."
+      ],
+      [
+        "Playa del Verodal",
+        "Costa",
+        "Costa volcánica rojiza y muy expuesta."
+      ],
+      [
+        "Pozo de la Salud",
+        "Naturaleza",
+        "Enclave costero de Sabinosa asociado a manantiales."
+      ],
+      [
+        "Roques de Salmor",
+        "Naturaleza",
+        "Roques marinos protegidos del norte."
       ]
     ]
   },
@@ -725,6 +750,11 @@
         "Montaña del Mojón",
         "Naturaleza",
         "Relieve volcánico del interior graciosero."
+      ],
+      [
+        "Los Caletones",
+        "Naturaleza",
+        "Costa de lava con formaciones erosionadas por el oleaje."
       ]
     ]
   }
