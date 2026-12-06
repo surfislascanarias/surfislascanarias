@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-06",
   "brand": {
     "name": "Surf Islas Canarias",
     "instagram": "https://www.instagram.com/surfislascanarias/",
@@ -374,6 +374,126 @@
       "image": "fuerteventura.webp",
       "text": "Un territorio de viento y grandes playas asociado a la competición internacional de deportes de vela y tabla.",
       "source": "https://www.holaislascanarias.com/experiencias/los-vientos-alisios-el-motor-de-las-islas-canarias/"
+    },
+    {
+      "id": "la-laja",
+      "name": "El Pico de La Laja",
+      "island": "gran-canaria",
+      "sports": [
+        "bodyboard"
+      ],
+      "level": "Experiencia local; según condiciones",
+      "group": "experto",
+      "bottom": "Costa rocosa y arena",
+      "lat": 28.061,
+      "lon": -15.418,
+      "image": "gran-canaria.webp",
+      "text": "Turismo de Canarias identifica El Pico de La Laja como enclave de bodyboard. Valora corriente y acceso antes de entrar.",
+      "source": "https://www.holaislascanarias.com/bodyboard/gran-canaria/el-pico-de-la-laja/",
+      "reviewed": "2026-12-06"
+    },
+    {
+      "id": "vargas",
+      "name": "Playa de Vargas",
+      "island": "gran-canaria",
+      "sports": [
+        "windsurf",
+        "kitesurf"
+      ],
+      "level": "Según viento, oleaje y experiencia",
+      "group": "intermedio",
+      "bottom": "Playa y costa expuesta",
+      "lat": 27.889,
+      "lon": -15.393,
+      "image": "gran-canaria.webp",
+      "text": "Enclave de viento del este de Gran Canaria; elige zona y nivel con criterio profesional.",
+      "source": "https://www.holaislascanarias.com/windsurf/gran-canaria/playa-de-vargas/",
+      "reviewed": "2026-12-06"
+    },
+    {
+      "id": "almaciga",
+      "name": "Almáciga",
+      "island": "tenerife",
+      "sports": [
+        "surf"
+      ],
+      "level": "Según oleaje y experiencia",
+      "group": "intermedio",
+      "bottom": "Playa abierta al Atlántico",
+      "lat": 28.572,
+      "lon": -16.207,
+      "image": "tenerife.webp",
+      "text": "Enclave de Anaga asociado al circuito canario. Respeta las corrientes y las restricciones locales.",
+      "source": "https://www.holaislascanarias.com/eventos/tenerife/almaciga-surfing/",
+      "reviewed": "2026-12-06"
+    },
+    {
+      "id": "martianez",
+      "name": "Martiánez",
+      "island": "tenerife",
+      "sports": [
+        "surf"
+      ],
+      "level": "Según condiciones",
+      "group": "intermedio",
+      "bottom": "Costa urbana",
+      "lat": 28.418,
+      "lon": -16.539,
+      "image": "tenerife.webp",
+      "text": "Turismo de Canarias incluye Martiánez entre las olas de Tenerife. Consulta el estado del mar y el acceso.",
+      "source": "https://www.holaislascanarias.com/experiencias/10-cosas-que-hacer-en-tenerife/",
+      "reviewed": "2026-12-06"
+    },
+    {
+      "id": "las-cucharas",
+      "name": "Las Cucharas",
+      "island": "lanzarote",
+      "sports": [
+        "windsurf"
+      ],
+      "level": "Según zona; iniciación acompañada",
+      "group": "iniciacion",
+      "bottom": "Bahía con sectores de rompiente",
+      "lat": 28.999,
+      "lon": -13.484,
+      "image": "lanzarote.webp",
+      "text": "En Costa Teguise, se distinguen zonas protegidas y sectores de mayor exigencia; consulta escuelas y señalización.",
+      "source": "https://www.holaislascanarias.com/windsurf/lanzarote/las-cucharas/",
+      "reviewed": "2026-12-06"
+    },
+    {
+      "id": "flag-beach",
+      "name": "Flag Beach · Corralejo",
+      "island": "fuerteventura",
+      "sports": [
+        "kitesurf"
+      ],
+      "level": "Según viento y experiencia",
+      "group": "intermedio",
+      "bottom": "Litoral arenoso abierto",
+      "lat": 28.709,
+      "lon": -13.839,
+      "image": "fuerteventura.webp",
+      "text": "Turismo de Canarias recoge esta zona de Corralejo para kitesurf. Respeta zonas autorizadas y áreas protegidas.",
+      "source": "https://www.holaislascanarias.com/kitesurf/",
+      "reviewed": "2026-12-06"
+    },
+    {
+      "id": "nogales",
+      "name": "Playa de Nogales",
+      "island": "la-palma",
+      "sports": [
+        "surf"
+      ],
+      "level": "Experiencia; costa expuesta",
+      "group": "experto",
+      "bottom": "Playa de arena negra",
+      "lat": 28.76,
+      "lon": -17.735,
+      "image": "la-palma.webp",
+      "text": "La planificación del circuito junior de la FCS identifica Nogales como sede. El litoral presenta corrientes fuertes; no es una recomendación de baño.",
+      "source": "https://fcsurf.es/events/circuito-canario-surf-junior-2026-tercera-prueba/",
+      "reviewed": "2026-12-06"
     }
   ],
   "events": [
@@ -393,31 +513,35 @@
     },
     {
       "id": "las-americas-pro",
-      "name": "Spring Surfest Las Américas Pro",
+      "name": "Spring Surfest Las Américas Pro 2026",
       "island": "tenerife",
       "sport": "surf",
       "category": "Surf / Junior / Kids",
-      "start": null,
-      "end": null,
-      "dateLabel": "Consultar próxima edición",
-      "place": "Las Américas · Arona",
-      "status": "Seguimiento de calendario",
-      "text": "Un encuentro que conecta distintas categorías de surf con la cultura de Las Américas. Consulta la organización para conocer la próxima edición.",
-      "source": "https://www.holaislascanarias.com/eventos/tenerife/spring-surfest-las-americas-pro/"
+      "start": "2026-11-25",
+      "end": "2026-12-08",
+      "dateLabel": "25 noviembre–8 diciembre 2026",
+      "place": "Playa de Las Américas · Arona",
+      "status": "Programa anunciado",
+      "text": "Festival con competiciones internacionales. La ESF Junior Cup figura del 25 al 29 de noviembre; Euromaster del 2 al 4 de diciembre y Eurokids del 5 al 8. Consulta cambios y resultados.",
+      "source": "https://www.webtenerife.com/agenda/2026/12/surfest-las-americas-pro/",
+      "kind": "dated",
+      "reviewed": "2026-12-06"
     },
     {
       "id": "quemao-class",
-      "name": "Quemao Class",
+      "name": "Lanzarote Quemao Class · 10.ª edición",
       "island": "lanzarote",
       "sport": "surf",
       "category": "Surf / Bodyboard",
       "start": null,
       "end": null,
-      "dateLabel": "Consultar ventana oficial",
-      "place": "La Santa · Lanzarote",
-      "status": "Seguimiento de calendario",
-      "text": "Surf y bodyboard en una ola de gran exigencia técnica. Las condiciones del mar son parte central de este encuentro.",
-      "source": "https://www.holaislascanarias.com/eventos/lanzarote/quemao-class/"
+      "dateLabel": "Ventana: 17 noviembre 2026–27 mayo 2027",
+      "place": "La Santa · Tinajo",
+      "status": "Periodo de espera oficial",
+      "text": "Evento invitacional condicionado por el oleaje. La página de información para competidores indica este periodo de espera. No equivale a una fecha de competición; el aviso verde oficial confirma la celebración.",
+      "source": "https://quemaoclass.com/informacioncompetidores",
+      "kind": "waiting",
+      "reviewed": "2026-12-06"
     },
     {
       "id": "lwf2027",
@@ -452,33 +576,227 @@
       "name": "Punta Blanca Open 2026",
       "island": "tenerife",
       "sport": "surf",
-      "category": "Surf Open",
-      "start": "2026-12-05",
+      "category": "Surf / Bodyboard",
+      "start": "2026-12-06",
       "end": "2026-12-07",
-      "dateLabel": "5–6 diciembre · 7 alternativo",
+      "dateLabel": "6–7 diciembre 2026",
       "place": "Punta Blanca · Guía de Isora",
-      "status": "Fechas anunciadas",
-      "text": "Prueba de las Ligas PRO, con el día 7 como alternativa según las condiciones. Consulta las comunicaciones oficiales.",
-      "source": "https://www.fesurf.es/2026/11/27/punta-blanca-acogera-la-tercera-prueba-de-las-ligas-pro-surfing-es-e-iberdrola-2026/"
+      "status": "Fechas actualizadas",
+      "text": "La comunicación federativa del 5 de diciembre sustituye la programación anterior. Tercera prueba puntuable de las Ligas PRO de surf, con participación también de bodyboard.",
+      "source": "https://www.fesurf.es/2026/12/05/todo-preparado-en-punta-blanca-para-una-nueva-cita-de-las-ligas-pro-surfing-es-e-iberdrola-2026/",
+      "kind": "dated",
+      "reviewed": "2026-12-06"
+    },
+    {
+      "id": "eurokids-2026",
+      "name": "Eurokids · Spring Surfest 2026",
+      "island": "tenerife",
+      "sport": "surf",
+      "category": "Surf Kids",
+      "start": "2026-12-05",
+      "end": "2026-12-08",
+      "dateLabel": "5–8 diciembre 2026",
+      "place": "Playa de Las Américas · Arona",
+      "status": "Programa anunciado",
+      "text": "Prueba de cantera incluida en el festival. Las jornadas dependen de la programación y las condiciones del mar.",
+      "source": "https://www.webtenerife.com/agenda/2026/12/surfest-las-americas-pro/",
+      "kind": "dated",
+      "reviewed": "2026-12-06"
+    },
+    {
+      "id": "esf-junior-cup-2026",
+      "name": "ESF Junior Cup 2026",
+      "island": "tenerife",
+      "sport": "surf",
+      "category": "Surf Sub18",
+      "start": "2026-11-25",
+      "end": "2026-11-29",
+      "dateLabel": "25–29 noviembre 2026",
+      "place": "Playa de Las Américas · Arona",
+      "status": "Resultados publicados",
+      "text": "Alejo Valido ganó la primera edición de la competición europea Sub18. La Federación Española publicó la crónica de la final.",
+      "source": "https://www.fesurf.es/2026/11/30/alejo-valido-se-proclama-campeon-de-la-primera-edicion-de-la-esf-junior-cup-en-tenerife/",
+      "kind": "archive",
+      "reviewed": "2026-12-06"
+    },
+    {
+      "id": "euromaster-2026",
+      "name": "Euromaster · Spring Surfest 2026",
+      "island": "tenerife",
+      "sport": "surf",
+      "category": "Surf Máster +40 / +50",
+      "start": "2026-12-02",
+      "end": "2026-12-04",
+      "dateLabel": "2–4 diciembre 2026 (programa)",
+      "place": "Playa de Las Américas · Arona",
+      "status": "Fecha de programa pasada; resultados pendientes",
+      "text": "Prueba europea de categorías máster incluida en el programa del festival. No se afirma que todas las jornadas se celebraran ni se publican resultados sin verificar.",
+      "source": "https://www.webtenerife.com/agenda/2026/12/surfest-las-americas-pro/",
+      "kind": "archive",
+      "reviewed": "2026-12-06"
+    },
+    {
+      "id": "landmar-las-conchas-2026",
+      "name": "Landmar Hotels Las Conchas 2026",
+      "island": "tenerife",
+      "sport": "bodyboard",
+      "category": "Bodyboard Junior",
+      "start": null,
+      "end": null,
+      "dateLabel": "Noviembre–diciembre · 5–6 y 12–13 dic., fines de semana preferentes",
+      "place": "Playa de Las Conchas · Santiago del Teide",
+      "status": "Periodo de espera; fecha definitiva pendiente",
+      "text": "Cierre del Circuito Nacional Júnior según el anuncio federativo. Las fechas señaladas son orientativas: consulta la convocatoria final del club.",
+      "source": "https://www.fesurf.es/2026/11/20/el-landmar-hotels-las-conchas-cerrara-el-circuito-nacional-junior-de-bodyboard-2026-en-tenerife/",
+      "kind": "waiting",
+      "reviewed": "2026-12-06"
+    },
+    {
+      "id": "espana-bodyboard-galdar-2026",
+      "name": "Campeonato de España de Bodyboard 2026",
+      "island": "gran-canaria",
+      "sport": "bodyboard",
+      "category": "Campeonato de España",
+      "start": "2026-11-13",
+      "end": "2026-11-15",
+      "dateLabel": "13–15 noviembre 2026",
+      "place": "La Guancha · El Agujero · Gáldar",
+      "status": "Resultados publicados",
+      "text": "Se resolvieron seis títulos nacionales. La crónica oficial recoge los campeones y las finales.",
+      "source": "https://www.fesurf.es/2026/11/15/la-guancha-corona-a-los-campeones-de-espana-de-bodyboard-2026/",
+      "kind": "archive",
+      "reviewed": "2026-12-06"
+    },
+    {
+      "id": "gwa-fuerteventura-2027",
+      "name": "GWA Wingfoil World Cup Fuerteventura 2027",
+      "island": "fuerteventura",
+      "sport": "wingfoil",
+      "category": "Wingfoil · World Tour",
+      "start": "2027-07-26",
+      "end": "2027-07-31",
+      "dateLabel": "26–31 julio 2027",
+      "place": "Fuerteventura",
+      "status": "Calendario internacional publicado",
+      "text": "Parada del circuito GWA 2027 con Surf-Freestyle y FreeFly-Slalom. Consulta la ficha del circuito para el programa y posibles cambios.",
+      "source": "https://www.wingfoilworldtour.com/events/gwa-wingfoil-world-cup-fuerteventura-2027",
+      "kind": "dated",
+      "reviewed": "2026-12-06"
+    },
+    {
+      "id": "gwa-gran-canaria-2027",
+      "name": "GWA Wingfoil World Cup Gran Canaria 2027",
+      "island": "gran-canaria",
+      "sport": "wingfoil",
+      "category": "Wingfoil · World Tour",
+      "start": null,
+      "end": null,
+      "dateLabel": "20–24 julio 2027 · provisional (TBC)",
+      "place": "Gran Canaria",
+      "status": "Calendario provisional",
+      "text": "El calendario GWA identifica esta parada como pendiente de confirmación. No se garantiza la sede concreta ni las fechas definitivas.",
+      "source": "https://www.wingfoilworldtour.com/events/",
+      "kind": "provisional",
+      "reviewed": "2026-12-06"
+    },
+    {
+      "id": "sup-olas-gran-canaria-2026",
+      "name": "Circuito Canario SUP Olas · Gran Canaria",
+      "island": "gran-canaria",
+      "sport": "sup",
+      "category": "SUP Olas",
+      "start": null,
+      "end": null,
+      "dateLabel": "Septiembre–diciembre 2026 · planificación orientativa",
+      "place": "La Cícer / El Lloret",
+      "status": "Calendario orientativo; celebración no verificada",
+      "text": "El programa inicial de FCS incluye una prueba de SUP Olas en este periodo. No se ha confirmado aquí la fecha final ni si ya se disputó.",
+      "source": "https://fcsurf.es/wp-content/uploads/2026/03/FCS_circuito-canario-2026.pdf",
+      "kind": "watch",
+      "reviewed": "2026-12-06"
+    },
+    {
+      "id": "sup-race-fuerteventura-2026",
+      "name": "Circuito Canario SUP Race · Fuerteventura",
+      "island": "fuerteventura",
+      "sport": "sup",
+      "category": "SUP Race",
+      "start": null,
+      "end": null,
+      "dateLabel": "Marzo–diciembre 2026 · planificación orientativa",
+      "place": "Puerto del Rosario",
+      "status": "Calendario orientativo; celebración no verificada",
+      "text": "La Federación Canaria incluye una prueba en Puerto Cabras en su planificación de 2026. Consultar convocatoria o resultados oficiales antes de considerar la prueba activa.",
+      "source": "https://fcsurf.es/wp-content/uploads/2026/03/FCS_circuito-canario-2026.pdf",
+      "kind": "watch",
+      "reviewed": "2026-12-06"
+    },
+    {
+      "id": "junior-la-palma-2026",
+      "name": "Circuito Canario Surf Junior · La Palma",
+      "island": "la-palma",
+      "sport": "surf",
+      "category": "Surf Junior",
+      "start": null,
+      "end": null,
+      "dateLabel": "Julio–agosto 2026 · planificación inicial",
+      "place": "Playa de Nogales",
+      "status": "Archivo de calendario; resultados no verificados",
+      "text": "La tercera prueba figura en el calendario federativo. La programación inicial ya ha pasado: consultar el estado y resultados con la FCS.",
+      "source": "https://fcsurf.es/events/circuito-canario-surf-junior-2026-tercera-prueba/",
+      "kind": "archive",
+      "reviewed": "2026-12-06"
+    },
+    {
+      "id": "el-carmen-la-garita-2026",
+      "name": "Campeonato Surf y Bodyboard El Carmen 2026",
+      "island": "lanzarote",
+      "sport": "surf",
+      "category": "Surf Junior / Bodyboard",
+      "start": "2026-07-25",
+      "end": "2026-07-25",
+      "dateLabel": "25 julio 2026 · convocatoria",
+      "place": "Playa de La Garita · Arrieta",
+      "status": "Convocatoria histórica",
+      "text": "La Federación Canaria anunció la prueba puntuable del circuito canario junior. No se atribuyen resultados sin una clasificación oficial.",
+      "source": "https://fcsurf.es/noticias/campeonatos/circuito-canario-promesas-de-surf-y-bodyboard-vuelve-el-campeonato-de-la-garita-haria-lanzarote/",
+      "kind": "archive",
+      "reviewed": "2026-12-06"
+    },
+    {
+      "id": "longboard-sup-tenerife-2026",
+      "name": "Circuito Canario Longboard y SUP Olas · El Socorro",
+      "island": "tenerife",
+      "sport": "longboard",
+      "category": "Longboard / SUP Olas",
+      "start": null,
+      "end": null,
+      "dateLabel": "Abril–diciembre 2026 · planificación orientativa",
+      "place": "Playa de El Socorro · Los Realejos",
+      "status": "Calendario orientativo; celebración no verificada",
+      "text": "Prueba recogida en el calendario inicial de la FCS. No consta aquí una fecha definitiva ni clasificación.",
+      "source": "https://fcsurf.es/wp-content/uploads/2026/03/FCS_circuito-canario-2026.pdf",
+      "kind": "watch",
+      "reviewed": "2026-12-06"
+    },
+    {
+      "id": "pwa-fuerteventura-2026",
+      "name": "Fuerteventura PWA Grand Slam 2026",
+      "island": "fuerteventura",
+      "sport": "windsurf",
+      "category": "Windsurf · PWA",
+      "start": null,
+      "end": null,
+      "dateLabel": "Edición 2026 · archivo de convocatoria",
+      "place": "Playa de Sotavento",
+      "status": "Archivo de agenda",
+      "text": "La agenda de Turismo de Canarias incluye la cita de windsurf de Sotavento. Consultar el circuito PWA para resultados y nueva edición.",
+      "source": "https://www.holaislascanarias.com/eventos/fuerteventura/fuerteventura-pwa-grand-slam/",
+      "kind": "archive",
+      "reviewed": "2026-12-06"
     }
   ],
   "forecastLocations": [
-    {
-      "id": "la-laja",
-      "name": "La Laja",
-      "island": "gran-canaria",
-      "lat": 28.061,
-      "lon": -15.418,
-      "kind": "coast"
-    },
-    {
-      "id": "vargas",
-      "name": "Vargas",
-      "island": "gran-canaria",
-      "lat": 27.889,
-      "lon": -15.393,
-      "kind": "coast"
-    },
     {
       "id": "arinaga",
       "name": "Arinaga",
@@ -493,22 +811,6 @@
       "island": "gran-canaria",
       "lat": 27.735,
       "lon": -15.597,
-      "kind": "coast"
-    },
-    {
-      "id": "almaciga",
-      "name": "Almáciga",
-      "island": "tenerife",
-      "lat": 28.572,
-      "lon": -16.207,
-      "kind": "coast"
-    },
-    {
-      "id": "martianez",
-      "name": "Martiánez",
-      "island": "tenerife",
-      "lat": 28.418,
-      "lon": -16.539,
       "kind": "coast"
     },
     {
@@ -544,14 +846,6 @@
       "kind": "coast"
     },
     {
-      "id": "las-cucharas",
-      "name": "Las Cucharas · Costa Teguise",
-      "island": "lanzarote",
-      "lat": 28.999,
-      "lon": -13.484,
-      "kind": "coast"
-    },
-    {
       "id": "playa-blanca",
       "name": "Playa Blanca",
       "island": "lanzarote",
@@ -568,14 +862,6 @@
       "kind": "coast"
     },
     {
-      "id": "flag-beach",
-      "name": "Flag Beach · Corralejo",
-      "island": "fuerteventura",
-      "lat": 28.709,
-      "lon": -13.839,
-      "kind": "coast"
-    },
-    {
       "id": "esquinzo-norte",
       "name": "Esquinzo · La Oliva",
       "island": "fuerteventura",
@@ -589,14 +875,6 @@
       "island": "fuerteventura",
       "lat": 28.104,
       "lon": -14.389,
-      "kind": "coast"
-    },
-    {
-      "id": "nogales",
-      "name": "Nogales",
-      "island": "la-palma",
-      "lat": 28.76,
-      "lon": -17.735,
       "kind": "coast"
     },
     {

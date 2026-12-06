@@ -1,5 +1,59 @@
 [
   {
+    "island": "tenerife",
+    "date": "2026-12-05",
+    "title": "Punta Blanca: nueva programación para el 6 y 7 de diciembre",
+    "text": "La Federación Española ha actualizado el programa de la tercera cita de las Ligas PRO en Guía de Isora.",
+    "url": "https://www.fesurf.es/2026/12/05/todo-preparado-en-punta-blanca-para-una-nueva-cita-de-las-ligas-pro-surfing-es-e-iberdrola-2026/",
+    "publisher": "FESURF",
+    "type": "Actualización"
+  },
+  {
+    "island": "gran-canaria",
+    "date": "2026-12-03",
+    "title": "La Cícer decidirá las Ligas PRO de surf",
+    "text": "La cita de diciembre será el cierre de la temporada nacional. Surfing.es repasa también los eventos del festival de olas de 2026.",
+    "url": "https://surfing.es/gran-canaria-decide-las-ligas-pro-de-surf-2026/",
+    "publisher": "Surfing.es",
+    "type": "Noticia"
+  },
+  {
+    "island": "tenerife",
+    "date": "2026-11-30",
+    "title": "Alejo Valido conquista la ESF Junior Cup",
+    "text": "El lanzaroteño logró la victoria en la primera edición del campeonato europeo Sub18 en Las Américas, con una ola de 9,53 puntos.",
+    "url": "https://www.fesurf.es/2026/11/30/alejo-valido-se-proclama-campeon-de-la-primera-edicion-de-la-esf-junior-cup-en-tenerife/",
+    "publisher": "FESURF",
+    "type": "Resultado"
+  },
+  {
+    "island": "tenerife",
+    "date": "2026-11-20",
+    "title": "Las Conchas cerrará el Nacional Junior de Bodyboard",
+    "text": "La convocatoria establece un periodo de espera y apunta a dos fines de semana de diciembre, sin fecha de competición definitiva.",
+    "url": "https://www.fesurf.es/2026/11/20/el-landmar-hotels-las-conchas-cerrara-el-circuito-nacional-junior-de-bodyboard-2026-en-tenerife/",
+    "publisher": "FESURF",
+    "type": "Noticia"
+  },
+  {
+    "island": "lanzarote",
+    "date": "2026-11-18",
+    "title": "El Quemao Class presenta su décima edición",
+    "text": "Turismo Lanzarote informa de la presentación de una nueva edición del evento internacional de surf y bodyboard en La Santa.",
+    "url": "https://corporativa.turismolanzarote.com/el-lanzarote-quemao-class-presenta-su-10a-edicion-consolidado-como-referente-mundial-del-surf-y-el-bodyboard/",
+    "publisher": "Turismo Lanzarote",
+    "type": "Noticia"
+  },
+  {
+    "island": "gran-canaria",
+    "date": "2026-11-15",
+    "title": "La Guancha resuelve los títulos nacionales de bodyboard",
+    "text": "Seis categorías decidieron sus títulos en Gáldar. La crónica de la federación reúne los resultados de la competición.",
+    "url": "https://www.fesurf.es/2026/11/15/la-guancha-corona-a-los-campeones-de-espana-de-bodyboard-2026/",
+    "publisher": "FESURF",
+    "type": "Resultado"
+  },
+  {
     "island": "gran-canaria",
     "title": "El Open LPA Surf City anuncia su novena edición",
     "date": "2026-10-29",
@@ -8,11 +62,57 @@
     "place": "Las Canteras"
   },
   {
-    "island": "tenerife",
-    "title": "Punta Blanca acogerá una prueba de las Ligas PRO",
-    "date": "2026-11-27",
-    "text": "La Federación Española de Surfing anuncia competición el 5 y 6 de diciembre, con el 7 como jornada alternativa.",
-    "url": "https://www.fesurf.es/2026/11/27/punta-blanca-acogera-la-tercera-prueba-de-las-ligas-pro-surfing-es-e-iberdrola-2026/",
-    "place": "Playa de las Américas"
+    "island": "lanzarote",
+    "date": "2026-07-19",
+    "title": "Windsurfer en Arrecife: primer Trofeo A_Sailor",
+    "text": "El Real Club Náutico informó de una jornada con 19 participantes. Consulta la crónica del servicio insular de deportes.",
+    "url": "https://lanzarotedeportes.com/el-real-club-nautico-de-arrecife-celebra-el-i-trofeo-a_sailor-de-windsurfer2026/",
+    "publisher": "Lanzarote Deportes",
+    "type": "Resultado"
+  },
+  {
+    "island": "lanzarote",
+    "date": "2026-02-25",
+    "title": "Conor Donegan y David Pérez, vencedores del noveno Quemao Class",
+    "text": "La FCS recoge el triunfo del surfista local y del bodyboarder tinerfeño en la anterior edición.",
+    "url": "https://fcsurf.es/noticias/campeonatos/conor-donegan-y-david-perez-campeones-de-la-9a-edicion-del-lanzarote-quemao-class/",
+    "publisher": "FCS",
+    "type": "Resultado"
+  },
+  {
+    "island": "fuerteventura",
+    "date": null,
+    "title": "Wingfoil 2027: Fuerteventura figura en el calendario mundial",
+    "text": "La GWA ha publicado su programa de 2027 y sitúa la prueba majorera entre el 26 y el 31 de julio.",
+    "url": "https://www.wingfoilworldtour.com/new-destinations-and-three-world-titles-up-for-grabs-in-2027/",
+    "publisher": "GWA",
+    "type": "Calendario"
+  },
+  {
+    "island": "gran-canaria",
+    "date": null,
+    "title": "Gran Canaria figura en el calendario GWA 2027",
+    "text": "La parada de julio está marcada como TBC, pendiente de confirmación.",
+    "url": "https://www.wingfoilworldtour.com/events/",
+    "publisher": "GWA",
+    "type": "Calendario provisional"
+  },
+  {
+    "island": "fuerteventura",
+    "date": null,
+    "title": "Alba Alonso logra un triplete nacional de SUP",
+    "text": "La Federación Canaria destaca los resultados de la deportista majorera en el Campeonato de España de 2026.",
+    "url": "https://fcsurf.es/noticias/resultados-campeonatos/alba-alonso-firma-un-historico-triplete-en-el-campeonato-de-espana-de-sup-2026/",
+    "publisher": "FCS",
+    "type": "Resultado"
+  },
+  {
+    "island": "la-palma",
+    "date": null,
+    "title": "La cantera palmera en el calendario canario de surf",
+    "text": "La FCS publicó la tercera prueba del circuito junior 2026 en La Palma. Se conserva como referencia de planificación, no como convocatoria futura.",
+    "url": "https://fcsurf.es/events/circuito-canario-surf-junior-2026-tercera-prueba/",
+    "publisher": "FCS",
+    "type": "Archivo de calendario"
   }
 ]
