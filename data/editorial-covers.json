@@ -252,13 +252,7 @@
     },
     "socorro-open-canarias-2026": {
       "fallback": "editorial/socorro-open-canarias-2026.svg",
-      "preview": {
-        "image": "https://socorroclassic.com/wp-content/uploads/2026/07/Fotos-Dia-4-Socorro-Classic-2025-215-768x353.webp",
-        "source": "https://socorroclassic.com/campeonato-de-canarias-surf-open/",
-        "width": 768,
-        "height": 353,
-        "title": "Campeonato de Canarias Surf Open - Socorro Classic"
-      },
+      "preview": null,
       "own": null
     },
     "quemao-class-9-2026": {
@@ -604,13 +598,7 @@
     },
     "27736bc24936dd68": {
       "fallback": "editorial/news-27736bc24936dd68.svg",
-      "preview": {
-        "image": "https://www.wingfoilworldtour.com/wp-content/uploads/2026/10/GWA24-Cape-Verde-Hendrick-Lopes-Day-01-_M4A8365-Lukas_K_Stiller-21.jpg",
-        "source": "https://www.wingfoilworldtour.com/new-destinations-and-three-world-titles-up-for-grabs-in-2027/",
-        "width": 1069,
-        "height": 713,
-        "title": "New destinations and three world titles up for grabs in 2027 - GWA Wingfoil World Tour"
-      },
+      "preview": null,
       "own": null
     },
     "5f59b98865c2c136": {
@@ -663,13 +651,7 @@
     },
     "581e6b18331d606e": {
       "fallback": "editorial/news-581e6b18331d606e.svg",
-      "preview": {
-        "image": "https://eurosurfing.org/images/2026/11/Ganadores_Euromaster___Las_Americas_Pro_2026_FOTOS-001.jpg",
-        "source": "https://eurosurfing.org/news/293-pablo-gutierrez-adelina-taylor-and-eduardo-acosta-crowned-european-masters-champions-at-the-spring-surfest-las-americas-pro-2026",
-        "width": 6960,
-        "height": 4640,
-        "title": "Pablo Gutiérrez, Adelina Taylor and Eduardo Acosta crowned European Masters champions at the Spring Surfest Las Américas Pro 2026"
-      },
+      "preview": null,
       "own": null
     },
     "da30e3e555493657": {

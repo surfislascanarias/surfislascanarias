@@ -88,6 +88,9 @@ def svg_guide(key,title,island,subtitle,stamp,label):
     return path
 islands={i['id']:i['name'] for i in D['islands']}
 def select_preview(item,url):
+    # Never use a picture of a different championship or location as its own cover.
+    if item.get('id')=='socorro-open-canarias-2026':return None
+    if item.get('title','').startswith(('Wingfoil 2027: Fuerteventura','Eurokids: más de 150 inscritos')):return None
     candidates=[url]+item.get('coverSources',[])
     event=item.get('eventId',item.get('id',''))
     if event=='esf-junior-cup-2026' or 'esf-junior-cup' in url:
