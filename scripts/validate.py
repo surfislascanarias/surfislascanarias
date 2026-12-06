@@ -92,7 +92,8 @@ spot_nodes=parse(ROOT/'spots.html').nodes
 beach_frames=[a for tag,a in spot_nodes if tag=='iframe' and a.get('src','').startswith('https://www.google.com/maps/d/embed?')]
 if len(beach_frames)!=1 or 'mid=1CzK9hGZ8UoMrjaT1syi_Wbpm0ESUG_A' not in beach_frames[0].get('src',''):errors.append('Mapa de playas ausente o incorrecto')
 elif not beach_frames[0].get('title') or beach_frames[0].get('loading')!='lazy':errors.append('Mapa de playas sin accesibilidad o carga diferida')
-if not {'mapa-spots','mapa-playas','spot-map','spot-filters'}.issubset({a.get('id') for tag,a in spot_nodes}):errors.append('Falta mapa deportivo, filtros o mapa de playas')
+if not {'mapa-playas','spot-filters'}.issubset({a.get('id') for tag,a in spot_nodes}):errors.append('Falta el mapa de playas o filtros')
+if any(a.get('id') in ('mapa-spots','spot-map') or 'vendor/leaflet/' in a.get('src','') or 'vendor/leaflet/' in a.get('href','') for tag,a in spot_nodes):errors.append('El mapa anterior no se ha retirado')
 # La selección editorial es un subconjunto del catálogo, sin afirmar que se verificó la publicación en Instagram.
 priorities=[e for e in data['events'] if e.get('editorialPriority')]
 if len({e['editorialPriority'] for e in priorities})!=len(priorities):errors.append('Prioridad editorial repetida')
