@@ -296,6 +296,48 @@
       "changes": "Recorte a 4:3, redimensionada y convertida a WebP.",
       "place": "Los Tilos de Moya",
       "matchTitle": "Tilos de Moya266.JPG"
+    },
+    "Playa del Hombre": {
+      "path": "places/gran-canaria-playa-del-hombre.webp",
+      "width": 960,
+      "height": 720,
+      "originalWidth": 1280,
+      "originalHeight": 960,
+      "author": "GCExplorer",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Playa_del_Hombre_(Telde)_-_Atardecer_desde_la_arena_01.png",
+      "changes": "Recorte a 4:3, redimensionada y convertida a WebP.",
+      "place": "Playa del Hombre",
+      "matchTitle": "Playa del Hombre (Telde) - Atardecer desde la arena 01.png"
+    },
+    "Puerto de Las Nieves": {
+      "path": "places/gran-canaria-puerto-de-las-nieves.webp",
+      "width": 960,
+      "height": 720,
+      "originalWidth": 1280,
+      "originalHeight": 960,
+      "author": "Gerda Arendt",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Paella_Valenciana,_Puerto_de_las_Nieves,_Gran_Canaria.jpg",
+      "changes": "Recorte a 4:3, redimensionada y convertida a WebP.",
+      "place": "Puerto de Las Nieves",
+      "matchTitle": "Paella Valenciana, Puerto de las Nieves, Gran Canaria.jpg"
+    },
+    "Presa de Soria": {
+      "path": "places/gran-canaria-presa-de-soria.webp",
+      "width": 908,
+      "height": 681,
+      "originalWidth": 1024,
+      "originalHeight": 683,
+      "author": "El Coleccionista de Instantes  Fotografía & Video",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Ruta_de_la_Presa_de_Soria.Barranco_de_Soria.Gran_Canaria._(5407705878).jpg",
+      "changes": "Recorte a 4:3, redimensionada y convertida a WebP.",
+      "place": "Presa de Soria",
+      "matchTitle": "Ruta de la Presa de Soria.Barranco de Soria.Gran Canaria. (5407705878).jpg"
     }
   },
   "tenerife": {
@@ -578,6 +620,76 @@
       "changes": "Recorte a 4:3, redimensionada y convertida a WebP.",
       "place": "Playa de Martiánez",
       "matchTitle": "Playa Martiánez Puerto de la Cruz.JPG"
+    },
+    "Igueste de San Andrés": {
+      "path": "places/tenerife-igueste-de-san-andres.webp",
+      "width": 960,
+      "height": 720,
+      "originalWidth": 1280,
+      "originalHeight": 960,
+      "author": "CARLOS TEIXIDOR CADENAS",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Iglesia_de_San_Pedro_Ap%C3%B3stol._Igueste_de_San_Andr%C3%A9s._Tenerife._Canarias._Espa%C3%B1a._Spain.jpg",
+      "changes": "Recorte a 4:3, redimensionada y convertida a WebP.",
+      "place": "Igueste de San Andrés",
+      "matchTitle": "Iglesia de San Pedro Apóstol. Igueste de San Andrés. Tenerife. Canarias. España. Spain.jpg"
+    },
+    "Buenavista del Norte": {
+      "path": "places/tenerife-buenavista-del-norte.webp",
+      "width": 908,
+      "height": 681,
+      "originalWidth": 1024,
+      "originalHeight": 683,
+      "author": "ultracuerpo",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Buenavista_del_Norte.jpg",
+      "changes": "Recorte a 4:3, redimensionada y convertida a WebP.",
+      "place": "Buenavista del Norte",
+      "matchTitle": "Buenavista del Norte.jpg"
+    },
+    "Güímar": {
+      "path": "places/tenerife-guimar.webp",
+      "width": 960,
+      "height": 720,
+      "originalWidth": 1280,
+      "originalHeight": 720,
+      "author": "Axel Cotón Gutiérrez",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:G%C3%BC%C3%ADmar,_en_Santa_Cruz_de_Tenerife_(Espa%C3%B1a).jpg",
+      "changes": "Recorte a 4:3, redimensionada y convertida a WebP.",
+      "place": "Güímar",
+      "matchTitle": "Güímar, en Santa Cruz de Tenerife (España).jpg"
+    },
+    "Malpaís de Güímar": {
+      "path": "places/tenerife-malpais-de-guimar.webp",
+      "width": 960,
+      "height": 720,
+      "originalWidth": 1280,
+      "originalHeight": 857,
+      "author": "Danny S.",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Malpa%C3%ADs_de_G%C3%BC%C3%ADmar.jpg",
+      "changes": "Recorte a 4:3, redimensionada y convertida a WebP.",
+      "place": "Malpaís de Güímar",
+      "matchTitle": "Malpaís de Güímar.jpg"
+    },
+    "Rambla de Castro": {
+      "path": "places/tenerife-rambla-de-castro.webp",
+      "width": 960,
+      "height": 720,
+      "originalWidth": 1280,
+      "originalHeight": 853,
+      "author": "Pablosievert",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Rambla_de_Castro.jpg",
+      "changes": "Recorte a 4:3, redimensionada y convertida a WebP.",
+      "place": "Rambla de Castro",
+      "matchTitle": "Rambla de Castro.jpg"
     }
   },
   "lanzarote": {
@@ -890,6 +1002,48 @@
       "changes": "Recorte a 4:3, redimensionada y convertida a WebP.",
       "place": "Playa de La Garita",
       "matchTitle": "Pláž La Garita, Arrieta, Lanzarote, Kanárské ostrovy, Španělsko 01.jpg"
+    },
+    "Castillo de San José": {
+      "path": "places/lanzarote-castillo-de-san-jose.webp",
+      "width": 712,
+      "height": 534,
+      "originalWidth": 1280,
+      "originalHeight": 536,
+      "author": "Stedewa",
+      "license": "CC BY-SA 3.0 es",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/es/deed.en",
+      "source": "https://commons.wikimedia.org/wiki/File:Castillo_de_San_Jos%C3%A9_Arrecife_Lanzarote.jpg",
+      "changes": "Recorte a 4:3, redimensionada y convertida a WebP.",
+      "place": "Castillo de San José",
+      "matchTitle": "Castillo de San José Arrecife Lanzarote.jpg"
+    },
+    "Playa del Reducto": {
+      "path": "places/lanzarote-playa-del-reducto.webp",
+      "width": 960,
+      "height": 720,
+      "originalWidth": 1280,
+      "originalHeight": 853,
+      "author": "Paul Stephenson from London",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Playa_del_Reducto,_Arrecife_(3140621695).jpg",
+      "changes": "Recorte a 4:3, redimensionada y convertida a WebP.",
+      "place": "Playa del Reducto",
+      "matchTitle": "Playa del Reducto, Arrecife (3140621695).jpg"
+    },
+    "Risco de Famara": {
+      "path": "places/lanzarote-risco-de-famara.webp",
+      "width": 720,
+      "height": 540,
+      "originalWidth": 1280,
+      "originalHeight": 542,
+      "author": "Patrice78500",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Risco_de_Famara.jpg",
+      "changes": "Recorte a 4:3, redimensionada y convertida a WebP.",
+      "place": "Risco de Famara",
+      "matchTitle": "Risco de Famara.jpg"
     }
   },
   "fuerteventura": {
@@ -1171,6 +1325,48 @@
       "changes": "Recorte a 4:3, redimensionada y convertida a WebP.",
       "place": "Playa de Esquinzo",
       "matchTitle": "Playa de Esquinzo - view from the northern cliff - panoramio.jpg"
+    },
+    "Gran Tarajal": {
+      "path": "places/fuerteventura-gran-tarajal.webp",
+      "width": 960,
+      "height": 720,
+      "originalWidth": 1280,
+      "originalHeight": 958,
+      "author": "Addshore",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Gran_Tarajal.jpg",
+      "changes": "Recorte a 4:3, redimensionada y convertida a WebP.",
+      "place": "Gran Tarajal",
+      "matchTitle": "Gran Tarajal.jpg"
+    },
+    "Playa de Los Molinos": {
+      "path": "places/fuerteventura-playa-de-los-molinos.webp",
+      "width": 960,
+      "height": 720,
+      "originalWidth": 1280,
+      "originalHeight": 960,
+      "author": "Thérèse Gaigé",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:V%C3%A9g%C3%A9tation_%C3%A0_Los_Molinos_(Fuerteventura).JPG",
+      "changes": "Recorte a 4:3, redimensionada y convertida a WebP.",
+      "place": "Playa de Los Molinos",
+      "matchTitle": "Végétation à Los Molinos (Fuerteventura).JPG"
+    },
+    "Mirador de Morro Velosa": {
+      "path": "places/fuerteventura-mirador-de-morro-velosa.webp",
+      "width": 960,
+      "height": 720,
+      "originalWidth": 1280,
+      "originalHeight": 853,
+      "author": "Victor R. Ruiz from Arinaga, Canary Islands, Spain",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Mirador_de_Morro_Velosa,_Betancuria,_Fuerteventura._-_WLE_Spain_2015.jpg",
+      "changes": "Recorte a 4:3, redimensionada y convertida a WebP.",
+      "place": "Mirador de Morro Velosa",
+      "matchTitle": "Mirador de Morro Velosa, Betancuria, Fuerteventura. - WLE Spain 2015.jpg"
     }
   },
   "la-palma": {
@@ -1406,6 +1602,48 @@
       "changes": "Recorte a 4:3, redimensionada y convertida a WebP.",
       "place": "Puerto Espíndola",
       "matchTitle": "Puerto Espíndola La Palma 2015-12.JPG"
+    },
+    "Los Llanos de Aridane": {
+      "path": "places/la-palma-los-llanos-de-aridane.webp",
+      "width": 960,
+      "height": 720,
+      "originalWidth": 1280,
+      "originalHeight": 721,
+      "author": "H. Zell",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Los_Llanos_de_Aridane,_en_La_Palma_(Santa_Cruz_de_Tenerife,_Espa%C3%B1a).jpg",
+      "changes": "Recorte a 4:3, redimensionada y convertida a WebP.",
+      "place": "Los Llanos de Aridane",
+      "matchTitle": "Los Llanos de Aridane, en La Palma (Santa Cruz de Tenerife, España).jpg"
+    },
+    "Villa de Mazo": {
+      "path": "places/la-palma-villa-de-mazo.webp",
+      "width": 960,
+      "height": 720,
+      "originalWidth": 1280,
+      "originalHeight": 721,
+      "author": "Photograph by Mike Peel (www.mikepeel.net).",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Villa_de_Mazo,_en_La_Palma_(Santa_Cruz_de_Tenerife,_Espa%C3%B1a).jpg",
+      "changes": "Recorte a 4:3, redimensionada y convertida a WebP.",
+      "place": "Villa de Mazo",
+      "matchTitle": "Villa de Mazo, en La Palma (Santa Cruz de Tenerife, España).jpg"
+    },
+    "Playa de Bajamar": {
+      "path": "places/la-palma-playa-de-bajamar.webp",
+      "width": 960,
+      "height": 720,
+      "originalWidth": 1280,
+      "originalHeight": 853,
+      "author": "Frank Vincentz",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:La_Palma_-_Santa_Cruz_-_Port_of_Santa_Cruz_de_La_Palma_%2B_MSC_Armonia_(Avenida_Bajamar)_03_ies.jpg",
+      "changes": "Recorte a 4:3, redimensionada y convertida a WebP.",
+      "place": "Playa de Bajamar",
+      "matchTitle": "La Palma - Santa Cruz - Port of Santa Cruz de La Palma + MSC Armonia (Avenida Bajamar) 03 ies.jpg"
     }
   },
   "la-gomera": {
@@ -1629,6 +1867,34 @@
       "changes": "Recorte a 4:3, redimensionada y convertida a WebP.",
       "place": "Mirador de Abrante",
       "matchTitle": "Mirador De Abrante La Gomera (180914389).jpeg"
+    },
+    "Fortaleza de Chipude": {
+      "path": "places/la-gomera-fortaleza-de-chipude.webp",
+      "width": 960,
+      "height": 720,
+      "originalWidth": 1280,
+      "originalHeight": 853,
+      "author": "Dreizung",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:La_Fortaleza_de_Chipude,_La_Gomera.jpg",
+      "changes": "Recorte a 4:3, redimensionada y convertida a WebP.",
+      "place": "Fortaleza de Chipude",
+      "matchTitle": "La Fortaleza de Chipude, La Gomera.jpg"
+    },
+    "Los Órganos": {
+      "path": "places/la-gomera-los-organos.webp",
+      "width": 960,
+      "height": 720,
+      "originalWidth": 1280,
+      "originalHeight": 853,
+      "author": "GerritR",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Los_%C3%93rganos,_La_Gomera_III.jpg",
+      "changes": "Recorte a 4:3, redimensionada y convertida a WebP.",
+      "place": "Los Órganos",
+      "matchTitle": "Los Órganos, La Gomera III.jpg"
     }
   },
   "el-hierro": {
@@ -1821,6 +2087,20 @@
       "changes": "Recorte a 4:3, redimensionada y convertida a WebP.",
       "place": "Roques de Salmor",
       "matchTitle": "Roques de Salmor desde Punta Grande.jpg"
+    },
+    "Sabinosa": {
+      "path": "places/el-hierro-sabinosa.webp",
+      "width": 960,
+      "height": 720,
+      "originalWidth": 1280,
+      "originalHeight": 960,
+      "author": "CARLOS TEIXIDOR CADENAS",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Sanjoras_en_un_muro,_y_una_cruz,_pueblo_de_Sabinosa,_El_Hierro,_Canarias,_Espa%C3%B1a.JPG",
+      "changes": "Recorte a 4:3, redimensionada y convertida a WebP.",
+      "place": "Sabinosa",
+      "matchTitle": "Sanjoras en un muro, y una cruz, pueblo de Sabinosa, El Hierro, Canarias, España.JPG"
     }
   },
   "la-graciosa": {
