@@ -162,3 +162,9 @@
     setInterval(tick,250);
   });
 })();
+
+// The public publisher image can fail or change; replace it with a local, original guide.
+document.querySelectorAll('img[data-cover-fallback]').forEach(img=>{
+  const fallback=()=>{const src=img.dataset.coverFallback;if(!src)return;delete img.dataset.coverFallback;img.removeAttribute('width');img.removeAttribute('height');img.alt=img.alt.replace('portada de la publicación enlazada','guía editorial de Surf Islas Canarias');img.src=src;img.closest('figure')?.classList.add('editorial-guide');};
+  img.addEventListener('error',fallback,{once:true});if(img.complete&&!img.naturalWidth)fallback();
+});

@@ -6,7 +6,18 @@
     "text": "La Federación Española ha actualizado el programa de la tercera cita de las Ligas PRO en Guía de Isora.",
     "url": "https://www.fesurf.es/2026/12/05/todo-preparado-en-punta-blanca-para-una-nueva-cita-de-las-ligas-pro-surfing-es-e-iberdrola-2026/",
     "publisher": "FESURF",
-    "type": "Actualización"
+    "type": "Actualización",
+    "eventId": "punta-blanca-open-2026"
+  },
+  {
+    "island": "tenerife",
+    "date": "2026-12-05",
+    "title": "Euromaster: Pablo Gutiérrez, Adelina Taylor y Eduardo Acosta ganan los títulos europeos",
+    "text": "La Federación Europea publicó el balance de las finales del Euromaster 2026 celebrado en Las Américas. Los tres deportistas conquistaron los títulos de sus categorías.",
+    "url": "https://eurosurfing.org/news/293-pablo-gutierrez-adelina-taylor-and-eduardo-acosta-crowned-european-masters-champions-at-the-spring-surfest-las-americas-pro-2026",
+    "publisher": "Federación Europea de Surf",
+    "type": "Resultado",
+    "eventId": "euromaster-2026"
   },
   {
     "island": "gran-canaria",
@@ -15,7 +26,11 @@
     "text": "La cita de diciembre será el cierre de la temporada nacional. Surfing.es repasa también los eventos del festival de olas de 2026.",
     "url": "https://surfing.es/gran-canaria-decide-las-ligas-pro-de-surf-2026/",
     "publisher": "Surfing.es",
-    "type": "Noticia"
+    "type": "Noticia",
+    "eventId": "lpa-surf-city-2026",
+    "coverSources": [
+      "https://surfing.es/gran-canaria-decide-las-ligas-pro-de-surf-2026/"
+    ]
   },
   {
     "island": "tenerife",
@@ -24,7 +39,22 @@
     "text": "El lanzaroteño logró la victoria en la primera edición del campeonato europeo Sub18 en Las Américas, con una ola de 9,53 puntos.",
     "url": "https://www.fesurf.es/2026/11/30/alejo-valido-se-proclama-campeon-de-la-primera-edicion-de-la-esf-junior-cup-en-tenerife/",
     "publisher": "FESURF",
-    "type": "Resultado"
+    "type": "Resultado",
+    "eventId": "esf-junior-cup-2026",
+    "coverSources": [
+      "https://eurosurfing.org/news/292-alejo-valido-and-naia-monte-crowned-esf-junior-cup-champions-at-the-spring-surfest-las-americas-pro",
+      "https://surfing.es/alejo-valido-y-naia-monte-escriben-la-primera-pagina-del-palmares-de-la-esf-junior-cup/"
+    ]
+  },
+  {
+    "island": "tenerife",
+    "date": "2026-11-30",
+    "title": "Naia Monte comparte el palmarés inaugural de la ESF Junior Cup",
+    "text": "La competición europea Sub18 concluyó con las victorias de Naia Monte y Alejo Valido en Tenerife. Consulta la crónica y la clasificación europea.",
+    "url": "https://eurosurfing.org/news/292-alejo-valido-and-naia-monte-crowned-esf-junior-cup-champions-at-the-spring-surfest-las-americas-pro",
+    "publisher": "Federación Europea de Surf",
+    "type": "Resultado",
+    "eventId": "esf-junior-cup-2026"
   },
   {
     "island": "tenerife",
@@ -33,7 +63,11 @@
     "text": "La convocatoria establece un periodo de espera y apunta a dos fines de semana de diciembre, sin fecha de competición definitiva.",
     "url": "https://www.fesurf.es/2026/11/20/el-landmar-hotels-las-conchas-cerrara-el-circuito-nacional-junior-de-bodyboard-2026-en-tenerife/",
     "publisher": "FESURF",
-    "type": "Noticia"
+    "type": "Noticia",
+    "eventId": "landmar-las-conchas-2026",
+    "coverSources": [
+      "https://santiagodelteide.com/noticias/las-conchas-cerrara-el-circuito-nacional-junior-de-bodyboard/"
+    ]
   },
   {
     "island": "lanzarote",
@@ -42,7 +76,11 @@
     "text": "Turismo Lanzarote informa de la presentación de una nueva edición del evento internacional de surf y bodyboard en La Santa.",
     "url": "https://corporativa.turismolanzarote.com/el-lanzarote-quemao-class-presenta-su-10a-edicion-consolidado-como-referente-mundial-del-surf-y-el-bodyboard/",
     "publisher": "Turismo Lanzarote",
-    "type": "Noticia"
+    "type": "Noticia",
+    "eventId": "quemao-class",
+    "coverSources": [
+      "https://corporativa.turismolanzarote.com/el-lanzarote-quemao-class-presenta-su-10a-edicion-consolidado-como-referente-mundial-del-surf-y-el-bodyboard/"
+    ]
   },
   {
     "island": "gran-canaria",
@@ -51,7 +89,31 @@
     "text": "Seis categorías decidieron sus títulos en Gáldar. La crónica de la federación reúne los resultados de la competición.",
     "url": "https://www.fesurf.es/2026/11/15/la-guancha-corona-a-los-campeones-de-espana-de-bodyboard-2026/",
     "publisher": "FESURF",
-    "type": "Resultado"
+    "type": "Resultado",
+    "eventId": "espana-bodyboard-galdar-2026",
+    "coverSources": [
+      "https://surfing.es/mauro-bolanos-conquista-en-casa-el-campeonato-de-espana-de-bodyboard-2026-en-una-jornada-de-finales-espectaculares-en-la-guancha/"
+    ]
+  },
+  {
+    "island": "gran-canaria",
+    "date": "2026-11-15",
+    "title": "Mauro Bolaños consigue el título nacional Open de bodyboard en Gáldar",
+    "text": "La ola de La Guancha acogió el cierre del campeonato nacional, con Mauro Bolaños como campeón Open masculino y Amaury Lavernhe campeón Máster +40.",
+    "url": "https://surfing.es/mauro-bolanos-conquista-en-casa-el-campeonato-de-espana-de-bodyboard-2026-en-una-jornada-de-finales-espectaculares-en-la-guancha/",
+    "publisher": "Surfing.es",
+    "type": "Resultado",
+    "eventId": "espana-bodyboard-galdar-2026"
+  },
+  {
+    "island": "gran-canaria",
+    "date": "2026-11-14",
+    "title": "Segunda jornada del Nacional de Bodyboard en La Guancha",
+    "text": "La crónica recoge el desarrollo de las mangas previas a las finales y el protagonismo de deportistas como David Valladares y Hugo Hernández.",
+    "url": "https://surfing.es/la-guancha-disfruta-de-una-segunda-jornada-espectacular-en-el-campeonato-de-espana-de-bodyboard-2026/",
+    "publisher": "Surfing.es",
+    "type": "Archivo",
+    "eventId": "espana-bodyboard-galdar-2026"
   },
   {
     "island": "gran-canaria",
@@ -59,7 +121,31 @@
     "date": "2026-10-29",
     "text": "La Federación Española de Surfing anuncia la cita de La Cícer, prevista del 11 al 13 de diciembre.",
     "url": "https://www.fesurf.es/2026/10/29/abiertas-las-inscripciones-para-el-open-lpa-surf-city-isla-de-gran-canaria-2026-nueva-cita-de-las-ligas-pro-surfing-es-e-iberdrola/",
-    "place": "Las Canteras"
+    "place": "Las Canteras",
+    "eventId": "lpa-surf-city-2026",
+    "coverSources": [
+      "https://surfing.es/gran-canaria-decide-las-ligas-pro-de-surf-2026/"
+    ]
+  },
+  {
+    "island": "la-graciosa",
+    "date": "2026-09-20",
+    "title": "Natalia Sasu y Herminio Fernández ganan la XXX Travesía El Río",
+    "text": "La crónica de la prueba recoge sus victorias en la travesía entre Bajo Risco y Caleta de Sebo; la próxima edición fue anunciada para el 9 de octubre de 2027, pendiente de nueva convocatoria.",
+    "url": "https://cadenaser.com/canarias/2026/09/20/natalia-sasu-y-herminio-fernandez-ganadores-de-la-trigesima-edicion-de-la-travesia-a-nado-el-rio-ser-lanzarote/",
+    "publisher": "Cadena SER",
+    "eventId": "travesia-rio-2026",
+    "type": "Archivo"
+  },
+  {
+    "island": "lanzarote",
+    "date": "2026-07-25",
+    "title": "La Garita, sede del circuito canario de cantera",
+    "text": "La Federación Canaria publicó la convocatoria del Campeonato El Carmen en Arrieta. Se conserva la ficha de esta cita de surf y bodyboard.",
+    "url": "https://fcsurf.es/noticias/campeonatos/circuito-canario-promesas-de-surf-y-bodyboard-vuelve-el-campeonato-de-la-garita-haria-lanzarote/",
+    "publisher": "FCS",
+    "eventId": "el-carmen-la-garita-2026",
+    "type": "Archivo"
   },
   {
     "island": "lanzarote",
@@ -71,13 +157,94 @@
     "type": "Resultado"
   },
   {
+    "island": "gran-canaria",
+    "date": "2026-07-07",
+    "title": "XV Campeonato Junior Surf y Bodyboard Playa del Hombre",
+    "text": "Prueba juvenil del circuito regional. La crónica federativa recoge el desarrollo de la jornada y las clasificaciones.",
+    "url": "https://fcsurf.es/noticias/resultados-campeonatos/surfing-junior-playa-del-hombre-2026/",
+    "publisher": "FCS",
+    "type": "Resultado",
+    "eventId": "junior-playa-hombre-2026"
+  },
+  {
+    "island": "gran-canaria",
+    "date": "2026-07-03",
+    "title": "Bocabarranco Junior Contest 2026",
+    "text": "Competición puntuable para el circuito canario de promesas de bodyboard. La Federación Canaria publicó el balance de la primera cita juvenil de este tipo en Gáldar.",
+    "url": "https://fcsurf.es/noticias/resultados-campeonatos/bocabarranco-reune-a-las-promesas-del-bodyboard-canario-en-una-gran-jornada-de-competicion/",
+    "publisher": "FCS",
+    "type": "Resultado",
+    "eventId": "bocabarranco-junior-2026"
+  },
+  {
+    "island": "lanzarote",
+    "date": "2026-06-18",
+    "title": "Juegos Escolares de Canarias de Surf 2026",
+    "text": "La selección de Gran Canaria alcanzó la primera posición. Consulta la crónica de la Federación Canaria.",
+    "url": "https://fcsurf.es/noticias/resultados-campeonatos/gran-canaria-se-impone-en-los-juegos-escolares-de-canarias-celebrados-en-playa-blanca/",
+    "publisher": "FCS",
+    "type": "Resultado",
+    "eventId": "juegos-escolares-playa-blanca-2026"
+  },
+  {
+    "island": "gran-canaria",
+    "date": "2026-06-15",
+    "title": "Gran Canaria Longboard Challenge 2026",
+    "text": "Primera prueba del circuito nacional de longboard, celebrada en el marco del Gran Canaria Surf Fest.",
+    "url": "https://fcsurf.es/noticias/resultados-campeonatos/el-gran-canaria-longboard-challenge-2026-inaugura-el-circuito-nacional-de-longboard-con-un-gran-fin-de-semana-de-competicion-en-la-cicer/",
+    "publisher": "FCS",
+    "type": "Resultado",
+    "eventId": "gc-longboard-challenge-2026"
+  },
+  {
+    "island": "tenerife",
+    "date": "2026-05-27",
+    "title": "Campeonato de Bodyboard y Dropknee Anaga 2026",
+    "text": "Prueba puntuable del circuito canario en la costa de Anaga, organizada por Perfectten Surf School y el Ayuntamiento.",
+    "url": "https://fcsurf.es/noticias/resultados-campeonatos/campeonato-de-bodyboard-y-dropknee-anaga-2026/",
+    "publisher": "FCS",
+    "type": "Resultado",
+    "eventId": "anaga-bodyboard-2026"
+  },
+  {
     "island": "lanzarote",
     "date": "2026-02-25",
     "title": "Conor Donegan y David Pérez, vencedores del noveno Quemao Class",
     "text": "La FCS recoge el triunfo del surfista local y del bodyboarder tinerfeño en la anterior edición.",
     "url": "https://fcsurf.es/noticias/campeonatos/conor-donegan-y-david-perez-campeones-de-la-9a-edicion-del-lanzarote-quemao-class/",
     "publisher": "FCS",
-    "type": "Resultado"
+    "type": "Resultado",
+    "eventId": "quemao-class-9-2026"
+  },
+  {
+    "island": "lanzarote",
+    "date": "2026-02-25",
+    "title": "Lanzarote Quemao Class · 9.ª edición",
+    "text": "Conor Donegan ganó la modalidad de surf y David Pérez la de bodyboard, según la Federación Canaria.",
+    "url": "https://fcsurf.es/noticias/campeonatos/conor-donegan-y-david-perez-campeones-de-la-9a-edicion-del-lanzarote-quemao-class/",
+    "publisher": "FCS",
+    "type": "Resultado",
+    "eventId": "quemao-class-9-2026"
+  },
+  {
+    "island": "gran-canaria",
+    "date": "2025-12-22",
+    "title": "Open LPA Surf City 2025",
+    "text": "Melania Suárez y Luis Díaz ganaron la edición de 2025 y los títulos de las Ligas PRO de esa temporada.",
+    "url": "https://fcsurf.es/category/noticias/resultados-campeonatos/page/2/",
+    "publisher": "FCS",
+    "type": "Resultado",
+    "eventId": "lpa-surf-city-2025"
+  },
+  {
+    "island": "tenerife",
+    "date": "2025-12-21",
+    "title": "Open Punta Blanca Bodyboard 2025",
+    "text": "La crónica federativa recoge la celebración de la prueba de los circuitos nacional y canario en una sola jornada.",
+    "url": "https://fcsurf.es/category/noticias/resultados-campeonatos/page/2/",
+    "publisher": "FCS",
+    "type": "Resultado",
+    "eventId": "punta-blanca-bodyboard-2025"
   },
   {
     "island": "fuerteventura",
@@ -86,7 +253,8 @@
     "text": "La GWA ha publicado su programa de 2027 y sitúa la prueba majorera entre el 26 y el 31 de julio.",
     "url": "https://www.wingfoilworldtour.com/new-destinations-and-three-world-titles-up-for-grabs-in-2027/",
     "publisher": "GWA",
-    "type": "Calendario"
+    "type": "Calendario",
+    "eventId": "gwa-fuerteventura-2027"
   },
   {
     "island": "gran-canaria",
@@ -95,7 +263,8 @@
     "text": "La parada de julio está marcada como TBC, pendiente de confirmación.",
     "url": "https://www.wingfoilworldtour.com/events/",
     "publisher": "GWA",
-    "type": "Calendario provisional"
+    "type": "Calendario provisional",
+    "eventId": "gwa-gran-canaria-2027"
   },
   {
     "island": "fuerteventura",
@@ -113,6 +282,57 @@
     "text": "La FCS publicó la tercera prueba del circuito junior 2026 en La Palma. Se conserva como referencia de planificación, no como convocatoria futura.",
     "url": "https://fcsurf.es/events/circuito-canario-surf-junior-2026-tercera-prueba/",
     "publisher": "FCS",
-    "type": "Archivo de calendario"
+    "type": "Archivo de calendario",
+    "eventId": "junior-la-palma-2026"
+  },
+  {
+    "island": "gran-canaria",
+    "date": null,
+    "title": "Gran Canaria Surf No Limit Fundación DISA 2026",
+    "text": "La competición nacional de surf adaptado reunió a deportistas de distintas categorías. Gary González y Marcos Tapia obtuvieron títulos nacionales, entre otros campeones.",
+    "url": "https://fcsurf.es/noticias/resultados-campeonatos/el-campeonato-de-espana-de-parasurfing-2026-corona-a-sus-nuevos-campeones-en-el-gran-canaria-surf-no-limit-fundacion-disa/",
+    "publisher": "FCS",
+    "type": "Resultado",
+    "eventId": "gc-surf-no-limit-2026"
+  },
+  {
+    "island": "la-gomera",
+    "date": null,
+    "title": "VII Travesía a Nado Isla Colombina",
+    "text": "El Cabildo de La Gomera informó de más de cien nadadores en tres modalidades en la costa de Valle Gran Rey.",
+    "url": "https://www.lagomera.es/noticia/la-gomera-celebra-con-exito-la-vii-travesia-a-nado-isla-colombina-en-valle-gra",
+    "publisher": "Cabildo de La Gomera",
+    "type": "Resultado",
+    "eventId": "travesia-colombina-2026"
+  },
+  {
+    "island": "el-hierro",
+    "date": null,
+    "title": "La Restinga anuncia la XIII Travesía Mar de Las Calmas",
+    "text": "El Ayuntamiento de El Pinar anunció las pruebas de septiembre; referencia histórica del deporte marítimo herreño.",
+    "url": "https://aytoelpinar.org/index.php/noticias/1755-la-restinga-se-prepara-para-vivir-la-xiii-travesia-mar-de-las-calmas",
+    "publisher": "Ayuntamiento de El Pinar",
+    "eventId": "travesia-mar-calmas-2026",
+    "type": "Archivo"
+  },
+  {
+    "island": "tenerife",
+    "date": null,
+    "title": "Eurokids: más de 150 inscritos en tres categorías",
+    "text": "La Federación Europea indicó que la competición de U10, U12 y U14 arrancaba el sábado 5 de diciembre en el marco del Spring Surfest.",
+    "url": "https://eurosurfing.org/news/293-pablo-gutierrez-adelina-taylor-and-eduardo-acosta-crowned-european-masters-champions-at-the-spring-surfest-las-americas-pro-2026",
+    "publisher": "Federación Europea de Surf",
+    "type": "Actualización",
+    "eventId": "eurokids-2026"
+  },
+  {
+    "island": "tenerife",
+    "date": null,
+    "title": "Spring Surfest: programa de Eurokids y Euromaster",
+    "text": "La Federación Europea confirma el festival en Arona del 25 de noviembre al 8 de diciembre, con las pruebas de máster y cantera durante la primera semana de diciembre.",
+    "url": "https://www.eurosurfing.org/news/276-registrations-open-for-the-euromaster-and-eurokids-at-the-spring-surfest-las-americas-pro",
+    "publisher": "Federación Europea de Surf",
+    "type": "Convocatoria",
+    "eventId": "las-americas-pro"
   }
 ]

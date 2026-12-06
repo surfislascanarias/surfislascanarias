@@ -1,0 +1,687 @@
+{
+  "events": {
+    "fronton-king-2026": {
+      "fallback": "editorial/fronton-king-2026.svg",
+      "preview": {
+        "image": "https://frontonking.com/assets/images/comon/og-image.jpg",
+        "source": "https://frontonking.com/es",
+        "width": 1200,
+        "height": 630,
+        "title": "Gran Canaria Frontón King 2026"
+      },
+      "own": null
+    },
+    "las-americas-pro": {
+      "fallback": "editorial/las-americas-pro.svg",
+      "preview": {
+        "image": "https://www.eurosurfing.org/images/2026/09/0.jpg",
+        "source": "https://www.eurosurfing.org/news/276-registrations-open-for-the-euromaster-and-eurokids-at-the-spring-surfest-las-americas-pro",
+        "width": 1920,
+        "height": 1080,
+        "title": "Registrations open for the Euromaster and Eurokids at the Spring Surfest Las Américas Pro"
+      },
+      "own": null
+    },
+    "quemao-class": {
+      "fallback": "editorial/quemao-class.svg",
+      "preview": {
+        "image": "https://corporativa.turismolanzarote.com/wp-content/uploads/2026/11/DSC01988-scaled.jpg",
+        "source": "https://corporativa.turismolanzarote.com/el-lanzarote-quemao-class-presenta-su-10a-edicion-consolidado-como-referente-mundial-del-surf-y-el-bodyboard/",
+        "width": 2560,
+        "height": 1920,
+        "title": "El Lanzarote Quemao Class presenta su 10ª edición consolidado como referente mundial del surf y el bodyboard - Corporativa Turismo Lanzarote"
+      },
+      "own": null
+    },
+    "lwf2027": {
+      "fallback": "editorial/lwf2027.svg",
+      "preview": null,
+      "own": null
+    },
+    "lpa-surf-city-2026": {
+      "fallback": "editorial/lpa-surf-city-2026.svg",
+      "preview": {
+        "image": "https://www.fesurf.es/wp-content/uploads/2026/10/IMAGENES-WEB-USAR-scaled.jpg",
+        "source": "https://www.fesurf.es/2026/10/29/abiertas-las-inscripciones-para-el-open-lpa-surf-city-isla-de-gran-canaria-2026-nueva-cita-de-las-ligas-pro-surfing-es-e-iberdrola/",
+        "width": 2560,
+        "height": 1920,
+        "title": "ABIERTAS LAS INSCRIPCIONES PARA EL OPEN LPA SURF CITY ISLA DE GRAN CANARIA 2026, NUEVA CITA DE LAS LIGAS PRO SURFING.ES E IBERDROLA - FESURF"
+      },
+      "own": null
+    },
+    "punta-blanca-open-2026": {
+      "fallback": "editorial/punta-blanca-open-2026.svg",
+      "preview": {
+        "image": "https://www.fesurf.es/wp-content/uploads/2026/12/IMAGENES-WEB-USAR-1-scaled.jpg",
+        "source": "https://www.fesurf.es/2026/12/05/todo-preparado-en-punta-blanca-para-una-nueva-cita-de-las-ligas-pro-surfing-es-e-iberdrola-2026/",
+        "width": 2560,
+        "height": 1920,
+        "title": "TODO PREPARADO EN PUNTA BLANCA PARA UNA NUEVA CITA DE LAS LIGAS PRO SURFING.ES E IBERDROLA 2026 - FESURF"
+      },
+      "own": null
+    },
+    "eurokids-2026": {
+      "fallback": "editorial/eurokids-2026.svg",
+      "preview": {
+        "image": "https://www.eurosurfing.org/images/2026/09/0.jpg",
+        "source": "https://www.eurosurfing.org/news/276-registrations-open-for-the-euromaster-and-eurokids-at-the-spring-surfest-las-americas-pro",
+        "width": 1920,
+        "height": 1080,
+        "title": "Registrations open for the Euromaster and Eurokids at the Spring Surfest Las Américas Pro"
+      },
+      "own": null
+    },
+    "esf-junior-cup-2026": {
+      "fallback": "editorial/esf-junior-cup-2026.svg",
+      "preview": {
+        "image": "https://eurosurfing.org/images/2026/11/23.jpg",
+        "source": "https://eurosurfing.org/news/292-alejo-valido-and-naia-monte-crowned-esf-junior-cup-champions-at-the-spring-surfest-las-americas-pro",
+        "width": 5669,
+        "height": 3780,
+        "title": "Alejo Valido and Naia Monte crowned ESF Junior Cup champions at the Spring Surfest Las Américas Pro"
+      },
+      "own": null
+    },
+    "euromaster-2026": {
+      "fallback": "editorial/euromaster-2026.svg",
+      "preview": {
+        "image": "https://eurosurfing.org/images/2026/11/Ganadores_Euromaster___Las_Americas_Pro_2026_FOTOS-001.jpg",
+        "source": "https://eurosurfing.org/news/293-pablo-gutierrez-adelina-taylor-and-eduardo-acosta-crowned-european-masters-champions-at-the-spring-surfest-las-americas-pro-2026",
+        "width": 6960,
+        "height": 4640,
+        "title": "Pablo Gutiérrez, Adelina Taylor and Eduardo Acosta crowned European Masters champions at the Spring Surfest Las Américas Pro 2026"
+      },
+      "own": null
+    },
+    "landmar-las-conchas-2026": {
+      "fallback": "editorial/landmar-las-conchas-2026.svg",
+      "preview": {
+        "image": "https://santiagodelteide.com/wp-content/themes/sdt-theme/assets/images/real/news-las-conchas-2026-oficial.jpg",
+        "source": "https://santiagodelteide.com/noticias/las-conchas-cerrara-el-circuito-nacional-junior-de-bodyboard/",
+        "width": 1080,
+        "height": 1350,
+        "title": "Las Conchas cerrará el Circuito Nacional Júnior de Bodyboard"
+      },
+      "own": null
+    },
+    "espana-bodyboard-galdar-2026": {
+      "fallback": "editorial/espana-bodyboard-galdar-2026.svg",
+      "preview": {
+        "image": "https://www.fesurf.es/wp-content/uploads/2026/11/Podium-Open-fem-scaled.jpg",
+        "source": "https://www.fesurf.es/2026/11/15/la-guancha-corona-a-los-campeones-de-espana-de-bodyboard-2026/",
+        "width": 2560,
+        "height": 1707,
+        "title": "LA GUANCHA CORONA A LOS CAMPEONES DE ESPAÑA DE BODYBOARD 2026 - FESURF"
+      },
+      "own": null
+    },
+    "gwa-fuerteventura-2027": {
+      "fallback": "editorial/gwa-fuerteventura-2027.svg",
+      "preview": {
+        "image": "https://www.wingfoilworldtour.com/wp-content/uploads/2026/10/descarga.jpeg",
+        "source": "https://www.wingfoilworldtour.com/events/gwa-wingfoil-world-cup-fuerteventura-2027",
+        "width": 2000,
+        "height": 400,
+        "title": "GWA Wingfoil World Cup Fuerteventura 2027 - GWA Wingfoil World Tour"
+      },
+      "own": null
+    },
+    "gwa-gran-canaria-2027": {
+      "fallback": "editorial/gwa-gran-canaria-2027.svg",
+      "preview": null,
+      "own": null
+    },
+    "sup-olas-gran-canaria-2026": {
+      "fallback": "editorial/sup-olas-gran-canaria-2026.svg",
+      "preview": null,
+      "own": null
+    },
+    "sup-race-fuerteventura-2026": {
+      "fallback": "editorial/sup-race-fuerteventura-2026.svg",
+      "preview": null,
+      "own": null
+    },
+    "junior-la-palma-2026": {
+      "fallback": "editorial/junior-la-palma-2026.svg",
+      "preview": null,
+      "own": null
+    },
+    "el-carmen-la-garita-2026": {
+      "fallback": "editorial/el-carmen-la-garita-2026.svg",
+      "preview": {
+        "image": "https://fcsurf.es/wp-content/uploads/2026/07/FCS-La-Garita-2026.webp",
+        "source": "https://fcsurf.es/noticias/campeonatos/circuito-canario-promesas-de-surf-y-bodyboard-vuelve-el-campeonato-de-la-garita-haria-lanzarote/",
+        "width": 700,
+        "height": 700,
+        "title": "Circuito canario promesas de surf y bodyboard. Vuelve el campeonato de La Garita, Haría, Lanzarote. - Federación Canaria de Surfing"
+      },
+      "own": null
+    },
+    "longboard-sup-tenerife-2026": {
+      "fallback": "editorial/longboard-sup-tenerife-2026.svg",
+      "preview": null,
+      "own": null
+    },
+    "pwa-fuerteventura-2026": {
+      "fallback": "editorial/pwa-fuerteventura-2026.svg",
+      "preview": {
+        "image": "https://recursos.canariasdestino.com/sites/default/files/2026-08//pwa_fuerteventura.png",
+        "source": "https://www.holaislascanarias.com/eventos/fuerteventura/fuerteventura-pwa-grand-slam/",
+        "width": 801,
+        "height": 801,
+        "title": "Fuerteventura PWA Grand Slam"
+      },
+      "own": null
+    },
+    "junior-playa-hombre-2026": {
+      "fallback": "editorial/junior-playa-hombre-2026.svg",
+      "preview": {
+        "image": "https://fcsurf.es/wp-content/uploads/2026/07/Surfing-junior-Playa-del-Hombre-2026.webp",
+        "source": "https://fcsurf.es/noticias/resultados-campeonatos/surfing-junior-playa-del-hombre-2026/",
+        "width": 1024,
+        "height": 682,
+        "title": "Surfing junior Playa del Hombre 2026 - Federación Canaria de Surfing"
+      },
+      "own": null
+    },
+    "bocabarranco-junior-2026": {
+      "fallback": "editorial/bocabarranco-junior-2026.svg",
+      "preview": {
+        "image": "https://fcsurf.es/wp-content/uploads/2026/07/Bocabarranco-2026.webp",
+        "source": "https://fcsurf.es/noticias/resultados-campeonatos/bocabarranco-reune-a-las-promesas-del-bodyboard-canario-en-una-gran-jornada-de-competicion/",
+        "width": 700,
+        "height": 466,
+        "title": "Bocabarranco reúne a las promesas del bodyboard canario en una gran jornada de competición - Federación Canaria de Surfing"
+      },
+      "own": null
+    },
+    "anaga-bodyboard-2026": {
+      "fallback": "editorial/anaga-bodyboard-2026.svg",
+      "preview": {
+        "image": "https://fcsurf.es/wp-content/uploads/2026/05/Almaciga-Playa.webp",
+        "source": "https://fcsurf.es/noticias/resultados-campeonatos/campeonato-de-bodyboard-y-dropknee-anaga-2026/",
+        "width": 700,
+        "height": 467,
+        "title": "Campeonato de Bodyboard y Dropknee Anaga 2026 - Federación Canaria de Surfing"
+      },
+      "own": null
+    },
+    "gc-longboard-challenge-2026": {
+      "fallback": "editorial/gc-longboard-challenge-2026.svg",
+      "preview": {
+        "image": "https://fcsurf.es/wp-content/uploads/2026/06/Gran-Canaria-Longboard-Challenge-2026.webp",
+        "source": "https://fcsurf.es/noticias/resultados-campeonatos/el-gran-canaria-longboard-challenge-2026-inaugura-el-circuito-nacional-de-longboard-con-un-gran-fin-de-semana-de-competicion-en-la-cicer/",
+        "width": 1024,
+        "height": 576,
+        "title": "El Gran Canaria Longboard Challenge 2026 Inaugura el Circuito Nacional de Longboard con un gran fin de Semana de Competición en La Cícer - Federación Canaria de Surfing"
+      },
+      "own": null
+    },
+    "gc-surf-no-limit-2026": {
+      "fallback": "editorial/gc-surf-no-limit-2026.svg",
+      "preview": {
+        "image": "https://fcsurf.es/wp-content/uploads/2026/06/Gran-Canaria-Surf-No-Limit-Fundacion-Disa_Parasurfing.webp",
+        "source": "https://fcsurf.es/noticias/resultados-campeonatos/el-campeonato-de-espana-de-parasurfing-2026-corona-a-sus-nuevos-campeones-en-el-gran-canaria-surf-no-limit-fundacion-disa/",
+        "width": 1024,
+        "height": 576,
+        "title": "El Campeonato de España de Parasurfing 2026 Corona a sus Nuevos Campeones en el Gran Canaria Surf No Limit Fundación Disa - Federación Canaria de Surfing"
+      },
+      "own": null
+    },
+    "juegos-escolares-playa-blanca-2026": {
+      "fallback": "editorial/juegos-escolares-playa-blanca-2026.svg",
+      "preview": {
+        "image": "https://fcsurf.es/wp-content/uploads/2026/06/FCS_Juegos-Escolares-Playa-Blanca-3.webp",
+        "source": "https://fcsurf.es/noticias/resultados-campeonatos/gran-canaria-se-impone-en-los-juegos-escolares-de-canarias-celebrados-en-playa-blanca/",
+        "width": 1024,
+        "height": 768,
+        "title": "Gran Canaria se impone en los Juegos Escolares de Canarias celebrados en Playa Blanca - Federación Canaria de Surfing"
+      },
+      "own": null
+    },
+    "socorro-classic-2026": {
+      "fallback": "editorial/socorro-classic-2026.svg",
+      "preview": {
+        "image": "https://socorroclassic.com/wp-content/uploads/2026/10/Gabinete-Prensa_Soccoro-Classic-2026.webp",
+        "source": "https://socorroclassic.com/actualidad/socorro-classic-2026-gabinete-prensa-realejos/",
+        "width": 1024,
+        "height": 682,
+        "title": "Gabinete Prensa Realejos - Socorro Classic 2026’ con 300 deportistas en 5 competiciones de surfing entre el 6 y el 18 de octubre - Socorro Classic"
+      },
+      "own": null
+    },
+    "socorro-open-canarias-2026": {
+      "fallback": "editorial/socorro-open-canarias-2026.svg",
+      "preview": {
+        "image": "https://socorroclassic.com/wp-content/uploads/2026/07/Fotos-Dia-4-Socorro-Classic-2025-215-768x353.webp",
+        "source": "https://socorroclassic.com/campeonato-de-canarias-surf-open/",
+        "width": 768,
+        "height": 353,
+        "title": "Campeonato de Canarias Surf Open - Socorro Classic"
+      },
+      "own": null
+    },
+    "quemao-class-9-2026": {
+      "fallback": "editorial/quemao-class-9-2026.svg",
+      "preview": {
+        "image": "https://fcsurf.es/wp-content/uploads/2026/02/Lanzarote-Quemao-Class_Campeones-de-la-9-edicion.webp",
+        "source": "https://fcsurf.es/noticias/campeonatos/conor-donegan-y-david-perez-campeones-de-la-9a-edicion-del-lanzarote-quemao-class/",
+        "width": 700,
+        "height": 467,
+        "title": "Conor Donegan Y David Pérez, Campeones De La 9ª Edición Del Lanzarote Quemao Class - Federación Canaria de Surfing"
+      },
+      "own": null
+    },
+    "lpa-surf-city-2025": {
+      "fallback": "editorial/lpa-surf-city-2025.svg",
+      "preview": null,
+      "own": null
+    },
+    "punta-blanca-bodyboard-2025": {
+      "fallback": "editorial/punta-blanca-bodyboard-2025.svg",
+      "preview": null,
+      "own": null
+    },
+    "fcs-surf-open-cicer-2026": {
+      "fallback": "editorial/fcs-surf-open-cicer-2026.svg",
+      "preview": null,
+      "own": null
+    },
+    "fcs-surf-junior-americas-2026": {
+      "fallback": "editorial/fcs-surf-junior-americas-2026.svg",
+      "preview": null,
+      "own": null
+    },
+    "fcs-surf-junior-almaciga-2026": {
+      "fallback": "editorial/fcs-surf-junior-almaciga-2026.svg",
+      "preview": null,
+      "own": null
+    },
+    "fcs-surf-junior-socorro-2026": {
+      "fallback": "editorial/fcs-surf-junior-socorro-2026.svg",
+      "preview": null,
+      "own": null
+    },
+    "fcs-surf-open-almaciga-2026": {
+      "fallback": "editorial/fcs-surf-open-almaciga-2026.svg",
+      "preview": null,
+      "own": null
+    },
+    "fcs-bodyboard-cicer-2026": {
+      "fallback": "editorial/fcs-bodyboard-cicer-2026.svg",
+      "preview": null,
+      "own": null
+    },
+    "fcs-bodyboard-socorro-2026": {
+      "fallback": "editorial/fcs-bodyboard-socorro-2026.svg",
+      "preview": null,
+      "own": null
+    },
+    "fcs-bodyboard-promesas-cicer-2026": {
+      "fallback": "editorial/fcs-bodyboard-promesas-cicer-2026.svg",
+      "preview": null,
+      "own": null
+    },
+    "fcs-bodyboard-promesas-socorro-2026": {
+      "fallback": "editorial/fcs-bodyboard-promesas-socorro-2026.svg",
+      "preview": null,
+      "own": null
+    },
+    "travesia-rio-2026": {
+      "fallback": "editorial/travesia-rio-2026.svg",
+      "preview": {
+        "image": "https://lanzarotedeportes.com/wp-content/uploads/2026/08/banner-inicioTravesia-a-nado-El-Rio2026-scaled.jpg",
+        "source": "https://lanzarotedeportes.com/travesia-a-nado-el-rio-2026-2/",
+        "width": 2560,
+        "height": 951,
+        "title": "Travesía a nado El Río 2026 - Lanzarote Deportes"
+      },
+      "own": null
+    },
+    "travesia-colombina-2026": {
+      "fallback": "editorial/travesia-colombina-2026.svg",
+      "preview": {
+        "image": "https://www.lagomera.es/media/travesia.jpg",
+        "source": "https://www.lagomera.es/noticia/la-gomera-celebra-con-exito-la-vii-travesia-a-nado-isla-colombina-en-valle-gra",
+        "width": 1616,
+        "height": 1080,
+        "title": "La Gomera celebra con éxito la VII Travesía a Nado ‘Isla Colombina’ en Valle Gran Rey"
+      },
+      "own": null
+    },
+    "travesia-mar-calmas-2026": {
+      "fallback": "editorial/travesia-mar-calmas-2026.svg",
+      "preview": null,
+      "own": null
+    },
+    "punta-blanca-masters-2026": {
+      "fallback": "editorial/punta-blanca-masters-2026.svg",
+      "preview": null,
+      "own": null
+    }
+  },
+  "news": {
+    "6782f26e2098a8de": {
+      "fallback": "editorial/news-6782f26e2098a8de.svg",
+      "preview": {
+        "image": "https://www.fesurf.es/wp-content/uploads/2026/12/IMAGENES-WEB-USAR-1-scaled.jpg",
+        "source": "https://www.fesurf.es/2026/12/05/todo-preparado-en-punta-blanca-para-una-nueva-cita-de-las-ligas-pro-surfing-es-e-iberdrola-2026/",
+        "width": 2560,
+        "height": 1920,
+        "title": "TODO PREPARADO EN PUNTA BLANCA PARA UNA NUEVA CITA DE LAS LIGAS PRO SURFING.ES E IBERDROLA 2026 - FESURF"
+      },
+      "own": null
+    },
+    "21a3af03cd839567": {
+      "fallback": "editorial/news-21a3af03cd839567.svg",
+      "preview": {
+        "image": "https://eurosurfing.org/images/2026/11/Ganadores_Euromaster___Las_Americas_Pro_2026_FOTOS-001.jpg",
+        "source": "https://eurosurfing.org/news/293-pablo-gutierrez-adelina-taylor-and-eduardo-acosta-crowned-european-masters-champions-at-the-spring-surfest-las-americas-pro-2026",
+        "width": 6960,
+        "height": 4640,
+        "title": "Pablo Gutiérrez, Adelina Taylor and Eduardo Acosta crowned European Masters champions at the Spring Surfest Las Américas Pro 2026"
+      },
+      "own": null
+    },
+    "0f940d517c3f6731": {
+      "fallback": "editorial/news-0f940d517c3f6731.svg",
+      "preview": {
+        "image": "https://surfing.es/wp-content/uploads/sites/5/2026/12/Presentacion-Open-LPA-Surf-City-Isla-de-Gran-Canaria-2026-1536x1024.jpg",
+        "source": "https://surfing.es/gran-canaria-decide-las-ligas-pro-de-surf-2026/",
+        "width": 1536,
+        "height": 1024,
+        "title": "Gran Canaria decide las Ligas Pro de Surf 2026"
+      },
+      "own": null
+    },
+    "9a9d574895e4b7b8": {
+      "fallback": "editorial/news-9a9d574895e4b7b8.svg",
+      "preview": {
+        "image": "https://eurosurfing.org/images/2026/11/23.jpg",
+        "source": "https://eurosurfing.org/news/292-alejo-valido-and-naia-monte-crowned-esf-junior-cup-champions-at-the-spring-surfest-las-americas-pro",
+        "width": 5669,
+        "height": 3780,
+        "title": "Alejo Valido and Naia Monte crowned ESF Junior Cup champions at the Spring Surfest Las Américas Pro"
+      },
+      "own": null
+    },
+    "6d22aba6e09e9bb3": {
+      "fallback": "editorial/news-6d22aba6e09e9bb3.svg",
+      "preview": {
+        "image": "https://eurosurfing.org/images/2026/11/23.jpg",
+        "source": "https://eurosurfing.org/news/292-alejo-valido-and-naia-monte-crowned-esf-junior-cup-champions-at-the-spring-surfest-las-americas-pro",
+        "width": 5669,
+        "height": 3780,
+        "title": "Alejo Valido and Naia Monte crowned ESF Junior Cup champions at the Spring Surfest Las Américas Pro"
+      },
+      "own": null
+    },
+    "830e5bc9b34352d1": {
+      "fallback": "editorial/news-830e5bc9b34352d1.svg",
+      "preview": {
+        "image": "https://santiagodelteide.com/wp-content/themes/sdt-theme/assets/images/real/news-las-conchas-2026-oficial.jpg",
+        "source": "https://santiagodelteide.com/noticias/las-conchas-cerrara-el-circuito-nacional-junior-de-bodyboard/",
+        "width": 1080,
+        "height": 1350,
+        "title": "Las Conchas cerrará el Circuito Nacional Júnior de Bodyboard"
+      },
+      "own": null
+    },
+    "4cafc59e2daa5245": {
+      "fallback": "editorial/news-4cafc59e2daa5245.svg",
+      "preview": {
+        "image": "https://corporativa.turismolanzarote.com/wp-content/uploads/2026/11/DSC01988-scaled.jpg",
+        "source": "https://corporativa.turismolanzarote.com/el-lanzarote-quemao-class-presenta-su-10a-edicion-consolidado-como-referente-mundial-del-surf-y-el-bodyboard/",
+        "width": 2560,
+        "height": 1920,
+        "title": "El Lanzarote Quemao Class presenta su 10ª edición consolidado como referente mundial del surf y el bodyboard - Corporativa Turismo Lanzarote"
+      },
+      "own": null
+    },
+    "73da4973d63f49a4": {
+      "fallback": "editorial/news-73da4973d63f49a4.svg",
+      "preview": {
+        "image": "https://www.fesurf.es/wp-content/uploads/2026/11/Podium-Open-fem-scaled.jpg",
+        "source": "https://www.fesurf.es/2026/11/15/la-guancha-corona-a-los-campeones-de-espana-de-bodyboard-2026/",
+        "width": 2560,
+        "height": 1707,
+        "title": "LA GUANCHA CORONA A LOS CAMPEONES DE ESPAÑA DE BODYBOARD 2026 - FESURF"
+      },
+      "own": null
+    },
+    "e62bea3093bc7e61": {
+      "fallback": "editorial/news-e62bea3093bc7e61.svg",
+      "preview": {
+        "image": "https://surfing.es/wp-content/uploads/sites/5/2026/11/Mauro-Bolanos-Campeon-de-Espana-de-Bodyboard-2026-1536x1024.jpg",
+        "source": "https://surfing.es/mauro-bolanos-conquista-en-casa-el-campeonato-de-espana-de-bodyboard-2026-en-una-jornada-de-finales-espectaculares-en-la-guancha/",
+        "width": 1536,
+        "height": 1024,
+        "title": "Mauro Bolaños conquista en casa el Campeonato de España de Bodyboard 2026 en una jornada de finales espectaculares en La Guancha"
+      },
+      "own": null
+    },
+    "22c7f6c4466ac805": {
+      "fallback": "editorial/news-22c7f6c4466ac805.svg",
+      "preview": {
+        "image": "https://surfing.es/wp-content/uploads/sites/5/2026/11/Lucciano-Campos-Campeonato-de-Espana-de-Bodyboard-2026-1536x1024.jpg",
+        "source": "https://surfing.es/la-guancha-disfruta-de-una-segunda-jornada-espectacular-en-el-campeonato-de-espana-de-bodyboard-2026/",
+        "width": 1536,
+        "height": 1024,
+        "title": "La Guancha disfruta de una segunda jornada espectacular en el Campeonato de España de Bodyboard 2026"
+      },
+      "own": null
+    },
+    "2640a7250fa85aac": {
+      "fallback": "editorial/news-2640a7250fa85aac.svg",
+      "preview": {
+        "image": "https://www.fesurf.es/wp-content/uploads/2026/10/IMAGENES-WEB-USAR-scaled.jpg",
+        "source": "https://www.fesurf.es/2026/10/29/abiertas-las-inscripciones-para-el-open-lpa-surf-city-isla-de-gran-canaria-2026-nueva-cita-de-las-ligas-pro-surfing-es-e-iberdrola/",
+        "width": 2560,
+        "height": 1920,
+        "title": "ABIERTAS LAS INSCRIPCIONES PARA EL OPEN LPA SURF CITY ISLA DE GRAN CANARIA 2026, NUEVA CITA DE LAS LIGAS PRO SURFING.ES E IBERDROLA - FESURF"
+      },
+      "own": null
+    },
+    "5c3ffdeac7fa1983": {
+      "fallback": "editorial/news-5c3ffdeac7fa1983.svg",
+      "preview": {
+        "image": "https://cadenaser.com/resizer/v2/O5VSY6G5NNFH7HIEZRQI52ACE4.jpeg?auth=4f4827958d35ba1262e12ad700b38e4119df2edaeaf0651cf82aca50439e27ee&quality=70&width=1200&height=675&smart=true",
+        "source": "https://cadenaser.com/canarias/2026/09/20/natalia-sasu-y-herminio-fernandez-ganadores-de-la-trigesima-edicion-de-la-travesia-a-nado-el-rio-ser-lanzarote/",
+        "width": 1200,
+        "height": 675,
+        "title": "Natalia Sasu y Herminio Fernández, ganadores de la trigésima edición de la Travesía a Nado “El Río”"
+      },
+      "own": null
+    },
+    "2ce0827bc58964c6": {
+      "fallback": "editorial/news-2ce0827bc58964c6.svg",
+      "preview": {
+        "image": "https://fcsurf.es/wp-content/uploads/2026/07/FCS-La-Garita-2026.webp",
+        "source": "https://fcsurf.es/noticias/campeonatos/circuito-canario-promesas-de-surf-y-bodyboard-vuelve-el-campeonato-de-la-garita-haria-lanzarote/",
+        "width": 700,
+        "height": 700,
+        "title": "Circuito canario promesas de surf y bodyboard. Vuelve el campeonato de La Garita, Haría, Lanzarote. - Federación Canaria de Surfing"
+      },
+      "own": null
+    },
+    "8af7376f7791aa19": {
+      "fallback": "editorial/news-8af7376f7791aa19.svg",
+      "preview": {
+        "image": "https://lanzarotedeportes.com/wp-content/uploads/2026/07/I-Trofeo-A_Sailor-de-Windsurfer-6.jpeg",
+        "source": "https://lanzarotedeportes.com/el-real-club-nautico-de-arrecife-celebra-el-i-trofeo-a_sailor-de-windsurfer2026/",
+        "width": 1440,
+        "height": 1080,
+        "title": "El Real Club Náutico de Arrecife celebra el I Trofeo A_Sailor de Windsurfer - Lanzarote Deportes"
+      },
+      "own": null
+    },
+    "990400d55a98936e": {
+      "fallback": "editorial/news-990400d55a98936e.svg",
+      "preview": {
+        "image": "https://fcsurf.es/wp-content/uploads/2026/07/Surfing-junior-Playa-del-Hombre-2026.webp",
+        "source": "https://fcsurf.es/noticias/resultados-campeonatos/surfing-junior-playa-del-hombre-2026/",
+        "width": 1024,
+        "height": 682,
+        "title": "Surfing junior Playa del Hombre 2026 - Federación Canaria de Surfing"
+      },
+      "own": null
+    },
+    "dd7433ef159e7e01": {
+      "fallback": "editorial/news-dd7433ef159e7e01.svg",
+      "preview": {
+        "image": "https://fcsurf.es/wp-content/uploads/2026/07/Bocabarranco-2026.webp",
+        "source": "https://fcsurf.es/noticias/resultados-campeonatos/bocabarranco-reune-a-las-promesas-del-bodyboard-canario-en-una-gran-jornada-de-competicion/",
+        "width": 700,
+        "height": 466,
+        "title": "Bocabarranco reúne a las promesas del bodyboard canario en una gran jornada de competición - Federación Canaria de Surfing"
+      },
+      "own": null
+    },
+    "f74856d794e991f6": {
+      "fallback": "editorial/news-f74856d794e991f6.svg",
+      "preview": {
+        "image": "https://fcsurf.es/wp-content/uploads/2026/06/FCS_Juegos-Escolares-Playa-Blanca-3.webp",
+        "source": "https://fcsurf.es/noticias/resultados-campeonatos/gran-canaria-se-impone-en-los-juegos-escolares-de-canarias-celebrados-en-playa-blanca/",
+        "width": 1024,
+        "height": 768,
+        "title": "Gran Canaria se impone en los Juegos Escolares de Canarias celebrados en Playa Blanca - Federación Canaria de Surfing"
+      },
+      "own": null
+    },
+    "f4fd196c50bbd972": {
+      "fallback": "editorial/news-f4fd196c50bbd972.svg",
+      "preview": {
+        "image": "https://fcsurf.es/wp-content/uploads/2026/06/Gran-Canaria-Longboard-Challenge-2026.webp",
+        "source": "https://fcsurf.es/noticias/resultados-campeonatos/el-gran-canaria-longboard-challenge-2026-inaugura-el-circuito-nacional-de-longboard-con-un-gran-fin-de-semana-de-competicion-en-la-cicer/",
+        "width": 1024,
+        "height": 576,
+        "title": "El Gran Canaria Longboard Challenge 2026 Inaugura el Circuito Nacional de Longboard con un gran fin de Semana de Competición en La Cícer - Federación Canaria de Surfing"
+      },
+      "own": null
+    },
+    "073f1cc21e792488": {
+      "fallback": "editorial/news-073f1cc21e792488.svg",
+      "preview": {
+        "image": "https://fcsurf.es/wp-content/uploads/2026/05/Almaciga-Playa.webp",
+        "source": "https://fcsurf.es/noticias/resultados-campeonatos/campeonato-de-bodyboard-y-dropknee-anaga-2026/",
+        "width": 700,
+        "height": 467,
+        "title": "Campeonato de Bodyboard y Dropknee Anaga 2026 - Federación Canaria de Surfing"
+      },
+      "own": null
+    },
+    "2012eb350305939c": {
+      "fallback": "editorial/news-2012eb350305939c.svg",
+      "preview": {
+        "image": "https://fcsurf.es/wp-content/uploads/2026/02/Lanzarote-Quemao-Class_Campeones-de-la-9-edicion.webp",
+        "source": "https://fcsurf.es/noticias/campeonatos/conor-donegan-y-david-perez-campeones-de-la-9a-edicion-del-lanzarote-quemao-class/",
+        "width": 700,
+        "height": 467,
+        "title": "Conor Donegan Y David Pérez, Campeones De La 9ª Edición Del Lanzarote Quemao Class - Federación Canaria de Surfing"
+      },
+      "own": null
+    },
+    "d2d9bd640f46fa77": {
+      "fallback": "editorial/news-d2d9bd640f46fa77.svg",
+      "preview": {
+        "image": "https://fcsurf.es/wp-content/uploads/2026/02/Lanzarote-Quemao-Class_Campeones-de-la-9-edicion.webp",
+        "source": "https://fcsurf.es/noticias/campeonatos/conor-donegan-y-david-perez-campeones-de-la-9a-edicion-del-lanzarote-quemao-class/",
+        "width": 700,
+        "height": 467,
+        "title": "Conor Donegan Y David Pérez, Campeones De La 9ª Edición Del Lanzarote Quemao Class - Federación Canaria de Surfing"
+      },
+      "own": null
+    },
+    "4820c3ae18740903": {
+      "fallback": "editorial/news-4820c3ae18740903.svg",
+      "preview": null,
+      "own": null
+    },
+    "b614a13ab862e123": {
+      "fallback": "editorial/news-b614a13ab862e123.svg",
+      "preview": null,
+      "own": null
+    },
+    "27736bc24936dd68": {
+      "fallback": "editorial/news-27736bc24936dd68.svg",
+      "preview": {
+        "image": "https://www.wingfoilworldtour.com/wp-content/uploads/2026/10/GWA24-Cape-Verde-Hendrick-Lopes-Day-01-_M4A8365-Lukas_K_Stiller-21.jpg",
+        "source": "https://www.wingfoilworldtour.com/new-destinations-and-three-world-titles-up-for-grabs-in-2027/",
+        "width": 1069,
+        "height": 713,
+        "title": "New destinations and three world titles up for grabs in 2027 - GWA Wingfoil World Tour"
+      },
+      "own": null
+    },
+    "5f59b98865c2c136": {
+      "fallback": "editorial/news-5f59b98865c2c136.svg",
+      "preview": null,
+      "own": null
+    },
+    "a52404b8e7de5110": {
+      "fallback": "editorial/news-a52404b8e7de5110.svg",
+      "preview": {
+        "image": "https://fcsurf.es/wp-content/uploads/2026/05/AlbaAlonsoSUP2026.webp",
+        "source": "https://fcsurf.es/noticias/resultados-campeonatos/alba-alonso-firma-un-historico-triplete-en-el-campeonato-de-espana-de-sup-2026/",
+        "width": 700,
+        "height": 467,
+        "title": "Alba Alonso firma un histórico triplete en el Campeonato de España de SUP 2026 - Federación Canaria de Surfing"
+      },
+      "own": null
+    },
+    "2f70a3346c679a82": {
+      "fallback": "editorial/news-2f70a3346c679a82.svg",
+      "preview": null,
+      "own": null
+    },
+    "1ef4e853290bc5e9": {
+      "fallback": "editorial/news-1ef4e853290bc5e9.svg",
+      "preview": {
+        "image": "https://fcsurf.es/wp-content/uploads/2026/06/Gran-Canaria-Surf-No-Limit-Fundacion-Disa_Parasurfing.webp",
+        "source": "https://fcsurf.es/noticias/resultados-campeonatos/el-campeonato-de-espana-de-parasurfing-2026-corona-a-sus-nuevos-campeones-en-el-gran-canaria-surf-no-limit-fundacion-disa/",
+        "width": 1024,
+        "height": 576,
+        "title": "El Campeonato de España de Parasurfing 2026 Corona a sus Nuevos Campeones en el Gran Canaria Surf No Limit Fundación Disa - Federación Canaria de Surfing"
+      },
+      "own": null
+    },
+    "069894ac79d29f96": {
+      "fallback": "editorial/news-069894ac79d29f96.svg",
+      "preview": {
+        "image": "https://www.lagomera.es/media/travesia.jpg",
+        "source": "https://www.lagomera.es/noticia/la-gomera-celebra-con-exito-la-vii-travesia-a-nado-isla-colombina-en-valle-gra",
+        "width": 1616,
+        "height": 1080,
+        "title": "La Gomera celebra con éxito la VII Travesía a Nado ‘Isla Colombina’ en Valle Gran Rey"
+      },
+      "own": null
+    },
+    "499a6fdbbe3cc268": {
+      "fallback": "editorial/news-499a6fdbbe3cc268.svg",
+      "preview": null,
+      "own": null
+    },
+    "581e6b18331d606e": {
+      "fallback": "editorial/news-581e6b18331d606e.svg",
+      "preview": {
+        "image": "https://eurosurfing.org/images/2026/11/Ganadores_Euromaster___Las_Americas_Pro_2026_FOTOS-001.jpg",
+        "source": "https://eurosurfing.org/news/293-pablo-gutierrez-adelina-taylor-and-eduardo-acosta-crowned-european-masters-champions-at-the-spring-surfest-las-americas-pro-2026",
+        "width": 6960,
+        "height": 4640,
+        "title": "Pablo Gutiérrez, Adelina Taylor and Eduardo Acosta crowned European Masters champions at the Spring Surfest Las Américas Pro 2026"
+      },
+      "own": null
+    },
+    "da30e3e555493657": {
+      "fallback": "editorial/news-da30e3e555493657.svg",
+      "preview": {
+        "image": "https://www.eurosurfing.org/images/2026/09/0.jpg",
+        "source": "https://www.eurosurfing.org/news/276-registrations-open-for-the-euromaster-and-eurokids-at-the-spring-surfest-las-americas-pro",
+        "width": 1920,
+        "height": 1080,
+        "title": "Registrations open for the Euromaster and Eurokids at the Spring Surfest Las Américas Pro"
+      },
+      "own": null
+    }
+  }
+}

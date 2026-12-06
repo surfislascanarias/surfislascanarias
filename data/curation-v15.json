@@ -1,0 +1,91 @@
+{
+  "gran-canaria": {
+    "Puerto de Las Nieves": [
+      "Puerto de las Nieves, Agaete, Gran Canaria.jpg",
+      "Puerto de las Nieves - Gran Canaria.jpg"
+    ],
+    "Playa de Jinámar": [
+      "Playa de Jinámar 2015.jpg"
+    ],
+    "Barranco de Azuaje": [
+      "Barranco de Azuaje Gran Canaria.jpg"
+    ],
+    "San Bartolomé de Tirajana": [
+      "San Bartolomé de Tirajana, Gran Canaria.jpg",
+      "Tunte, San Bartolomé de Tirajana.jpg"
+    ]
+  },
+  "tenerife": {
+    "Igueste de San Andrés": [
+      "Igueste de San Andrés - panoramio.jpg",
+      "Igueste de San Andres, Tenerife.jpg"
+    ]
+  },
+  "lanzarote": {
+    "Monumento al Campesino": [
+      "Monumento al Campesino, Lanzarote.jpg",
+      "Monumento al Campesino (Lanzarote).jpg"
+    ],
+    "Playa de La Cantería": [
+      "Playa de la Cantería, Órzola.jpg"
+    ]
+  },
+  "fuerteventura": {
+    "Playa de Los Molinos": [
+      "Puerto de Los Molinos, Fuerteventura.jpg",
+      "Playa de Los Molinos, Fuerteventura.jpg"
+    ]
+  },
+  "la-palma": {
+    "Playa de Bajamar": [
+      "Playa de Bajamar, Santa Cruz de La Palma.jpg"
+    ],
+    "Playa de Echentive": [
+      "Echentive, La Palma.jpg"
+    ],
+    "Volcán de San Antonio": [
+      "Volcán de San Antonio, Fuencaliente, La Palma.jpg"
+    ]
+  },
+  "la-gomera": {
+    "Chipude": [
+      "Chipude La Gomera.jpg"
+    ],
+    "Playa de la Cueva": [
+      "Playa de la Cueva, San Sebastián de La Gomera.jpg"
+    ]
+  },
+  "el-hierro": {
+    "Sabinosa": [
+      "Sabinosa, El Hierro.jpg",
+      "Sabinosa El Hierro.jpg"
+    ],
+    "El Pinar": [
+      "El Pinar, El Hierro.jpg"
+    ],
+    "La Maceta": [
+      "La Maceta, El Hierro.jpg"
+    ],
+    "Hoya del Morcillo": [
+      "Hoya del Morcillo El Hierro.JPG"
+    ],
+    "Mirador de Jinama": [
+      "Mirador de Jinama El Hierro.jpg"
+    ]
+  },
+  "la-graciosa": {
+    "Playa del Salado": [
+      "Playa del Salado (La Graciosa).jpg",
+      "La Graciosa Playa del Salado.jpg"
+    ],
+    "Playa de La Laja": [
+      "Playa de La Laja (La Graciosa).jpg"
+    ],
+    "Iglesia del Carmen": [
+      "Iglesia del Carmen Caleta de Sebo.jpg"
+    ],
+    "Museo Chinijo": [
+      "Museo Chinijo La Graciosa.jpg"
+    ]
+  }
+}

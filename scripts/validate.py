@@ -76,6 +76,17 @@ if len(forecast_ids)!=len(set(forecast_ids)):errors.append('IDs duplicados en pr
 for e in data['events']:
     if e.get('kind') in ('waiting','provisional','watch') and e['start']:errors.append(f'{e["id"]}: no convertir espera en fecha confirmada')
     if e['start'] and (not e['end'] or e['end']<e['start']):errors.append(f'{e["id"]}: fechas inválidas')
+covers=json.loads((ROOT/'data/editorial-covers.json').read_text())
+news=json.loads((ROOT/'data/island-news.json').read_text())
+from hashlib import sha256
+if set(covers['events'])!={x['id'] for x in data['events']}:errors.append('Faltan portadas de eventos')
+if set(covers['news'])!={sha256((n['url']+'\n'+n['title']).encode()).hexdigest()[:16] for n in news}:errors.append('Faltan portadas de noticias')
+for group in covers.values():
+    for item in group.values():
+        if not (ROOT/'assets/img'/item['fallback']).is_file():errors.append('Falta guía local')
+        if item.get('preview') and not item['preview']['image'].startswith('https://'):errors.append('Vista previa no segura')
+for n in news:
+    if n.get('eventId') and n['eventId'] not in {e['id'] for e in data['events']}:errors.append('Noticia con evento inexistente')
 if errors:
     print('\n'.join(errors));raise SystemExit(1)
 print(f'OK: {len(pages)} páginas; rutas, anclas, recursos e integridad del contenido comprobados.')
