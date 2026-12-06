@@ -19,10 +19,16 @@ OWN=json.loads(OWN_PATH.read_text()) if OWN_PATH.exists() else {}
 OUT=ROOT/'assets/img/editorial'
 OUT.mkdir(parents=True,exist_ok=True)
 class Meta(HTMLParser):
-    def __init__(self):super().__init__();self.images=[];self.title='';self.ogtitle='';self.in_title=False
+    def __init__(self):super().__init__();self.images=[];self.featured=[];self.title='';self.ogtitle='';self.in_title=False
     def handle_starttag(self,tag,attrs):
         a=dict(attrs)
         if tag=='title':self.in_title=True
+        if tag=='img':
+            c=a.get('class','').lower()
+            if any(k in c for k in ('wp-post-image','featured-image','article-image','post-image','entry-image')):
+                img=a.get('data-src') or a.get('src')
+                if img:self.featured.append(img)
+        if tag=='link' and a.get('rel','').lower()=='image_src' and a.get('href'):self.images.append(a['href'])
         if tag=='meta':
             key=a.get('property',a.get('name','')).lower()
             if key in ('og:image','og:image:secure_url','twitter:image','twitter:image:src') and a.get('content'):self.images.append(a['content'])
@@ -36,7 +42,7 @@ def read(url,limit,ref=''):
     with urlopen(req,timeout=12) as res:return res.read(limit),res.geturl(),res.headers.get_content_type()
 def allowed(url):
     host=urlsplit(url).hostname or ''
-    return url.startswith('https://') and any(host==d or host.endswith('.'+d) for d in ['fcsurf.es','fesurf.es','surfing.es','frontonking.com','quemaoclass.com','turismolanzarote.com','lanzarotedeportes.com','wingfoilworldtour.com','webtenerife.com','holaislascanarias.com','socorroclassic.com','lagomera.es','aytoelpinar.org','cadenaser.com'])
+    return url.startswith('https://') and any(host==d or host.endswith('.'+d) for d in ['fcsurf.es','fesurf.es','surfing.es','frontonking.com','quemaoclass.com','turismolanzarote.com','lanzarotedeportes.com','wingfoilworldtour.com','webtenerife.com','holaislascanarias.com','socorroclassic.com','lagomera.es','aytoelpinar.org','cadenaser.com','eurosurfing.org','santiagodelteide.com'])
 def article_url(url):
     path=urlsplit(url).path.lower()
     # Do not use sitewide cover on general calendars/categories/home pages.
@@ -48,7 +54,7 @@ def lookup(url):
         if typ!='text/html' or not allowed(final):return url,None
         meta=Meta();meta.feed(raw.decode('utf-8','replace'))
         if not (meta.ogtitle or meta.title):return url,None
-        for candidate in dict.fromkeys(meta.images):
+        for candidate in dict.fromkeys(meta.images+meta.featured):
             img=urljoin(final,unescape(candidate))
             if not img.startswith('https://') or re.search(r'logo|favicon|placeholder|default[-_]?image|icon|avatar|banner[-_]?web',img,re.I):continue
             try:
@@ -62,7 +68,7 @@ def lookup(url):
             except Exception as e:print('IMG NO',url,str(e),flush=True)
     except Exception as e:print('FUENTE NO',url,str(e),flush=True)
     return url,None
-urls=sorted({e['source'] for e in D['events'] if e['source'].startswith('https://')}|{n['url'] for n in N})
+urls=sorted({e['source'] for e in D['events'] if e['source'].startswith('https://')}|{n['url'] for n in N}|{u for e in D['events']+N for u in e.get('coverSources',[])})
 previews={}
 with ThreadPoolExecutor(max_workers=6) as pool:
     for url,p in pool.map(lookup,urls):
@@ -81,14 +87,16 @@ def svg_guide(key,title,island,subtitle,stamp,label):
     (ROOT/'assets/img'/path).write_text(svg,encoding='utf-8')
     return path
 islands={i['id']:i['name'] for i in D['islands']}
+def select_preview(item,url):
+    return next((previews[u] for u in [url]+item.get('coverSources',[]) if u in previews),None)
 events={}
 for e in D['events']:
     k=e['id'];p=svg_guide(k,e['name'],islands[e['island']],e['place'],e['dateLabel'],e['category'])
-    events[k]={'fallback':p,'preview':previews.get(e['source']),'own':OWN.get(k)}
+    events[k]={'fallback':p,'preview':select_preview(e,e['source']),'own':OWN.get(k)}
 news={}
 for n in N:
     key=sha256((n['url']+'\n'+n['title']).encode()).hexdigest()[:16]
     p=svg_guide('news-'+key,n['title'],islands[n['island']],n.get('publisher','FESURF'),n.get('date') or 'Consultar fuente original',n.get('type','Noticia'))
-    news[key]={'fallback':p,'preview':previews.get(n['url']),'own':OWN.get(n.get('eventId',''))}
+    news[key]={'fallback':p,'preview':select_preview(n,n['url']),'own':OWN.get(n.get('eventId',''))}
 (ROOT/'data/editorial-covers.json').write_text(json.dumps({'events':events,'news':news},ensure_ascii=False,indent=2)+'\n')
 print('PORTADAS FUENTE',len(previews),'FICHAS EVENTOS',len(events),'FICHAS NOTICIAS',len(news),flush=True)

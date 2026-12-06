@@ -10,6 +10,16 @@
     "eventId": "punta-blanca-open-2026"
   },
   {
+    "island": "tenerife",
+    "date": "2026-12-05",
+    "title": "Euromaster: Pablo Gutiérrez, Adelina Taylor y Eduardo Acosta ganan los títulos europeos",
+    "text": "La Federación Europea publicó el balance de las finales del Euromaster 2026 celebrado en Las Américas. Los tres deportistas conquistaron los títulos de sus categorías.",
+    "url": "https://eurosurfing.org/news/293-pablo-gutierrez-adelina-taylor-and-eduardo-acosta-crowned-european-masters-champions-at-the-spring-surfest-las-americas-pro-2026",
+    "publisher": "Federación Europea de Surf",
+    "type": "Resultado",
+    "eventId": "euromaster-2026"
+  },
+  {
     "island": "gran-canaria",
     "date": "2026-12-03",
     "title": "La Cícer decidirá las Ligas PRO de surf",
@@ -17,7 +27,10 @@
     "url": "https://surfing.es/gran-canaria-decide-las-ligas-pro-de-surf-2026/",
     "publisher": "Surfing.es",
     "type": "Noticia",
-    "eventId": "lpa-surf-city-2026"
+    "eventId": "lpa-surf-city-2026",
+    "coverSources": [
+      "https://surfing.es/gran-canaria-decide-las-ligas-pro-de-surf-2026/"
+    ]
   },
   {
     "island": "tenerife",
@@ -26,6 +39,20 @@
     "text": "El lanzaroteño logró la victoria en la primera edición del campeonato europeo Sub18 en Las Américas, con una ola de 9,53 puntos.",
     "url": "https://www.fesurf.es/2026/11/30/alejo-valido-se-proclama-campeon-de-la-primera-edicion-de-la-esf-junior-cup-en-tenerife/",
     "publisher": "FESURF",
+    "type": "Resultado",
+    "eventId": "esf-junior-cup-2026",
+    "coverSources": [
+      "https://eurosurfing.org/news/292-alejo-valido-and-naia-monte-crowned-esf-junior-cup-champions-at-the-spring-surfest-las-americas-pro",
+      "https://surfing.es/alejo-valido-y-naia-monte-escriben-la-primera-pagina-del-palmares-de-la-esf-junior-cup/"
+    ]
+  },
+  {
+    "island": "tenerife",
+    "date": "2026-11-30",
+    "title": "Naia Monte comparte el palmarés inaugural de la ESF Junior Cup",
+    "text": "La competición europea Sub18 concluyó con las victorias de Naia Monte y Alejo Valido en Tenerife. Consulta la crónica y la clasificación europea.",
+    "url": "https://eurosurfing.org/news/292-alejo-valido-and-naia-monte-crowned-esf-junior-cup-champions-at-the-spring-surfest-las-americas-pro",
+    "publisher": "Federación Europea de Surf",
     "type": "Resultado",
     "eventId": "esf-junior-cup-2026"
   },
@@ -37,7 +64,10 @@
     "url": "https://www.fesurf.es/2026/11/20/el-landmar-hotels-las-conchas-cerrara-el-circuito-nacional-junior-de-bodyboard-2026-en-tenerife/",
     "publisher": "FESURF",
     "type": "Noticia",
-    "eventId": "landmar-las-conchas-2026"
+    "eventId": "landmar-las-conchas-2026",
+    "coverSources": [
+      "https://santiagodelteide.com/noticias/las-conchas-cerrara-el-circuito-nacional-junior-de-bodyboard/"
+    ]
   },
   {
     "island": "lanzarote",
@@ -47,7 +77,10 @@
     "url": "https://corporativa.turismolanzarote.com/el-lanzarote-quemao-class-presenta-su-10a-edicion-consolidado-como-referente-mundial-del-surf-y-el-bodyboard/",
     "publisher": "Turismo Lanzarote",
     "type": "Noticia",
-    "eventId": "quemao-class"
+    "eventId": "quemao-class",
+    "coverSources": [
+      "https://corporativa.turismolanzarote.com/el-lanzarote-quemao-class-presenta-su-10a-edicion-consolidado-como-referente-mundial-del-surf-y-el-bodyboard/"
+    ]
   },
   {
     "island": "gran-canaria",
@@ -57,6 +90,29 @@
     "url": "https://www.fesurf.es/2026/11/15/la-guancha-corona-a-los-campeones-de-espana-de-bodyboard-2026/",
     "publisher": "FESURF",
     "type": "Resultado",
+    "eventId": "espana-bodyboard-galdar-2026",
+    "coverSources": [
+      "https://surfing.es/mauro-bolanos-conquista-en-casa-el-campeonato-de-espana-de-bodyboard-2026-en-una-jornada-de-finales-espectaculares-en-la-guancha/"
+    ]
+  },
+  {
+    "island": "gran-canaria",
+    "date": "2026-11-15",
+    "title": "Mauro Bolaños consigue el título nacional Open de bodyboard en Gáldar",
+    "text": "La ola de La Guancha acogió el cierre del campeonato nacional, con Mauro Bolaños como campeón Open masculino y Amaury Lavernhe campeón Máster +40.",
+    "url": "https://surfing.es/mauro-bolanos-conquista-en-casa-el-campeonato-de-espana-de-bodyboard-2026-en-una-jornada-de-finales-espectaculares-en-la-guancha/",
+    "publisher": "Surfing.es",
+    "type": "Resultado",
+    "eventId": "espana-bodyboard-galdar-2026"
+  },
+  {
+    "island": "gran-canaria",
+    "date": "2026-11-14",
+    "title": "Segunda jornada del Nacional de Bodyboard en La Guancha",
+    "text": "La crónica recoge el desarrollo de las mangas previas a las finales y el protagonismo de deportistas como David Valladares y Hugo Hernández.",
+    "url": "https://surfing.es/la-guancha-disfruta-de-una-segunda-jornada-espectacular-en-el-campeonato-de-espana-de-bodyboard-2026/",
+    "publisher": "Surfing.es",
+    "type": "Archivo",
     "eventId": "espana-bodyboard-galdar-2026"
   },
   {
@@ -66,7 +122,10 @@
     "text": "La Federación Española de Surfing anuncia la cita de La Cícer, prevista del 11 al 13 de diciembre.",
     "url": "https://www.fesurf.es/2026/10/29/abiertas-las-inscripciones-para-el-open-lpa-surf-city-isla-de-gran-canaria-2026-nueva-cita-de-las-ligas-pro-surfing-es-e-iberdrola/",
     "place": "Las Canteras",
-    "eventId": "lpa-surf-city-2026"
+    "eventId": "lpa-surf-city-2026",
+    "coverSources": [
+      "https://surfing.es/gran-canaria-decide-las-ligas-pro-de-surf-2026/"
+    ]
   },
   {
     "island": "la-graciosa",
@@ -255,5 +314,25 @@
     "publisher": "Ayuntamiento de El Pinar",
     "eventId": "travesia-mar-calmas-2026",
     "type": "Archivo"
+  },
+  {
+    "island": "tenerife",
+    "date": null,
+    "title": "Eurokids: más de 150 inscritos en tres categorías",
+    "text": "La Federación Europea indicó que la competición de U10, U12 y U14 arrancaba el sábado 5 de diciembre en el marco del Spring Surfest.",
+    "url": "https://eurosurfing.org/news/293-pablo-gutierrez-adelina-taylor-and-eduardo-acosta-crowned-european-masters-champions-at-the-spring-surfest-las-americas-pro-2026",
+    "publisher": "Federación Europea de Surf",
+    "type": "Actualización",
+    "eventId": "eurokids-2026"
+  },
+  {
+    "island": "tenerife",
+    "date": null,
+    "title": "Spring Surfest: programa de Eurokids y Euromaster",
+    "text": "La Federación Europea confirma el festival en Arona del 25 de noviembre al 8 de diciembre, con las pruebas de máster y cantera durante la primera semana de diciembre.",
+    "url": "https://www.eurosurfing.org/news/276-registrations-open-for-the-euromaster-and-eurokids-at-the-spring-surfest-las-americas-pro",
+    "publisher": "Federación Europea de Surf",
+    "type": "Convocatoria",
+    "eventId": "las-americas-pro"
   }
 ]

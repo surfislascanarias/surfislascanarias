@@ -14,7 +14,7 @@ jobs:
         run: |
           set -euo pipefail
           python -m pip show Pillow >/dev/null 2>&1 || python -m pip install Pillow
-          python scripts/import-new-island-places-v2.py
+          python scripts/curate-island-v15.py
           python scripts/build-editorial-covers.py
           python scripts/build.py
           python scripts/validate.py

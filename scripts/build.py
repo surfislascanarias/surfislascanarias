@@ -64,7 +64,7 @@ def footer_photo_credits(body,path,prefix):
     assets.update({p['path']:p for photos in PLACE_PHOTOS.values() for p in photos.values() if p.get('source')})
     used={p['source']:p for file,p in assets.items() if 'assets/img/'+file in body}
     items=''.join(f'<li>{photo_credit(p)}</li>' for p in used.values())
-    cover_sources={p['preview']['source']:p['preview'] for group in EDITORIAL_COVERS.values() for p in group.values() if p.get('preview') and p['preview']['image'] in body}
+    cover_sources={p['preview']['source']:p['preview'] for group in EDITORIAL_COVERS.values() for p in group.values() if p.get('preview') and esc(p['preview']['image']) in body}
     items+=''.join(f'<li>Vista previa de publicación externa: {esc(p["title"])} · <a href="{esc(url)}" target="_blank" rel="noopener noreferrer">Fuente original y atribución</a>. Imagen servida por su editor; derechos de terceros.</li>' for url,p in cover_sources.items())
     details=f'<details class="footer-photo-credits"><summary>Créditos fotográficos de esta página</summary><ul>{items}</ul></details>' if items else ''
     return f'<div class="container footer-credits">{details}<a href="{prefix}creditos-fotograficos.html">Todos los créditos fotográficos</a></div>'
