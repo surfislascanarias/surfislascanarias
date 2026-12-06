@@ -12,9 +12,11 @@ jobs:
       - uses: actions/checkout@v4
       - run: |
           set -euo pipefail
+          python -m py_compile scripts/build.py
           python scripts/build.py
           python scripts/validate.py
           node --check assets/js/app.js
+          rm -rf scripts/__pycache__
           git add -A
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
