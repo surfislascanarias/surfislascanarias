@@ -311,20 +311,6 @@
       "place": "Playa del Hombre",
       "matchTitle": "Playa del Hombre (Telde) - Atardecer desde la arena 01.png"
     },
-    "Puerto de Las Nieves": {
-      "path": "places/gran-canaria-puerto-de-las-nieves.webp",
-      "width": 960,
-      "height": 720,
-      "originalWidth": 1280,
-      "originalHeight": 960,
-      "author": "Gerda Arendt",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Paella_Valenciana,_Puerto_de_las_Nieves,_Gran_Canaria.jpg",
-      "changes": "Recorte a 4:3, redimensionada y convertida a WebP.",
-      "place": "Puerto de Las Nieves",
-      "matchTitle": "Paella Valenciana, Puerto de las Nieves, Gran Canaria.jpg"
-    },
     "Presa de Soria": {
       "path": "places/gran-canaria-presa-de-soria.webp",
       "width": 908,
@@ -620,20 +606,6 @@
       "changes": "Recorte a 4:3, redimensionada y convertida a WebP.",
       "place": "Playa de Martiánez",
       "matchTitle": "Playa Martiánez Puerto de la Cruz.JPG"
-    },
-    "Igueste de San Andrés": {
-      "path": "places/tenerife-igueste-de-san-andres.webp",
-      "width": 960,
-      "height": 720,
-      "originalWidth": 1280,
-      "originalHeight": 960,
-      "author": "CARLOS TEIXIDOR CADENAS",
-      "license": "CC BY 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Iglesia_de_San_Pedro_Ap%C3%B3stol._Igueste_de_San_Andr%C3%A9s._Tenerife._Canarias._Espa%C3%B1a._Spain.jpg",
-      "changes": "Recorte a 4:3, redimensionada y convertida a WebP.",
-      "place": "Igueste de San Andrés",
-      "matchTitle": "Iglesia de San Pedro Apóstol. Igueste de San Andrés. Tenerife. Canarias. España. Spain.jpg"
     },
     "Buenavista del Norte": {
       "path": "places/tenerife-buenavista-del-norte.webp",
@@ -1340,20 +1312,6 @@
       "place": "Gran Tarajal",
       "matchTitle": "Gran Tarajal.jpg"
     },
-    "Playa de Los Molinos": {
-      "path": "places/fuerteventura-playa-de-los-molinos.webp",
-      "width": 960,
-      "height": 720,
-      "originalWidth": 1280,
-      "originalHeight": 960,
-      "author": "Thérèse Gaigé",
-      "license": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-      "source": "https://commons.wikimedia.org/wiki/File:V%C3%A9g%C3%A9tation_%C3%A0_Los_Molinos_(Fuerteventura).JPG",
-      "changes": "Recorte a 4:3, redimensionada y convertida a WebP.",
-      "place": "Playa de Los Molinos",
-      "matchTitle": "Végétation à Los Molinos (Fuerteventura).JPG"
-    },
     "Mirador de Morro Velosa": {
       "path": "places/fuerteventura-mirador-de-morro-velosa.webp",
       "width": 960,
@@ -1630,20 +1588,6 @@
       "changes": "Recorte a 4:3, redimensionada y convertida a WebP.",
       "place": "Villa de Mazo",
       "matchTitle": "Villa de Mazo, en La Palma (Santa Cruz de Tenerife, España).jpg"
-    },
-    "Playa de Bajamar": {
-      "path": "places/la-palma-playa-de-bajamar.webp",
-      "width": 960,
-      "height": 720,
-      "originalWidth": 1280,
-      "originalHeight": 853,
-      "author": "Frank Vincentz",
-      "license": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-      "source": "https://commons.wikimedia.org/wiki/File:La_Palma_-_Santa_Cruz_-_Port_of_Santa_Cruz_de_La_Palma_%2B_MSC_Armonia_(Avenida_Bajamar)_03_ies.jpg",
-      "changes": "Recorte a 4:3, redimensionada y convertida a WebP.",
-      "place": "Playa de Bajamar",
-      "matchTitle": "La Palma - Santa Cruz - Port of Santa Cruz de La Palma + MSC Armonia (Avenida Bajamar) 03 ies.jpg"
     }
   },
   "la-gomera": {
@@ -2087,20 +2031,6 @@
       "changes": "Recorte a 4:3, redimensionada y convertida a WebP.",
       "place": "Roques de Salmor",
       "matchTitle": "Roques de Salmor desde Punta Grande.jpg"
-    },
-    "Sabinosa": {
-      "path": "places/el-hierro-sabinosa.webp",
-      "width": 960,
-      "height": 720,
-      "originalWidth": 1280,
-      "originalHeight": 960,
-      "author": "CARLOS TEIXIDOR CADENAS",
-      "license": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Sanjoras_en_un_muro,_y_una_cruz,_pueblo_de_Sabinosa,_El_Hierro,_Canarias,_Espa%C3%B1a.JPG",
-      "changes": "Recorte a 4:3, redimensionada y convertida a WebP.",
-      "place": "Sabinosa",
-      "matchTitle": "Sanjoras en un muro, y una cruz, pueblo de Sabinosa, El Hierro, Canarias, España.JPG"
     }
   },
   "la-graciosa": {

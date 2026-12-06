@@ -13,12 +13,24 @@
     },
     "las-americas-pro": {
       "fallback": "editorial/las-americas-pro.svg",
-      "preview": null,
+      "preview": {
+        "image": "https://www.eurosurfing.org/images/2026/09/0.jpg",
+        "source": "https://www.eurosurfing.org/news/276-registrations-open-for-the-euromaster-and-eurokids-at-the-spring-surfest-las-americas-pro",
+        "width": 1920,
+        "height": 1080,
+        "title": "Registrations open for the Euromaster and Eurokids at the Spring Surfest Las Américas Pro"
+      },
       "own": null
     },
     "quemao-class": {
       "fallback": "editorial/quemao-class.svg",
-      "preview": null,
+      "preview": {
+        "image": "https://corporativa.turismolanzarote.com/wp-content/uploads/2026/11/DSC01988-scaled.jpg",
+        "source": "https://corporativa.turismolanzarote.com/el-lanzarote-quemao-class-presenta-su-10a-edicion-consolidado-como-referente-mundial-del-surf-y-el-bodyboard/",
+        "width": 2560,
+        "height": 1920,
+        "title": "El Lanzarote Quemao Class presenta su 10ª edición consolidado como referente mundial del surf y el bodyboard - Corporativa Turismo Lanzarote"
+      },
       "own": null
     },
     "lwf2027": {
@@ -28,37 +40,79 @@
     },
     "lpa-surf-city-2026": {
       "fallback": "editorial/lpa-surf-city-2026.svg",
-      "preview": null,
+      "preview": {
+        "image": "https://www.fesurf.es/wp-content/uploads/2026/10/IMAGENES-WEB-USAR-scaled.jpg",
+        "source": "https://www.fesurf.es/2026/10/29/abiertas-las-inscripciones-para-el-open-lpa-surf-city-isla-de-gran-canaria-2026-nueva-cita-de-las-ligas-pro-surfing-es-e-iberdrola/",
+        "width": 2560,
+        "height": 1920,
+        "title": "ABIERTAS LAS INSCRIPCIONES PARA EL OPEN LPA SURF CITY ISLA DE GRAN CANARIA 2026, NUEVA CITA DE LAS LIGAS PRO SURFING.ES E IBERDROLA - FESURF"
+      },
       "own": null
     },
     "punta-blanca-open-2026": {
       "fallback": "editorial/punta-blanca-open-2026.svg",
-      "preview": null,
+      "preview": {
+        "image": "https://www.fesurf.es/wp-content/uploads/2026/12/IMAGENES-WEB-USAR-1-scaled.jpg",
+        "source": "https://www.fesurf.es/2026/12/05/todo-preparado-en-punta-blanca-para-una-nueva-cita-de-las-ligas-pro-surfing-es-e-iberdrola-2026/",
+        "width": 2560,
+        "height": 1920,
+        "title": "TODO PREPARADO EN PUNTA BLANCA PARA UNA NUEVA CITA DE LAS LIGAS PRO SURFING.ES E IBERDROLA 2026 - FESURF"
+      },
       "own": null
     },
     "eurokids-2026": {
       "fallback": "editorial/eurokids-2026.svg",
-      "preview": null,
+      "preview": {
+        "image": "https://www.eurosurfing.org/images/2026/09/0.jpg",
+        "source": "https://www.eurosurfing.org/news/276-registrations-open-for-the-euromaster-and-eurokids-at-the-spring-surfest-las-americas-pro",
+        "width": 1920,
+        "height": 1080,
+        "title": "Registrations open for the Euromaster and Eurokids at the Spring Surfest Las Américas Pro"
+      },
       "own": null
     },
     "esf-junior-cup-2026": {
       "fallback": "editorial/esf-junior-cup-2026.svg",
-      "preview": null,
+      "preview": {
+        "image": "https://www.fesurf.es/wp-content/uploads/2026/11/PUNTA-BLANCA-WEB-HORIZONTAL-1-scaled.jpg",
+        "source": "https://www.fesurf.es/2026/11/30/alejo-valido-se-proclama-campeon-de-la-primera-edicion-de-la-esf-junior-cup-en-tenerife/",
+        "width": 2560,
+        "height": 1920,
+        "title": "ALEJO VALIDO SE PROCLAMA CAMPEÓN DE LA PRIMERA EDICIÓN DE LA ESF JUNIOR CUP EN TENERIFE - FESURF"
+      },
       "own": null
     },
     "euromaster-2026": {
       "fallback": "editorial/euromaster-2026.svg",
-      "preview": null,
+      "preview": {
+        "image": "https://eurosurfing.org/images/2026/11/Ganadores_Euromaster___Las_Americas_Pro_2026_FOTOS-001.jpg",
+        "source": "https://eurosurfing.org/news/293-pablo-gutierrez-adelina-taylor-and-eduardo-acosta-crowned-european-masters-champions-at-the-spring-surfest-las-americas-pro-2026",
+        "width": 6960,
+        "height": 4640,
+        "title": "Pablo Gutiérrez, Adelina Taylor and Eduardo Acosta crowned European Masters champions at the Spring Surfest Las Américas Pro 2026"
+      },
       "own": null
     },
     "landmar-las-conchas-2026": {
       "fallback": "editorial/landmar-las-conchas-2026.svg",
-      "preview": null,
+      "preview": {
+        "image": "https://www.fesurf.es/wp-content/uploads/2026/11/IMAGENES-WEB-USAR-scaled.jpg",
+        "source": "https://www.fesurf.es/2026/11/20/el-landmar-hotels-las-conchas-cerrara-el-circuito-nacional-junior-de-bodyboard-2026-en-tenerife/",
+        "width": 2560,
+        "height": 1920,
+        "title": "EL LANDMAR HOTELS LAS CONCHAS CERRARÁ EL CIRCUITO NACIONAL JÚNIOR DE BODYBOARD 2026 EN TENERIFE - FESURF"
+      },
       "own": null
     },
     "espana-bodyboard-galdar-2026": {
       "fallback": "editorial/espana-bodyboard-galdar-2026.svg",
-      "preview": null,
+      "preview": {
+        "image": "https://www.fesurf.es/wp-content/uploads/2026/11/Podium-Open-fem-scaled.jpg",
+        "source": "https://www.fesurf.es/2026/11/15/la-guancha-corona-a-los-campeones-de-espana-de-bodyboard-2026/",
+        "width": 2560,
+        "height": 1707,
+        "title": "LA GUANCHA CORONA A LOS CAMPEONES DE ESPAÑA DE BODYBOARD 2026 - FESURF"
+      },
       "own": null
     },
     "gwa-fuerteventura-2027": {
@@ -299,12 +353,34 @@
       "fallback": "editorial/travesia-mar-calmas-2026.svg",
       "preview": null,
       "own": null
+    },
+    "punta-blanca-masters-2026": {
+      "fallback": "editorial/punta-blanca-masters-2026.svg",
+      "preview": null,
+      "own": null
     }
   },
   "news": {
     "6782f26e2098a8de": {
       "fallback": "editorial/news-6782f26e2098a8de.svg",
-      "preview": null,
+      "preview": {
+        "image": "https://www.fesurf.es/wp-content/uploads/2026/12/IMAGENES-WEB-USAR-1-scaled.jpg",
+        "source": "https://www.fesurf.es/2026/12/05/todo-preparado-en-punta-blanca-para-una-nueva-cita-de-las-ligas-pro-surfing-es-e-iberdrola-2026/",
+        "width": 2560,
+        "height": 1920,
+        "title": "TODO PREPARADO EN PUNTA BLANCA PARA UNA NUEVA CITA DE LAS LIGAS PRO SURFING.ES E IBERDROLA 2026 - FESURF"
+      },
+      "own": null
+    },
+    "21a3af03cd839567": {
+      "fallback": "editorial/news-21a3af03cd839567.svg",
+      "preview": {
+        "image": "https://eurosurfing.org/images/2026/11/Ganadores_Euromaster___Las_Americas_Pro_2026_FOTOS-001.jpg",
+        "source": "https://eurosurfing.org/news/293-pablo-gutierrez-adelina-taylor-and-eduardo-acosta-crowned-european-masters-champions-at-the-spring-surfest-las-americas-pro-2026",
+        "width": 6960,
+        "height": 4640,
+        "title": "Pablo Gutiérrez, Adelina Taylor and Eduardo Acosta crowned European Masters champions at the Spring Surfest Las Américas Pro 2026"
+      },
       "own": null
     },
     "0f940d517c3f6731": {
@@ -320,12 +396,35 @@
     },
     "9a9d574895e4b7b8": {
       "fallback": "editorial/news-9a9d574895e4b7b8.svg",
-      "preview": null,
+      "preview": {
+        "image": "https://www.fesurf.es/wp-content/uploads/2026/11/PUNTA-BLANCA-WEB-HORIZONTAL-1-scaled.jpg",
+        "source": "https://www.fesurf.es/2026/11/30/alejo-valido-se-proclama-campeon-de-la-primera-edicion-de-la-esf-junior-cup-en-tenerife/",
+        "width": 2560,
+        "height": 1920,
+        "title": "ALEJO VALIDO SE PROCLAMA CAMPEÓN DE LA PRIMERA EDICIÓN DE LA ESF JUNIOR CUP EN TENERIFE - FESURF"
+      },
+      "own": null
+    },
+    "6d22aba6e09e9bb3": {
+      "fallback": "editorial/news-6d22aba6e09e9bb3.svg",
+      "preview": {
+        "image": "https://eurosurfing.org/images/2026/11/23.jpg",
+        "source": "https://eurosurfing.org/news/292-alejo-valido-and-naia-monte-crowned-esf-junior-cup-champions-at-the-spring-surfest-las-americas-pro",
+        "width": 5669,
+        "height": 3780,
+        "title": "Alejo Valido and Naia Monte crowned ESF Junior Cup champions at the Spring Surfest Las Américas Pro"
+      },
       "own": null
     },
     "830e5bc9b34352d1": {
       "fallback": "editorial/news-830e5bc9b34352d1.svg",
-      "preview": null,
+      "preview": {
+        "image": "https://www.fesurf.es/wp-content/uploads/2026/11/IMAGENES-WEB-USAR-scaled.jpg",
+        "source": "https://www.fesurf.es/2026/11/20/el-landmar-hotels-las-conchas-cerrara-el-circuito-nacional-junior-de-bodyboard-2026-en-tenerife/",
+        "width": 2560,
+        "height": 1920,
+        "title": "EL LANDMAR HOTELS LAS CONCHAS CERRARÁ EL CIRCUITO NACIONAL JÚNIOR DE BODYBOARD 2026 EN TENERIFE - FESURF"
+      },
       "own": null
     },
     "4cafc59e2daa5245": {
@@ -341,12 +440,46 @@
     },
     "73da4973d63f49a4": {
       "fallback": "editorial/news-73da4973d63f49a4.svg",
-      "preview": null,
+      "preview": {
+        "image": "https://www.fesurf.es/wp-content/uploads/2026/11/Podium-Open-fem-scaled.jpg",
+        "source": "https://www.fesurf.es/2026/11/15/la-guancha-corona-a-los-campeones-de-espana-de-bodyboard-2026/",
+        "width": 2560,
+        "height": 1707,
+        "title": "LA GUANCHA CORONA A LOS CAMPEONES DE ESPAÑA DE BODYBOARD 2026 - FESURF"
+      },
+      "own": null
+    },
+    "e62bea3093bc7e61": {
+      "fallback": "editorial/news-e62bea3093bc7e61.svg",
+      "preview": {
+        "image": "https://surfing.es/wp-content/uploads/sites/5/2026/11/Mauro-Bolanos-Campeon-de-Espana-de-Bodyboard-2026-1536x1024.jpg",
+        "source": "https://surfing.es/mauro-bolanos-conquista-en-casa-el-campeonato-de-espana-de-bodyboard-2026-en-una-jornada-de-finales-espectaculares-en-la-guancha/",
+        "width": 1536,
+        "height": 1024,
+        "title": "Mauro Bolaños conquista en casa el Campeonato de España de Bodyboard 2026 en una jornada de finales espectaculares en La Guancha"
+      },
+      "own": null
+    },
+    "22c7f6c4466ac805": {
+      "fallback": "editorial/news-22c7f6c4466ac805.svg",
+      "preview": {
+        "image": "https://surfing.es/wp-content/uploads/sites/5/2026/11/Lucciano-Campos-Campeonato-de-Espana-de-Bodyboard-2026-1536x1024.jpg",
+        "source": "https://surfing.es/la-guancha-disfruta-de-una-segunda-jornada-espectacular-en-el-campeonato-de-espana-de-bodyboard-2026/",
+        "width": 1536,
+        "height": 1024,
+        "title": "La Guancha disfruta de una segunda jornada espectacular en el Campeonato de España de Bodyboard 2026"
+      },
       "own": null
     },
     "2640a7250fa85aac": {
       "fallback": "editorial/news-2640a7250fa85aac.svg",
-      "preview": null,
+      "preview": {
+        "image": "https://www.fesurf.es/wp-content/uploads/2026/10/IMAGENES-WEB-USAR-scaled.jpg",
+        "source": "https://www.fesurf.es/2026/10/29/abiertas-las-inscripciones-para-el-open-lpa-surf-city-isla-de-gran-canaria-2026-nueva-cita-de-las-ligas-pro-surfing-es-e-iberdrola/",
+        "width": 2560,
+        "height": 1920,
+        "title": "ABIERTAS LAS INSCRIPCIONES PARA EL OPEN LPA SURF CITY ISLA DE GRAN CANARIA 2026, NUEVA CITA DE LAS LIGAS PRO SURFING.ES E IBERDROLA - FESURF"
+      },
       "own": null
     },
     "5c3ffdeac7fa1983": {
@@ -526,6 +659,28 @@
     "499a6fdbbe3cc268": {
       "fallback": "editorial/news-499a6fdbbe3cc268.svg",
       "preview": null,
+      "own": null
+    },
+    "581e6b18331d606e": {
+      "fallback": "editorial/news-581e6b18331d606e.svg",
+      "preview": {
+        "image": "https://eurosurfing.org/images/2026/11/Ganadores_Euromaster___Las_Americas_Pro_2026_FOTOS-001.jpg",
+        "source": "https://eurosurfing.org/news/293-pablo-gutierrez-adelina-taylor-and-eduardo-acosta-crowned-european-masters-champions-at-the-spring-surfest-las-americas-pro-2026",
+        "width": 6960,
+        "height": 4640,
+        "title": "Pablo Gutiérrez, Adelina Taylor and Eduardo Acosta crowned European Masters champions at the Spring Surfest Las Américas Pro 2026"
+      },
+      "own": null
+    },
+    "da30e3e555493657": {
+      "fallback": "editorial/news-da30e3e555493657.svg",
+      "preview": {
+        "image": "https://www.eurosurfing.org/images/2026/09/0.jpg",
+        "source": "https://www.eurosurfing.org/news/276-registrations-open-for-the-euromaster-and-eurokids-at-the-spring-surfest-las-americas-pro",
+        "width": 1920,
+        "height": 1080,
+        "title": "Registrations open for the Euromaster and Eurokids at the Spring Surfest Las Américas Pro"
+      },
       "own": null
     }
   }
