@@ -683,7 +683,10 @@
       "coverSources": [
         "https://www.eurosurfing.org/news/276-registrations-open-for-the-euromaster-and-eurokids-at-the-spring-surfest-las-americas-pro",
         "https://surfing.es/abiertas-las-inscripciones-para-el-euromaster-y-eurokids-del-spring-surfest-las-americas-pro/"
-      ]
+      ],
+      "editorialPriority": 5,
+      "editorialGuideLocated": true,
+      "editorialNote": "Festival del 25 de noviembre al 8 de diciembre. Las fichas de Junior Cup, Euromaster y Eurokids ofrecen el seguimiento de cada prueba."
     },
     {
       "id": "quemao-class",
@@ -734,7 +737,11 @@
       "source": "https://www.fesurf.es/2026/10/29/abiertas-las-inscripciones-para-el-open-lpa-surf-city-isla-de-gran-canaria-2026-nueva-cita-de-las-ligas-pro-surfing-es-e-iberdrola/",
       "coverSources": [
         "https://surfing.es/gran-canaria-decide-las-ligas-pro-de-surf-2026/"
-      ]
+      ],
+      "editorialPriority": 3,
+      "editorialGuideLocated": true,
+      "editorialNote": "Novena edición prevista del 11 al 13 de diciembre en La Cícer. Consulta las mangas y últimas comunicaciones de la organización.",
+      "reviewed": "2026-12-06"
     },
     {
       "id": "punta-blanca-open-2026",
@@ -747,10 +754,13 @@
       "dateLabel": "6–7 diciembre 2026",
       "place": "Punta Blanca · Guía de Isora",
       "status": "Fechas actualizadas",
-      "text": "La comunicación federativa del 5 de diciembre sustituye la programación anterior. Tercera prueba puntuable de las Ligas PRO de surf, con participación también de bodyboard.",
+      "text": "Tercera prueba de las Ligas PRO de surf y cita del Circuito Nacional 100 % Bodyboard. La actualización federativa del 5 de diciembre anuncia el domingo 6 para las pruebas masculinas y el lunes 7 para las femeninas.",
       "source": "https://www.fesurf.es/2026/12/05/todo-preparado-en-punta-blanca-para-una-nueva-cita-de-las-ligas-pro-surfing-es-e-iberdrola-2026/",
       "kind": "dated",
-      "reviewed": "2026-12-06"
+      "reviewed": "2026-12-06",
+      "editorialPriority": 1,
+      "editorialGuideLocated": true,
+      "editorialNote": "La comunicación de FESURF del 5 de diciembre actualiza la programación: el domingo 6 están previstas las pruebas masculinas y el lunes 7 las femeninas de surf PRO y bodyboard nacional."
     },
     {
       "id": "eurokids-2026",
@@ -763,14 +773,17 @@
       "dateLabel": "5–8 diciembre 2026",
       "place": "Playa de Las Américas · Arona",
       "status": "Programa anunciado",
-      "text": "Prueba de cantera incluida en el festival. Las jornadas dependen de la programación y las condiciones del mar.",
+      "text": "Competición europea de cantera en Las Américas, con categorías U10, U12 y U14 y más de 150 inscritos según la Federación Europea. Programa del 5 al 8 de diciembre; consulta cambios y resultados.",
       "source": "https://www.webtenerife.com/agenda/2026/12/surfest-las-americas-pro/",
       "kind": "dated",
       "reviewed": "2026-12-06",
       "coverSources": [
         "https://www.eurosurfing.org/news/276-registrations-open-for-the-euromaster-and-eurokids-at-the-spring-surfest-las-americas-pro",
         "https://surfing.es/abiertas-las-inscripciones-para-el-euromaster-y-eurokids-del-spring-surfest-las-americas-pro/"
-      ]
+      ],
+      "editorialPriority": 2,
+      "editorialGuideLocated": true,
+      "editorialNote": "Categorías U10, U12 y U14; más de 150 inscritos según la Federación Europea. Programa anunciado del 5 al 8 de diciembre."
     },
     {
       "id": "esf-junior-cup-2026",
@@ -790,7 +803,10 @@
       "coverSources": [
         "https://eurosurfing.org/news/292-alejo-valido-and-naia-monte-crowned-esf-junior-cup-champions-at-the-spring-surfest-las-americas-pro",
         "https://surfing.es/alejo-valido-y-naia-monte-escriben-la-primera-pagina-del-palmares-de-la-esf-junior-cup/"
-      ]
+      ],
+      "editorialPriority": 7,
+      "editorialGuideLocated": true,
+      "editorialNote": "Primera edición europea Sub18. Alejo Valido y Naia Monte se proclamaron campeones; crónica publicada el 30 de noviembre."
     },
     {
       "id": "euromaster-2026",
@@ -810,7 +826,10 @@
       "coverSources": [
         "https://eurosurfing.org/news/293-pablo-gutierrez-adelina-taylor-and-eduardo-acosta-crowned-european-masters-champions-at-the-spring-surfest-las-americas-pro-2026",
         "https://surfing.es/abiertas-las-inscripciones-para-el-euromaster-y-eurokids-del-spring-surfest-las-americas-pro/"
-      ]
+      ],
+      "editorialPriority": 6,
+      "editorialGuideLocated": true,
+      "editorialNote": "Resultados oficiales publicados el 5 de diciembre. Pablo Gutiérrez, Adelina Taylor y Eduardo Acosta, campeones europeos de sus categorías."
     },
     {
       "id": "landmar-las-conchas-2026",
@@ -823,13 +842,16 @@
       "dateLabel": "Noviembre–diciembre · 5–6 y 12–13 dic., fines de semana preferentes",
       "place": "Playa de Las Conchas · Santiago del Teide",
       "status": "Periodo de espera; fecha definitiva pendiente",
-      "text": "Cierre del Circuito Nacional Júnior según el anuncio federativo. Las fechas señaladas son orientativas: consulta la convocatoria final del club.",
+      "text": "Cierre previsto del Circuito Nacional Júnior de Bodyboard, con categorías Sub14 y Sub18 masculina y femenina. El periodo de espera incluye los fines de semana del 5–6 y 12–13 de diciembre como preferencias, no como fechas definitivas.",
       "source": "https://www.fesurf.es/2026/11/20/el-landmar-hotels-las-conchas-cerrara-el-circuito-nacional-junior-de-bodyboard-2026-en-tenerife/",
       "kind": "waiting",
       "reviewed": "2026-12-06",
       "coverSources": [
         "https://santiagodelteide.com/noticias/las-conchas-cerrara-el-circuito-nacional-junior-de-bodyboard/"
-      ]
+      ],
+      "editorialPriority": 4,
+      "editorialGuideLocated": false,
+      "editorialNote": "Sub14 y Sub18, masculina y femenina. Periodo de espera de noviembre a diciembre, con especial atención a los fines de semana 5–6 y 12–13 de diciembre; no se ha verificado fecha definitiva."
     },
     {
       "id": "espana-bodyboard-galdar-2026",
@@ -848,7 +870,10 @@
       "reviewed": "2026-12-06",
       "coverSources": [
         "https://surfing.es/mauro-bolanos-conquista-en-casa-el-campeonato-de-espana-de-bodyboard-2026-en-una-jornada-de-finales-espectaculares-en-la-guancha/"
-      ]
+      ],
+      "editorialPriority": 8,
+      "editorialGuideLocated": true,
+      "editorialNote": "Campeonato de España de Bodyboard en La Guancha, del 13 al 15 de noviembre; seis categorías y resultados publicados."
     },
     {
       "id": "gwa-fuerteventura-2027",

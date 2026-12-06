@@ -93,6 +93,14 @@ beach_frames=[a for tag,a in spot_nodes if tag=='iframe' and a.get('src','').sta
 if len(beach_frames)!=1 or 'mid=1CzK9hGZ8UoMrjaT1syi_Wbpm0ESUG_A' not in beach_frames[0].get('src',''):errors.append('Mapa de playas ausente o incorrecto')
 elif not beach_frames[0].get('title') or beach_frames[0].get('loading')!='lazy':errors.append('Mapa de playas sin accesibilidad o carga diferida')
 if not {'mapa-spots','mapa-playas','spot-map','spot-filters'}.issubset({a.get('id') for tag,a in spot_nodes}):errors.append('Falta mapa deportivo, filtros o mapa de playas')
+# La selección editorial es un subconjunto del catálogo, sin afirmar que se verificó la publicación en Instagram.
+priorities=[e for e in data['events'] if e.get('editorialPriority')]
+if len({e['editorialPriority'] for e in priorities})!=len(priorities):errors.append('Prioridad editorial repetida')
+home=parse(ROOT/'index.html').nodes
+featured=[a for tag,a in home if tag=='article' and a.get('data-event-priority','0')!='0']
+if not featured:errors.append('Falta selección editorial en portada')
+for e in priorities:
+    if 'Seguimiento de Surf Islas Canarias' not in (ROOT/'eventos'/f'{e["id"]}.html').read_text():errors.append(f'{e["id"]}: falta seguimiento editorial')
 if errors:
     print('\n'.join(errors));raise SystemExit(1)
 print(f'OK: {len(pages)} páginas; rutas, anclas, recursos e integridad del contenido comprobados.')
