@@ -1,6 +1,6 @@
 /* Mapa de playas: misma tipografía, colores y anchura que el directorio deportivo. */
 .beach-map-shortcuts{display:flex;flex-wrap:wrap;gap:12px;margin:0 0 24px}
-#mapa-spots,#mapa-playas{scroll-margin-top:120px}
+#mapa-playas{scroll-margin-top:120px}
 .beach-map-section{margin-top:48px;padding-top:36px;border-top:1px solid var(--line)}
 .beach-map-heading{display:flex;justify-content:space-between;align-items:flex-end;gap:24px}
 .beach-map-heading>div{min-width:0;max-width:780px}

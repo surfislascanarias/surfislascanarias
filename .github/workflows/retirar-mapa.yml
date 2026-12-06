@@ -1,0 +1,22 @@
+name: Regenerar directorio sin mapa Leaflet
+on:
+  push:
+    branches: [mejora-18-retirar-mapa-leaflet]
+    paths: ['.github/workflows/retirar-mapa.yml']
+permissions:
+  contents: write
+jobs:
+  regenerate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          set -euo pipefail
+          python scripts/build.py
+          python scripts/validate.py
+          node --check assets/js/app.js
+          git add -A
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Regenerar páginas sin mapa Leaflet"
+          git push origin HEAD:refs/heads/mejora-18-retirar-mapa-leaflet
