@@ -1,0 +1,19 @@
+{
+  "gran-canaria": {
+    "Playa de La Laja": "la-laja",
+    "Playa de Vargas": "vargas"
+  },
+  "tenerife": {
+    "Playa de Almáciga": "almaciga",
+    "Playa de Martiánez": "martianez"
+  },
+  "lanzarote": {
+    "Playa de Las Cucharas": "las-cucharas"
+  },
+  "fuerteventura": {
+    "Flag Beach": "flag-beach"
+  },
+  "la-palma": {
+    "Playa de Nogales": "nogales"
+  }
+}

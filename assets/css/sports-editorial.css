@@ -1,0 +1,15 @@
+.championship-grid,.island-sub-content .island-event-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.championship-grid .event-card,.island-sub-content .island-event-list .event-card{height:100%;display:flex;flex-direction:column;align-items:stretch;gap:14px;min-width:0;padding:0;overflow:hidden;border:1px solid #dfe5e7;border-radius:6px;background:#fff}
+.championship-grid .event-card .event-date,.island-sub-content .island-event-list .event-card .event-date{display:flex;align-items:center;justify-content:center;flex-direction:column;min-height:110px;width:100%;border-radius:0;background:#082d43;color:white;padding:16px}
+.championship-grid .event-card>div:last-child,.island-sub-content .island-event-list .event-card>div:last-child{padding:0 18px 20px;flex:1}
+.championship-grid .event-card .card-meta,.island-event-list .event-card .card-meta{flex-wrap:wrap;gap:8px}
+.island-event-list>.info-panel{grid-column:1/-1}
+.championship-heading{margin:38px 0 18px}.event-status-filter{margin:16px 0}.event-status-filter select{width:100%;padding:10px}
+.island-editorial-visual{display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:12px;padding:24px;min-height:150px;background:#082d43;color:#fff;aspect-ratio:4/3}
+.island-editorial-visual strong{font-size:clamp(1.4rem,3vw,2.4rem);line-height:1.05}.island-editorial-visual span{font-size:.72rem;letter-spacing:.08em}
+@media(max-width:850px){.championship-grid,.island-sub-content .island-event-list{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:550px){.championship-grid,.island-sub-content .island-event-list{grid-template-columns:1fr}}
+
+.spot-card-photo{margin:0 0 12px;width:100%;aspect-ratio:4/3;overflow:hidden;border-radius:4px}
+.spot-card-photo img{width:100%;height:100%;object-fit:cover;display:block}
+.spot-card-editorial{padding:18px 12px;background:#082d43;color:#fff;border-radius:4px;font-size:.73rem;font-weight:700;letter-spacing:.08em;margin-bottom:12px}

@@ -84,6 +84,31 @@
         "Agaete",
         "Cultura",
         "Villa del noroeste de tradición marinera."
+      ],
+      [
+        "Gáldar",
+        "Cultura",
+        "Casco histórico y tradición arqueológica del noroeste."
+      ],
+      [
+        "Playa de La Laja",
+        "Costa",
+        "Litoral abierto al este de Las Palmas."
+      ],
+      [
+        "Roque Bentayga",
+        "Naturaleza",
+        "Formación rocosa de la cuenca de Tejeda."
+      ],
+      [
+        "Agüimes",
+        "Cultura",
+        "Casco histórico de calles tradicionales y plazas."
+      ],
+      [
+        "Los Tilos de Moya",
+        "Naturaleza",
+        "Enclave de monteverde del norte grancanario."
       ]
     ]
   },
@@ -162,6 +187,36 @@
         "Icod de los Vinos",
         "Cultura",
         "Casco histórico asociado al drago y la tradición vitivinícola."
+      ],
+      [
+        "San Juan de la Rambla",
+        "Cultura",
+        "Villa histórica de la costa norte."
+      ],
+      [
+        "Santa Cruz de Tenerife",
+        "Cultura",
+        "Capital insular, arquitectura y vida urbana."
+      ],
+      [
+        "Playa de Almáciga",
+        "Costa",
+        "Costa de Anaga abierta a las olas."
+      ],
+      [
+        "Playa de La Tejita",
+        "Costa",
+        "Costa arenosa próxima a Montaña Roja."
+      ],
+      [
+        "Barranco de Masca",
+        "Naturaleza",
+        "Barranco del macizo de Teno; consulta el acceso regulado."
+      ],
+      [
+        "Playa de Martiánez",
+        "Costa",
+        "Playa del Puerto de la Cruz vinculada al surf."
       ]
     ]
   },
@@ -245,6 +300,41 @@
         "Jardín de Cactus",
         "Cultura",
         "Jardín diseñado por César Manrique en Guatiza."
+      ],
+      [
+        "Yaiza",
+        "Cultura",
+        "Villa del sur con arquitectura tradicional."
+      ],
+      [
+        "Castillo de San Gabriel",
+        "Cultura",
+        "Fortificación histórica de Arrecife."
+      ],
+      [
+        "Playa de Las Cucharas",
+        "Costa",
+        "Bahía de Costa Teguise asociada al windsurf."
+      ],
+      [
+        "Playa de El Jablillo",
+        "Costa",
+        "Pequeña ensenada urbana de Costa Teguise."
+      ],
+      [
+        "Los Hervideros",
+        "Naturaleza",
+        "Acantilados de lava modelados por el Atlántico."
+      ],
+      [
+        "Caldera Blanca",
+        "Naturaleza",
+        "Gran cráter volcánico del interior insular."
+      ],
+      [
+        "Playa de La Garita",
+        "Costa",
+        "Playa de Arrieta con tradición de competiciones de cantera."
       ]
     ]
   },
@@ -323,12 +413,42 @@
         "Pájara",
         "Cultura",
         "Pueblo interior con patrimonio arquitectónico."
+      ],
+      [
+        "Puerto del Rosario",
+        "Cultura",
+        "Capital majorera y ciudad portuaria."
+      ],
+      [
+        "Flag Beach",
+        "Costa",
+        "Sector litoral de Corralejo vinculado al kitesurf."
+      ],
+      [
+        "Malpaís de La Arena",
+        "Naturaleza",
+        "Relieve volcánico del norte insular."
+      ],
+      [
+        "Tuineje",
+        "Cultura",
+        "Villa del interior con patrimonio histórico."
+      ],
+      [
+        "Playa de La Pared",
+        "Costa",
+        "Costa occidental abierta; fuerte exposición al oleaje."
+      ],
+      [
+        "Playa de Esquinzo",
+        "Costa",
+        "Playa abierta de la costa noroccidental."
       ]
     ]
   },
   "la-palma": {
     "intro": "Bosques, volcanes, cielos oscuros y costa de origen volcánico hacen de La Palma un destino que combina naturaleza y tradición marinera.",
-    "sea": "La costa de Tazacorte y otros enclaves permiten conocer el entorno marítimo. La guía aún no contiene spots de esta isla verificados; consulta profesionales locales.",
+    "sea": "Nogales figura en la planificación del circuito junior de la Federación Canaria de Surf. Es una costa expuesta. Consulta las condiciones y profesionales locales antes de practicar deportes de olas.",
     "tip": "Verifica el estado de senderos y accesos en zonas afectadas por actividad volcánica antes de desplazarte.",
     "food": "Quesos palmeros, almendras y pescado de temporada.",
     "places": [
@@ -386,6 +506,36 @@
         "Los Cancajos",
         "Costa",
         "Litoral volcánico de Breña Baja."
+      ],
+      [
+        "Puntagorda",
+        "Cultura",
+        "Localidad rural del noroeste."
+      ],
+      [
+        "Parque Cultural La Zarza y La Zarcita",
+        "Cultura",
+        "Enclave arqueológico de Garafía."
+      ],
+      [
+        "Playa de Charco Verde",
+        "Costa",
+        "Playa volcánica del oeste palmero."
+      ],
+      [
+        "Volcán Teneguía",
+        "Naturaleza",
+        "Cono volcánico del extremo sur."
+      ],
+      [
+        "Cubo de la Galga",
+        "Naturaleza",
+        "Bosque húmedo de laurisilva en Puntallana."
+      ],
+      [
+        "Puerto Espíndola",
+        "Costa",
+        "Pequeño puerto del nordeste."
       ]
     ]
   },
@@ -454,6 +604,26 @@
         "Roque Cano",
         "Naturaleza",
         "Relieve volcánico sobre el entorno de Vallehermoso."
+      ],
+      [
+        "Alajeró",
+        "Cultura",
+        "Municipio del sur con arquitectura rural."
+      ],
+      [
+        "Playa del Cabrito",
+        "Costa",
+        "Ensenada abierta del litoral oriental."
+      ],
+      [
+        "Reserva de Puntallana",
+        "Naturaleza",
+        "Enclave litoral protegido de San Sebastián."
+      ],
+      [
+        "Mirador de Abrante",
+        "Naturaleza",
+        "Mirador del norte con vistas al relieve de Agulo."
       ]
     ]
   },
@@ -512,6 +682,26 @@
         "Pico de Malpaso",
         "Naturaleza",
         "Cumbre insular de origen volcánico."
+      ],
+      [
+        "La Frontera",
+        "Cultura",
+        "Municipio del valle de El Golfo."
+      ],
+      [
+        "Playa del Verodal",
+        "Costa",
+        "Costa volcánica rojiza y muy expuesta."
+      ],
+      [
+        "Pozo de la Salud",
+        "Naturaleza",
+        "Enclave costero de Sabinosa asociado a manantiales."
+      ],
+      [
+        "Roques de Salmor",
+        "Naturaleza",
+        "Roques marinos protegidos del norte."
       ]
     ]
   },
@@ -560,6 +750,11 @@
         "Montaña del Mojón",
         "Naturaleza",
         "Relieve volcánico del interior graciosero."
+      ],
+      [
+        "Los Caletones",
+        "Naturaleza",
+        "Costa de lava con formaciones erosionadas por el oleaje."
       ]
     ]
   }
