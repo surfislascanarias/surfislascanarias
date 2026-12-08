@@ -229,12 +229,60 @@ def page(path,title,body,description,active=None,map_enabled=False):
     canonical_path=next((f'islas/{i["id"]}.html' for i in D['islands'] if path==f'islas/{i["legacy"]}.html'),path)
     absolute='https://'+B['domain']+'/'+('' if canonical_path=='index.html' else canonical_path)
     structured={'@context':'https://schema.org','@type':'WebPage','name':title+' · Surf Islas Canarias','url':absolute,'description':description,'inLanguage':'es'}
+    # SEO editorial: metadatos específicos y jerarquía de navegación.
+    title_map={'index.html':'Surf, campeonatos, spots y previsión en Canarias','islas.html':'Surf en las ocho Islas Canarias','spots.html':'Spots y playas de surf en Canarias','eventos.html':'Calendario de surf y deportes de viento en Canarias','campeonatos.html':'Campeonatos de surf y bodyboard en Canarias','blog.html':'Noticias de surf y deportes de viento en Canarias'}
+    title=title_map.get(path,title)
+    parts=Path(path).parts
+    folder=parts[0] if len(parts)>1 else ''
+    slug=Path(path).stem
+    base='https://'+B['domain']
+    organization={'@type':'Organization','@id':base+'/#organization','name':B['name'],'url':base+'/','logo':base+'/assets/img/logo.png','sameAs':[B['instagram'],B['facebook'],B['tiktok']]}
+    website={'@type':'WebSite','@id':base+'/#website','name':B['name'],'url':base+'/','publisher':{'@id':organization['@id']},'inLanguage':'es'}
+    social_image=base+'/assets/img/logo.png'
+    parents={'islas':('islas.html','Islas'),'spots':('spots.html','Spots y playas'),'eventos':('eventos.html','Eventos'),'articulos':('blog.html','Noticias y guías')}
+    trail=[]
+    if folder in parents: trail.append(parents[folder])
+    if folder=='islas':
+        island=next((x for x in D['islands'] if (parts[1] if len(parts)>2 else slug) in (x['id'],x['legacy'])),None)
+        if island:
+            social_image=base+'/assets/img/'+island['image']
+            if len(parts)==2: title='Surf en '+island['name']+': spots y playas'
+            else: trail.append((island_url(island),island['name']))
+    if folder=='spots':
+        spot=next((x for x in D['spots'] if x['id']==slug),None)
+        if spot:
+            island=ISLANDS[spot['island']]
+            title=spot['name']+' · '+island['name']+' · Spots de Canarias'
+            trail.append((island_url(island),island['name']))
+    if path=='index.html': social_image=base+'/assets/img/hero.webp'
+    structured.pop('@context',None)
+    structured['name']=title+' · Surf Islas Canarias'
+    structured['isPartOf']={'@id':website['@id']}
+    graph=[organization,website,structured]
+    if trail:
+        links=[('index.html','Inicio')]+trail
+        crumbs=[{'@type':'ListItem','position':n+1,'name':label,'item':base+'/'+('' if url=='index.html' else url)} for n,(url,label) in enumerate(links)]
+        crumbs.append({'@type':'ListItem','position':len(crumbs)+1,'name':title,'item':absolute})
+        graph.append({'@type':'BreadcrumbList','itemListElement':crumbs})
+        body='<nav class="container" aria-label="Ruta de navegación"><p class="micro">'+' / '.join(f'<a href="{prefix}{esc(url)}">{esc(label)}</a>' for url,label in links)+' / '+esc(title)+'</p></nav>'+body
+    event=next((e for e in D['events'] if e['id']==slug),None) if folder in ('eventos','articulos') else None
+    if event:
+        cover=EDITORIAL_COVERS['events'][event['id']]
+        if cover.get('own'): social_image=base+'/assets/img/'+cover['own']['path']
+        elif cover.get('preview'): social_image=cover['preview']['image']
+    if folder=='eventos' and event and event['start'] and event['end'] and event.get('kind') not in ('waiting','provisional','watch') and event['source'].startswith('https://'):
+        graph.append({'@type':'SportsEvent','name':event['name'],'description':description,'url':absolute,'startDate':event['start'],'endDate':event['end'],'location':{'@type':'Place','name':event['place'],'address':{'@type':'PostalAddress','addressRegion':ISLANDS[event['island']]['name'],'addressCountry':'ES'}}})
+    if folder=='articulos':
+        graph.append({'@type':'Article','headline':title,'description':description,'mainEntityOfPage':absolute,'author':{'@id':organization['@id']},'publisher':{'@id':organization['@id']},'inLanguage':'es'})
+    structured={'@context':'https://schema.org','@graph':graph}
+    social_meta=f'<meta property="og:locale" content="es_ES"><meta property="og:site_name" content="Surf Islas Canarias"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{esc(title)}"><meta name="twitter:description" content="{esc(description)}"><meta name="twitter:image" content="{esc(social_image)}">'
+    if canonical_path!=path: social_meta+='<meta name="robots" content="noindex,follow">'
     def versioned(asset):
         return prefix+asset+'?v='+sha256((ROOT/asset).read_bytes()).hexdigest()[:12]
     forecast_assets='<link rel="stylesheet" href="assets/css/forecast-notices-v2.css">' if path=='prevision.html' else ''
     island_hero_assets=f'<link rel="stylesheet" href="{prefix}assets/css/island-portal-v2.css"><script src="{prefix}assets/js/island-hero-slider-v1.js" defer></script><script src="{prefix}assets/js/island-portal-v1.js" defer></script>' if path.startswith('islas/') else ''
     html=f'''<!doctype html>
-<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#082d43"><meta name="description" content="{esc(description)}"><title>{esc(title)} · Surf Islas Canarias</title><meta property="og:title" content="{esc(title)} · Surf Islas Canarias"><meta property="og:description" content="{esc(description)}"><meta property="og:type" content="website"><meta property="og:url" content="{absolute}"><meta property="og:image" content="https://{B['domain']}/assets/img/hero.webp"><link rel="canonical" href="{absolute}"><link rel="icon" type="image/png" href="{prefix}assets/img/logo.png"><link rel="stylesheet" href="{versioned("assets/css/style.css")}">{f'<link rel="stylesheet" href="{prefix}assets/vendor/leaflet/leaflet.css"><script src="{prefix}assets/vendor/leaflet/leaflet.js" defer></script>' if map_enabled else ''}<script type="application/ld+json">{json.dumps(structured,ensure_ascii=False)}</script><script src="{versioned("assets/js/content.js")}" defer></script><script src="{versioned("assets/js/app.js")}" defer></script>{forecast_assets}{island_hero_assets}{'<link rel="stylesheet" href="assets/css/beach-map-v1.css">' if path=='spots.html' else ''}<link rel="stylesheet" href="{versioned("assets/css/footer-photo-credits.css")}"><link rel="stylesheet" href="{versioned("assets/css/sports-editorial.css")}"></head>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#082d43"><meta name="description" content="{esc(description)}"><title>{esc(title)} · Surf Islas Canarias</title><meta property="og:title" content="{esc(title)} · Surf Islas Canarias"><meta property="og:description" content="{esc(description)}"><meta property="og:type" content="{'article' if folder=='articulos' else 'website'}"><meta property="og:url" content="{absolute}"><meta property="og:image" content="{esc(social_image)}">{social_meta}<link rel="canonical" href="{absolute}"><link rel="icon" type="image/png" href="{prefix}assets/img/logo.png"><link rel="stylesheet" href="{versioned("assets/css/style.css")}">{f'<link rel="stylesheet" href="{prefix}assets/vendor/leaflet/leaflet.css"><script src="{prefix}assets/vendor/leaflet/leaflet.js" defer></script>' if map_enabled else ''}<script type="application/ld+json">{json.dumps(structured,ensure_ascii=False)}</script><script src="{versioned("assets/js/content.js")}" defer></script><script src="{versioned("assets/js/app.js")}" defer></script>{forecast_assets}{island_hero_assets}{'<link rel="stylesheet" href="assets/css/beach-map-v1.css">' if path=='spots.html' else ''}<link rel="stylesheet" href="{versioned("assets/css/footer-photo-credits.css")}"><link rel="stylesheet" href="{versioned("assets/css/sports-editorial.css")}"></head>
 <body data-root="{prefix or './'}"><a class="skip-link" href="#contenido">Saltar al contenido</a><div class="topbar"><div class="container"><span>CANARIAS · OLAS · VIENTO · COMUNIDAD</span><a href="{B['instagram']}" target="_blank" rel="noopener noreferrer">@surfislascanarias</a></div></div><header class="site-header"><div class="container header-inner"><a class="brand" href="{prefix}index.html"><img src="{prefix}assets/img/logo.png" width="58" height="58" alt=""><span>SURF ISLAS<small>CANARIAS</small></span></a><nav class="desktop-nav" aria-label="Navegación principal">{nav}</nav><button type="button" class="menu-button" aria-controls="site-menu" aria-expanded="false" aria-label="Abrir menú"><span class="menu-label">Menú</span><span class="menu-symbol" aria-hidden="true">☰</span></button></div><nav id="site-menu" class="site-menu container" aria-label="Todas las secciones">{menu}</nav></header><main id="contenido">{body}</main>
 <section class="community-cta"><div class="container"><div><p class="eyebrow">LA COMUNIDAD SIGUE EN EL AGUA</p><h2>Lo nuestro es el mar.</h2><p>Reports, eventos y cultura de las islas. Nos vemos en Surf Islas Canarias.</p></div><a class="button white" href="{B['instagram']}" target="_blank" rel="noopener noreferrer">Seguir en Instagram</a></div></section><footer class="site-footer"><div class="container footer-grid"><div><a class="brand footer-brand" href="{prefix}index.html"><img src="{prefix}assets/img/logo.png" alt="" width="56" height="56"><span>SURF ISLAS<small>CANARIAS</small></span></a><p>La comunidad canaria de surf.<br>Olas, viento y respeto por el territorio.</p></div><div><h3>Explora</h3><a href="{prefix}islas.html">Las ocho islas</a><a href="{prefix}spots.html">Spots y mapa</a><a href="{prefix}prevision.html">Previsión</a><a href="{prefix}modalidades.html">Modalidades</a></div><div><h3>Comunidad</h3><a href="{prefix}about.html">Sobre nosotros</a><a href="{prefix}proyectos.html">ANSA y LWF2027</a><a href="{prefix}campeonatos.html">Campeonatos</a><a href="{prefix}contact.html">Contacto y colaboración</a></div><div><h3>Encuéntranos</h3><a href="{B['instagram']}" target="_blank" rel="noopener noreferrer">Instagram</a><a href="{B['facebook']}" target="_blank" rel="noopener noreferrer">Facebook</a><a href="{B['tiktok']}" target="_blank" rel="noopener noreferrer">TikTok</a></div></div>{footer_photo_credits(body,path,prefix)}<div class="container footer-bottom"><span>© <span class="year">2026</span> Surf Islas Canarias</span><div><a href="{prefix}fuentes.html">Fuentes y créditos</a><a href="{prefix}privacidad.html">Privacidad</a></div></div></footer></body></html>'''
     p.write_text(html,encoding='utf-8')
@@ -365,7 +413,7 @@ page('404.html','Página no encontrada',intro('404','Esta ola no está aquí.','
 not_found=ROOT/'404.html'
 not_found.write_text(not_found.read_text().replace('<head>',f'<head><base href="https://{B["domain"]}/"><meta name="robots" content="noindex">'),encoding='utf-8')
 aliases={f'islas/{i["legacy"]}.html' for i in D['islands'] if i['legacy']!=i['id']}
-urls=[p.relative_to(ROOT).as_posix() for p in ROOT.rglob('*.html') if 'legacy' not in p.relative_to(ROOT).parts and p.name!='404.html' and p.stat().st_size>1 and p.relative_to(ROOT).as_posix() not in aliases]
+urls=[p.relative_to(ROOT).as_posix() for p in ROOT.rglob('*.html') if not set(p.relative_to(ROOT).parts).intersection({'legacy','assets','scripts'}) and p.name!='404.html' and p.stat().st_size>1 and p.relative_to(ROOT).as_posix() not in aliases]
 urls=['' if u=='index.html' else u for u in urls]
 (ROOT/'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+''.join(f'<url><loc>https://{B["domain"]}/{u}</loc><lastmod>{D["updated"]}</lastmod></url>' for u in sorted(urls))+'</urlset>')
 (ROOT/'robots.txt').write_text('User-agent: *\nAllow: /\nDisallow: /legacy/\nSitemap: https://'+B['domain']+'/sitemap.xml\n')
