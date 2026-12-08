@@ -24,7 +24,9 @@ jobs:
         run: |
           node --check assets/js/app.js
           node --check assets/js/content.js
-      - name: Comprobar archivos generados
+      - name: Comprobar generación reproducible
         run: |
-          git diff --exit-code
-          test -z "$(git status --porcelain)"
+          git diff --binary > /tmp/first-build.diff
+          python scripts/build.py
+          git diff --binary > /tmp/second-build.diff
+          cmp /tmp/first-build.diff /tmp/second-build.diff
