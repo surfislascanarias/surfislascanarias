@@ -43,6 +43,11 @@ jobs:
           python scripts/validate.py
           node --check assets/js/app.js
           node --check assets/js/content.js
+      - name: Optimize responsive images for production
+        run: |
+          python -m pip install Pillow==11.3.0
+          python scripts/optimize-production.py
+          node --check assets/js/island-hero-slider-v1.js
       - name: Setup Pages
         uses: actions/configure-pages@v5
       - name: Upload artifact

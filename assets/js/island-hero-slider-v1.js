@@ -14,10 +14,12 @@
     pause.textContent=playing?'Pausar':'Reproducir';
     pause.setAttribute('aria-label',playing?'Pausar fotografías':'Reproducir fotografías');
   };
+  const loadSlide=image=>{if(!image.dataset.src)return false;for(const key of ['sizes','srcset','src']){if(image.dataset[key]){image.setAttribute(key,image.dataset[key]);delete image.dataset[key]}}image.loading='eager';return true;};
   const move=direction=>{
     for(let offset=1;offset<slides.length;offset++){
       const index=(current+direction*offset+slides.length)%slides.length;
       const image=slides[index];
+      if(loadSlide(image)){image.addEventListener('load',()=>move(direction),{once:true});return;}
       if(!image.complete){image.loading='eager';return;}
       if(!image.naturalWidth)continue;
       slides[current].classList.remove('is-active');

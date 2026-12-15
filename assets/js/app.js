@@ -136,6 +136,7 @@
       }),{threshold:.15});
       cards.forEach(card=>observer.observe(card.frame));
     } else cards.forEach(card=>{card.visible=true;});
+    const loadSlide=image=>{if(!image.dataset.src)return false;for(const key of ['sizes','srcset','src']){if(image.dataset[key]){image.setAttribute(key,image.dataset[key]);delete image.dataset[key]}}image.loading='eager';return true;};
     const tick = () => {
       if(paused||document.hidden)return;
       const now=performance.now();
@@ -146,8 +147,9 @@
         if(link.matches(':focus-within')||(matchMedia('(hover: hover)').matches&&link.matches(':hover')))return;
         let next=(card.current+1)%card.slides.length;
         // Una imagen dañada no debe detener el resto del slideshow.
-        while(next!==card.current&&card.slides[next].complete&&!card.slides[next].naturalWidth)next=(next+1)%card.slides.length;
+        while(next!==card.current&&!card.slides[next].dataset.src&&card.slides[next].complete&&!card.slides[next].naturalWidth)next=(next+1)%card.slides.length;
         const image=card.slides[next];
+        if(loadSlide(image)){card.due=now+350;return;}
         if(next===card.current||!image.complete||!image.naturalWidth)return;
         card.slides[card.current].classList.remove('is-active');
         image.classList.add('is-active');
@@ -165,6 +167,6 @@
 
 // The public publisher image can fail or change; replace it with a local, original guide.
 document.querySelectorAll('img[data-cover-fallback]').forEach(img=>{
-  const fallback=()=>{const src=img.dataset.coverFallback;if(!src)return;delete img.dataset.coverFallback;img.removeAttribute('width');img.removeAttribute('height');img.alt=img.alt.replace('portada de la publicación enlazada','guía editorial de Surf Islas Canarias');img.src=src;img.closest('figure')?.classList.add('editorial-guide');};
+  const fallback=()=>{const src=img.dataset.coverFallback;if(!src)return;delete img.dataset.coverFallback;img.width=960;img.height=720;img.alt=img.alt.replace('portada de la publicación enlazada','guía editorial de Surf Islas Canarias');img.src=src;img.closest('figure')?.classList.add('editorial-guide');};
   img.addEventListener('error',fallback,{once:true});if(img.complete&&!img.naturalWidth)fallback();
 });
