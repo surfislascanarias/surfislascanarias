@@ -1,6 +1,6 @@
 # Actualización editorial de noticias
 
-La web se publica desde `surfislascanarias/surfislascanarias`, rama `main`, mediante el workflow `static.yml`. El workflow genera y valida el HTML antes del despliegue. Los datos se mantienen en `data/island-news.json` y `data/content.json`; no publicar editando solamente el HTML generado.
+La web se publica desde `surfislascanarias/surfislascanarias`, rama `main`, mediante el workflow `static.yml`. El workflow genera y valida el HTML antes del despliegue. El dominio principal usa también Cloudflare: incluir en cada publicación el HTML y los assets generados en la raíz y comprobar los checks de Cloudflare Pages y Workers Builds, además de GitHub Pages. Los datos se mantienen en `data/island-news.json` y `data/content.json`; no publicar editando solamente el HTML generado.
 
 ## Cobertura y comprobación
 
@@ -31,3 +31,5 @@ Antes de actualizar `main`, ejecutar `python scripts/build.py`, `python scripts/
 ## Incorporación del 16 de diciembre de 2026
 
 Se incorporaron siete publicaciones originales comprobadas: resultados de LPA Surf City, clasificación final de las Ligas PRO, Las Conchas, Eurokids, Punta Blanca Surf, Punta Blanca Bodyboard y primeros participantes del Quemao Class. Se revisó la distinción entre el calendario GWA 2027 y la parada de Gran Canaria aún marcada TBC. Los registros anteriores conservan sus fuentes sin atribuirles una nueva fecha de comprobación.
+
+En la comprobación final del 16 de diciembre, el listado GWA también marca Fuerteventura como TBC: ambas paradas canarias quedan provisionales. Se corrigió asimismo la isla de los Juegos Escolares de Playa Blanca de junio: la crónica sitúa la entrega de premios en Puerto del Rosario, Fuerteventura.

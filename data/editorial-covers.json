@@ -585,11 +585,6 @@
       "preview": null,
       "own": null
     },
-    "27736bc24936dd68": {
-      "fallback": "editorial/news-27736bc24936dd68.svg",
-      "preview": null,
-      "own": null
-    },
     "5f59b98865c2c136": {
       "fallback": "editorial/news-5f59b98865c2c136.svg",
       "preview": null,
@@ -686,6 +681,11 @@
     },
     "bca114375ab8b6b8": {
       "fallback": "editorial/news-bca114375ab8b6b8.svg",
+      "preview": null,
+      "own": null
+    },
+    "e15c2c02a60129ea": {
+      "fallback": "editorial/news-e15c2c02a60129ea.svg",
       "preview": null,
       "own": null
     }

@@ -295,14 +295,20 @@
     "eventId": "bocabarranco-junior-2026"
   },
   {
-    "island": "lanzarote",
+    "island": "fuerteventura",
     "date": "2026-06-18",
     "title": "Juegos Escolares de Canarias de Surf 2026",
-    "text": "La selección de Gran Canaria alcanzó la primera posición. Consulta la crónica de la Federación Canaria.",
+    "text": "Gran Canaria ganó la clasificación por equipos, por delante de Tenerife y Fuerteventura. La crónica federativa sitúa la competición en el Arenal de Playa Blanca y la entrega de premios en el Club Náutico de Puerto del Rosario, Fuerteventura.",
     "url": "https://fcsurf.es/noticias/resultados-campeonatos/gran-canaria-se-impone-en-los-juegos-escolares-de-canarias-celebrados-en-playa-blanca/",
     "publisher": "FCS",
     "type": "Resultado",
-    "eventId": "juegos-escolares-playa-blanca-2026"
+    "eventId": "juegos-escolares-playa-blanca-2026",
+    "reviewed": "2026-12-16",
+    "verification": "official",
+    "sports": [
+      "surf"
+    ],
+    "eventDateLabel": "Junio 2026; crónica publicada el 18 de junio"
   },
   {
     "island": "gran-canaria",
@@ -358,17 +364,17 @@
     "island": "fuerteventura",
     "date": null,
     "title": "Wingfoil 2027: Fuerteventura figura en el calendario mundial",
-    "text": "El calendario GWA sitúa Fuerteventura del 26 al 31 de julio de 2027 con Surf-Freestyle y FreeFly-Slalom. El programa y las inscripciones deben comprobarse en la ficha oficial de la prueba.",
-    "url": "https://www.wingfoilworldtour.com/new-destinations-and-three-world-titles-up-for-grabs-in-2027/",
+    "text": "El anuncio de temporada prevé Fuerteventura del 26 al 31 de julio de 2027 con Surf-Freestyle y FreeFly-Slalom. El listado actual de la GWA marca también esta parada como TBC, pendiente de confirmación definitiva.",
+    "url": "https://www.wingfoilworldtour.com/events/",
     "publisher": "GWA",
-    "type": "Calendario",
+    "type": "Calendario provisional",
     "eventId": "gwa-fuerteventura-2027",
     "reviewed": "2026-12-16",
     "verification": "official",
     "sports": [
       "wingfoil"
     ],
-    "eventDateLabel": "26–31 julio 2027; calendario publicado"
+    "eventDateLabel": "26–31 julio 2027; provisional (TBC)"
   },
   {
     "island": "gran-canaria",

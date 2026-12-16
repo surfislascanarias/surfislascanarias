@@ -887,15 +887,15 @@
       "island": "fuerteventura",
       "sport": "wingfoil",
       "category": "Wingfoil · World Tour",
-      "start": "2027-07-26",
-      "end": "2027-07-31",
-      "dateLabel": "26–31 julio 2027",
+      "start": null,
+      "end": null,
+      "dateLabel": "26–31 julio 2027 · provisional (TBC)",
       "place": "Fuerteventura",
-      "status": "Calendario internacional publicado",
-      "text": "Parada del circuito GWA 2027 con Surf-Freestyle y FreeFly-Slalom. Consulta la ficha del circuito para el programa y posibles cambios.",
-      "source": "https://www.wingfoilworldtour.com/events/gwa-wingfoil-world-cup-fuerteventura-2027",
-      "kind": "dated",
-      "reviewed": "2026-12-06"
+      "status": "Calendario provisional (TBC)",
+      "text": "El listado oficial de la GWA mantiene Fuerteventura como TBC para Surf-Freestyle y FreeFly-Slalom. Fechas previstas, pendientes de confirmación definitiva.",
+      "source": "https://www.wingfoilworldtour.com/events/",
+      "kind": "provisional",
+      "reviewed": "2026-12-16"
     },
     {
       "id": "gwa-gran-canaria-2027",
@@ -1092,18 +1092,18 @@
     {
       "id": "juegos-escolares-playa-blanca-2026",
       "name": "Juegos Escolares de Canarias de Surf 2026",
-      "island": "lanzarote",
+      "island": "fuerteventura",
       "sport": "surf",
       "category": "Surf escolar",
       "start": null,
       "end": null,
       "dateLabel": "Junio 2026 · resultados publicados",
-      "place": "Playa Blanca",
+      "place": "Arenal de Playa Blanca · Puerto del Rosario",
       "status": "Resultados publicados",
-      "text": "La selección de Gran Canaria alcanzó la primera posición. Consulta la crónica de la Federación Canaria.",
+      "text": "Gran Canaria ganó la clasificación por equipos, seguida de Tenerife y Fuerteventura. La competición y la entrega de premios se celebraron en Fuerteventura, según la crónica de la FCS.",
       "source": "https://fcsurf.es/noticias/resultados-campeonatos/gran-canaria-se-impone-en-los-juegos-escolares-de-canarias-celebrados-en-playa-blanca/",
       "kind": "archive",
-      "reviewed": "2026-12-06"
+      "reviewed": "2026-12-16"
     },
     {
       "id": "socorro-classic-2026",
