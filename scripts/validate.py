@@ -87,6 +87,22 @@ for group in covers.values():
         if item.get('preview') and not item['preview']['image'].startswith('https://'):errors.append('Vista previa no segura')
 for n in news:
     if n.get('eventId') and n['eventId'] not in {e['id'] for e in data['events']}:errors.append('Noticia con evento inexistente')
+    if n.get('verification')=='official':
+        from datetime import date
+        try:
+            reviewed=date.fromisoformat(n['reviewed'])
+            if n.get('date') and date.fromisoformat(n['date'])>reviewed:
+                errors.append(f'{n["title"]}: publicación posterior a la comprobación')
+        except (ValueError,KeyError):errors.append(f'{n["title"]}: comprobación sin fecha válida')
+        if not n.get('publisher') or not n.get('eventDateLabel') or not n['url'].startswith('https://'):
+            errors.append(f'{n["title"]}: faltan fuente, fecha del evento o enlace seguro')
+    if n.get('superseded') and not n['superseded'].startswith('https://'):
+        errors.append(f'{n["title"]}: enlace de actualización inválido')
+news_nodes=parse(ROOT/'blog.html').nodes
+for required in ('news-filters','news-results','news-search','news-island','news-sport','news-count','news-empty'):
+    if not any(a.get('id')==required for _,a in news_nodes):errors.append(f'Noticias: falta {required}')
+if len([1 for t,a in news_nodes if t=='article' and 'data-news-island' in a])!=len(news):
+    errors.append('Noticias: publicaciones incompletas en HTML')
 # Mapa de playas independiente, sin eliminar los spots ni sus filtros.
 spot_nodes=parse(ROOT/'spots.html').nodes
 beach_frames=[a for tag,a in spot_nodes if tag=='iframe' and a.get('src','').startswith('https://www.google.com/maps/d/embed?')]

@@ -115,3 +115,6 @@ h1,h2,h3{overflow-wrap:break-word}.hero{height:auto;min-height:640px;max-height:
 #costa,#naturaleza,#cultura{scroll-margin-top:96px}
 @media(max-width:800px){.island-hero-editorial{min-height:440px}.destination-story{grid-template-columns:1fr;gap:24px}.destination-chapter-alt .destination-story-copy{order:0}.destination-chapter{padding-block:48px}.destination-intro.destination-editorial{padding-block:48px}.destination-photo-break{grid-template-columns:1fr 1fr;gap:12px;padding-block:25px}.destination-photo-break .destination-photo img{height:clamp(135px,30vw,250px)}}
 @media(max-width:450px){.island-hero-editorial h1{font-size:clamp(2.7rem,12vw,4rem)}.destination-photo figcaption{padding:18px 9px 8px;font-size:.67rem}.destination-photo-break{gap:8px}.destination-story-copy>p:not(.eyebrow){font-size:1rem}}
+
+/* News desk: clear provenance, dates and accessible filters. */
+.news-editorial-note{margin-bottom:28px}.news-editorial-note h2{margin-bottom:18px}.news-editorial-note p{margin-top:12px;color:var(--muted)}.news-filters{margin-bottom:20px}.news-card .news-dates,.news-card .news-verification{margin-top:16px;font-size:.84rem}.news-verification{padding-left:12px;border-left:3px solid var(--ocean)}.news-card .source-link{margin-top:18px;margin-right:18px}.news-archive-heading{margin:55px 0 25px}

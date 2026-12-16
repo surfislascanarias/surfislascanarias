@@ -33,6 +33,27 @@
   const initMap=()=>{if(!byId('spot-map'))return;if(!window.L){byId('map-status').textContent='El mapa no está disponible. Puedes seguir usando las fichas de los spots.';return;}map=L.map('spot-map',{scrollWheelZoom:false}).setView([28.5,-16],7);let tileErrors=0;L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'}).on('tileerror',()=>{if(++tileErrors===3)byId('map-status').textContent='No se pudo cargar la cartografía. Las fichas del directorio siguen disponibles.';}).addTo(map);markers=L.layerGroup().addTo(map);refreshMap(activeSpots);};
   const focusSpot=id=>{const spot=data.spots.find(s=>s.id===id);if(!spot)return;if(!map){location.href=local('spots/'+encodeURIComponent(id)+'.html');return;}refreshMap([spot]);L.popup().setLatLng([spot.lat,spot.lon]).setContent(popupFor(spot)).openOn(map);byId('spot-map').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'center'});};
   document.querySelectorAll('[data-map-spot]').forEach(button=>button.addEventListener('click',()=>focusSpot(button.dataset.mapSpot)));
+  if(byId('news-filters')){
+    const form=byId('news-filters'), search=byId('news-search'), island=byId('news-island'), sport=byId('news-sport'), status=byId('news-status');
+    const cards=[...document.querySelectorAll('#news-results>[data-news-island]')];
+    const filter=()=>{
+      const q=normalize(search.value);let count=0;
+      cards.forEach(card=>{
+        const visible=(!q||normalize(card.textContent).includes(q))&&(!island.value||card.dataset.newsIsland===island.value)&&(!sport.value||card.dataset.newsSports.split(' ').includes(sport.value))&&(!status.value||card.dataset.newsStatus===status.value);
+        card.hidden=!visible;if(visible)count++;
+      });
+      byId('news-count').textContent=count+' '+(count===1?'publicación':'publicaciones')+' · más recientes primero; las que no tienen fecha constan al final.';
+      byId('news-empty').hidden=count>0;
+    };
+    form.hidden=false;
+    form.addEventListener('submit',e=>e.preventDefault());
+    form.addEventListener('reset',()=>setTimeout(filter,0));
+    search.addEventListener('input',filter);
+    [island,sport,status].forEach(el=>el.addEventListener('change',filter));
+    if(params.has('isla'))island.value=params.get('isla');
+    if(params.has('modalidad'))sport.value=params.get('modalidad');
+    filter();
+  }
   if(byId('spot-filters')){
     const search=byId('spot-search'),island=byId('spot-island'),sport=byId('spot-sport'),level=byId('spot-level');
     if(params.has('isla'))island.value=params.get('isla');if(params.has('modalidad'))sport.value=params.get('modalidad');

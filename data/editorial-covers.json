@@ -575,17 +575,6 @@
       },
       "own": null
     },
-    "d2d9bd640f46fa77": {
-      "fallback": "editorial/news-d2d9bd640f46fa77.svg",
-      "preview": {
-        "image": "https://fcsurf.es/wp-content/uploads/2026/02/Lanzarote-Quemao-Class_Campeones-de-la-9-edicion.webp",
-        "source": "https://fcsurf.es/noticias/campeonatos/conor-donegan-y-david-perez-campeones-de-la-9a-edicion-del-lanzarote-quemao-class/",
-        "width": 700,
-        "height": 467,
-        "title": "Conor Donegan Y David Pérez, Campeones De La 9ª Edición Del Lanzarote Quemao Class - Federación Canaria de Surfing"
-      },
-      "own": null
-    },
     "4820c3ae18740903": {
       "fallback": "editorial/news-4820c3ae18740903.svg",
       "preview": null,
@@ -663,6 +652,41 @@
         "height": 1080,
         "title": "Registrations open for the Euromaster and Eurokids at the Spring Surfest Las Américas Pro"
       },
+      "own": null
+    },
+    "08377fd5e3261393": {
+      "fallback": "editorial/news-08377fd5e3261393.svg",
+      "preview": null,
+      "own": null
+    },
+    "1a66e691e43ce6f7": {
+      "fallback": "editorial/news-1a66e691e43ce6f7.svg",
+      "preview": null,
+      "own": null
+    },
+    "4c64d0998e8137e7": {
+      "fallback": "editorial/news-4c64d0998e8137e7.svg",
+      "preview": null,
+      "own": null
+    },
+    "6c5bde38bc220863": {
+      "fallback": "editorial/news-6c5bde38bc220863.svg",
+      "preview": null,
+      "own": null
+    },
+    "3331366758a4e89a": {
+      "fallback": "editorial/news-3331366758a4e89a.svg",
+      "preview": null,
+      "own": null
+    },
+    "9489735dc2ac0709": {
+      "fallback": "editorial/news-9489735dc2ac0709.svg",
+      "preview": null,
+      "own": null
+    },
+    "bca114375ab8b6b8": {
+      "fallback": "editorial/news-bca114375ab8b6b8.svg",
+      "preview": null,
       "own": null
     }
   }

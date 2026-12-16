@@ -1,13 +1,127 @@
 [
   {
+    "island": "gran-canaria",
+    "date": "2026-12-13",
+    "title": "Luis Díaz y Lucía Machado ganan el Open LPA Surf City PRO",
+    "text": "La competición de La Cícer se resolvió el 11 de diciembre. Luis Díaz ganó la final masculina con 14,50 puntos y Lucía Machado la femenina con 13,74, según los resultados publicados por FESURF.",
+    "url": "https://www.fesurf.es/2026/12/13/luis-diaz-y-lucia-machado-conquistan-el-open-lpa-surf-city-pro-2026/",
+    "publisher": "FESURF",
+    "type": "Resultado",
+    "eventId": "lpa-surf-city-2026",
+    "sports": [
+      "surf"
+    ],
+    "eventDateLabel": "11 diciembre 2026; ventana anunciada del 11 al 13",
+    "reviewed": "2026-12-16",
+    "verification": "official"
+  },
+  {
+    "island": "gran-canaria",
+    "date": "2026-12-13",
+    "title": "Luis Díaz y Julieta Rodríguez-Villamil, campeones de las Ligas PRO 2026",
+    "text": "FESURF publica las clasificaciones finales tras el cierre de La Cícer. Luis Díaz conquista la Liga PRO Surfing.es y Julieta Rodríguez-Villamil la Liga PRO Iberdrola; Lucía Machado y Melania Suárez completan el podio femenino de la temporada.",
+    "url": "https://www.fesurf.es/2026/12/13/luis-diaz-y-julieta-rodriguez-villamil-campeones-de-las-ligas-pro-surfing-es-e-iberdrola-2026/",
+    "publisher": "FESURF",
+    "type": "Resultado",
+    "eventId": "lpa-surf-city-2026",
+    "sports": [
+      "surf"
+    ],
+    "eventDateLabel": "Temporada 2026; cierre en La Cícer el 11 diciembre",
+    "reviewed": "2026-12-16",
+    "verification": "official"
+  },
+  {
+    "island": "tenerife",
+    "date": "2026-12-13",
+    "title": "Las Conchas: Airam David Martín gana el título nacional Sub14",
+    "text": "El campeonato se celebró el 12 de diciembre en Santiago del Teide. Airam David Martín Rodríguez ganó el Sub14 mixto y el título de España; Damiano Bonazzi y Lucía González Santana vencieron en Sub18 masculino y femenino.",
+    "url": "https://www.fesurf.es/2026/12/13/airam-david-martin-rodriguez-campeon-de-espana-sub14-de-bodyboard-en-las-conchas/",
+    "publisher": "FESURF",
+    "type": "Resultado",
+    "eventId": "landmar-las-conchas-2026",
+    "sports": [
+      "bodyboard"
+    ],
+    "eventDateLabel": "12 diciembre 2026",
+    "reviewed": "2026-12-16",
+    "verification": "official"
+  },
+  {
+    "island": "tenerife",
+    "date": "2026-12-08",
+    "title": "Eurokids cierra en Las Américas con Mandozzi y Calderón como campeones Sub14",
+    "text": "La Federación Europea confirma los títulos Sub14 de Stefano Mandozzi y Nahia Calderón. Kelio Silva y Katarina Roth ganaron Sub12; Romeo Rigliaco y Eva Rico Basoa, Sub10. El campeonato cerró el Spring Surfest en Arona.",
+    "url": "https://www.eurosurfing.org/news/294-stefano-mandozzi-makes-eurokids-history-as-nahia-calderon-claims-the-u14-european-title-at-the-spring-surfest-las-americas-pro",
+    "publisher": "Federación Europea de Surf",
+    "type": "Resultado",
+    "eventId": "eurokids-2026",
+    "sports": [
+      "surf"
+    ],
+    "eventDateLabel": "5–8 diciembre 2026",
+    "reviewed": "2026-12-16",
+    "verification": "official"
+  },
+  {
+    "island": "tenerife",
+    "date": "2026-12-07",
+    "title": "Néstor García y Julieta Rodríguez-Villamil vencen en Punta Blanca",
+    "text": "FESURF confirma los resultados de la tercera prueba de las Ligas PRO, disputada el 6 y 7 de diciembre en Guía de Isora. Néstor García ganó con 14,60 puntos y Julieta Rodríguez-Villamil con 12,30.",
+    "url": "https://www.fesurf.es/2026/12/07/nestor-garcia-y-julieta-rodriguez-villamil-conquistan-punta-blanca-y-las-ligas-pro-ponen-rumbo-a-gran-canaria/",
+    "publisher": "FESURF",
+    "type": "Resultado",
+    "eventId": "punta-blanca-open-2026",
+    "sports": [
+      "surf"
+    ],
+    "eventDateLabel": "6–7 diciembre 2026",
+    "reviewed": "2026-12-16",
+    "verification": "official"
+  },
+  {
+    "island": "tenerife",
+    "date": "2026-12-07",
+    "title": "Alexandra Rinder y Álvaro Padrón ganan el bodyboard de Punta Blanca",
+    "text": "La última cita del Circuito Nacional 100 % Bodyboard absoluto terminó con las victorias de Alexandra Rinder, con 10,50 puntos, y Álvaro Padrón, con 12,55. La crónica federativa incluye las clasificaciones de ambas finales.",
+    "url": "https://www.fesurf.es/2026/12/07/alexandra-rinder-y-alvaro-padron-cierran-con-victoria-el-circuito-nacional-100-bodyboard-2026-en-punta-blanca/",
+    "publisher": "FESURF",
+    "type": "Resultado",
+    "eventId": "punta-blanca-open-2026",
+    "sports": [
+      "bodyboard"
+    ],
+    "eventDateLabel": "6–7 diciembre 2026",
+    "reviewed": "2026-12-16",
+    "verification": "official"
+  },
+  {
+    "island": "lanzarote",
+    "date": "2026-12-05",
+    "title": "Quemao Class anuncia sus primeros participantes para la décima edición",
+    "text": "La organización confirma a Conor Donegan, David Pérez, Lucas Chianca, Russell Bierke, Pierre-Louis Costes y Tanner McDaniel, entre otros. El evento de La Santa prevé 32 participantes por modalidad; el anuncio de nombres no fija una jornada de competición.",
+    "url": "https://quemaoclass.com/confirmados-los-primeros-competidores-para-la-10a-edicion-del-lanzarote-quemao-class",
+    "publisher": "Lanzarote Quemao Class",
+    "type": "Participantes confirmados",
+    "eventId": "quemao-class",
+    "sports": [
+      "surf",
+      "bodyboard"
+    ],
+    "eventDateLabel": "Periodo de espera: 17 noviembre 2026–27 mayo 2027",
+    "reviewed": "2026-12-16",
+    "verification": "official"
+  },
+  {
     "island": "tenerife",
     "date": "2026-12-05",
     "title": "Punta Blanca: nueva programación para el 6 y 7 de diciembre",
     "text": "La Federación Española anunció el 5 de diciembre que las pruebas masculinas de surf PRO y bodyboard nacional arrancarían el domingo 6 y las femeninas el lunes 7. Consulta las comunicaciones del campeonato.",
     "url": "https://www.fesurf.es/2026/12/05/todo-preparado-en-punta-blanca-para-una-nueva-cita-de-las-ligas-pro-surfing-es-e-iberdrola-2026/",
     "publisher": "FESURF",
-    "type": "Actualización",
-    "eventId": "punta-blanca-open-2026"
+    "type": "Archivo de convocatoria",
+    "eventId": "punta-blanca-open-2026",
+    "superseded": "https://www.fesurf.es/2026/12/07/nestor-garcia-y-julieta-rodriguez-villamil-conquistan-punta-blanca-y-las-ligas-pro-ponen-rumbo-a-gran-canaria/"
   },
   {
     "island": "tenerife",
@@ -26,11 +140,12 @@
     "text": "La cita de diciembre será el cierre de la temporada nacional. Surfing.es repasa también los eventos del festival de olas de 2026.",
     "url": "https://surfing.es/gran-canaria-decide-las-ligas-pro-de-surf-2026/",
     "publisher": "Surfing.es",
-    "type": "Noticia",
+    "type": "Archivo de convocatoria",
     "eventId": "lpa-surf-city-2026",
     "coverSources": [
       "https://surfing.es/gran-canaria-decide-las-ligas-pro-de-surf-2026/"
-    ]
+    ],
+    "superseded": "https://www.fesurf.es/2026/12/13/luis-diaz-y-lucia-machado-conquistan-el-open-lpa-surf-city-pro-2026/"
   },
   {
     "island": "tenerife",
@@ -63,11 +178,12 @@
     "text": "La convocatoria establece un periodo de espera y apunta a dos fines de semana de diciembre, sin fecha de competición definitiva.",
     "url": "https://www.fesurf.es/2026/11/20/el-landmar-hotels-las-conchas-cerrara-el-circuito-nacional-junior-de-bodyboard-2026-en-tenerife/",
     "publisher": "FESURF",
-    "type": "Noticia",
+    "type": "Archivo de convocatoria",
     "eventId": "landmar-las-conchas-2026",
     "coverSources": [
       "https://santiagodelteide.com/noticias/las-conchas-cerrara-el-circuito-nacional-junior-de-bodyboard/"
-    ]
+    ],
+    "superseded": "https://www.fesurf.es/2026/12/13/airam-david-martin-rodriguez-campeon-de-espana-sub14-de-bodyboard-en-las-conchas/"
   },
   {
     "island": "lanzarote",
@@ -125,7 +241,9 @@
     "eventId": "lpa-surf-city-2026",
     "coverSources": [
       "https://surfing.es/gran-canaria-decide-las-ligas-pro-de-surf-2026/"
-    ]
+    ],
+    "superseded": "https://www.fesurf.es/2026/12/13/luis-diaz-y-lucia-machado-conquistan-el-open-lpa-surf-city-pro-2026/",
+    "type": "Archivo de convocatoria"
   },
   {
     "island": "la-graciosa",
@@ -217,16 +335,6 @@
     "eventId": "quemao-class-9-2026"
   },
   {
-    "island": "lanzarote",
-    "date": "2026-02-25",
-    "title": "Lanzarote Quemao Class · 9.ª edición",
-    "text": "Conor Donegan ganó la modalidad de surf y David Pérez la de bodyboard, según la Federación Canaria.",
-    "url": "https://fcsurf.es/noticias/campeonatos/conor-donegan-y-david-perez-campeones-de-la-9a-edicion-del-lanzarote-quemao-class/",
-    "publisher": "FCS",
-    "type": "Resultado",
-    "eventId": "quemao-class-9-2026"
-  },
-  {
     "island": "gran-canaria",
     "date": "2025-12-22",
     "title": "Open LPA Surf City 2025",
@@ -250,21 +358,33 @@
     "island": "fuerteventura",
     "date": null,
     "title": "Wingfoil 2027: Fuerteventura figura en el calendario mundial",
-    "text": "La GWA ha publicado su programa de 2027 y sitúa la prueba majorera entre el 26 y el 31 de julio.",
+    "text": "El calendario GWA sitúa Fuerteventura del 26 al 31 de julio de 2027 con Surf-Freestyle y FreeFly-Slalom. El programa y las inscripciones deben comprobarse en la ficha oficial de la prueba.",
     "url": "https://www.wingfoilworldtour.com/new-destinations-and-three-world-titles-up-for-grabs-in-2027/",
     "publisher": "GWA",
     "type": "Calendario",
-    "eventId": "gwa-fuerteventura-2027"
+    "eventId": "gwa-fuerteventura-2027",
+    "reviewed": "2026-12-16",
+    "verification": "official",
+    "sports": [
+      "wingfoil"
+    ],
+    "eventDateLabel": "26–31 julio 2027; calendario publicado"
   },
   {
     "island": "gran-canaria",
     "date": null,
     "title": "Gran Canaria figura en el calendario GWA 2027",
-    "text": "La parada de julio está marcada como TBC, pendiente de confirmación.",
+    "text": "El anuncio de la temporada GWA propone el 20–24 de julio, pero el listado de eventos mantiene Gran Canaria como TBC. La parada continúa pendiente de confirmación definitiva.",
     "url": "https://www.wingfoilworldtour.com/events/",
     "publisher": "GWA",
     "type": "Calendario provisional",
-    "eventId": "gwa-gran-canaria-2027"
+    "eventId": "gwa-gran-canaria-2027",
+    "reviewed": "2026-12-16",
+    "verification": "official",
+    "sports": [
+      "wingfoil"
+    ],
+    "eventDateLabel": "20–24 julio 2027; provisional (TBC)"
   },
   {
     "island": "fuerteventura",
@@ -322,8 +442,9 @@
     "text": "La Federación Europea indicó que la competición de U10, U12 y U14 arrancaba el sábado 5 de diciembre en el marco del Spring Surfest.",
     "url": "https://eurosurfing.org/news/293-pablo-gutierrez-adelina-taylor-and-eduardo-acosta-crowned-european-masters-champions-at-the-spring-surfest-las-americas-pro-2026",
     "publisher": "Federación Europea de Surf",
-    "type": "Actualización",
-    "eventId": "eurokids-2026"
+    "type": "Archivo de convocatoria",
+    "eventId": "eurokids-2026",
+    "superseded": "https://www.eurosurfing.org/news/294-stefano-mandozzi-makes-eurokids-history-as-nahia-calderon-claims-the-u14-european-title-at-the-spring-surfest-las-americas-pro"
   },
   {
     "island": "tenerife",
@@ -332,7 +453,8 @@
     "text": "La Federación Europea confirma el festival en Arona del 25 de noviembre al 8 de diciembre, con las pruebas de máster y cantera durante la primera semana de diciembre.",
     "url": "https://www.eurosurfing.org/news/276-registrations-open-for-the-euromaster-and-eurokids-at-the-spring-surfest-las-americas-pro",
     "publisher": "Federación Europea de Surf",
-    "type": "Convocatoria",
-    "eventId": "las-americas-pro"
+    "type": "Archivo de convocatoria",
+    "eventId": "las-americas-pro",
+    "superseded": "https://www.eurosurfing.org/news/294-stefano-mandozzi-makes-eurokids-history-as-nahia-calderon-claims-the-u14-european-title-at-the-spring-surfest-las-americas-pro"
   }
 ]
