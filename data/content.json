@@ -700,12 +700,13 @@
       "dateLabel": "Ventana: 17 noviembre 2026–27 mayo 2027",
       "place": "La Santa · Tinajo",
       "status": "Periodo de espera oficial",
-      "text": "Evento invitacional condicionado por el oleaje. La página de información para competidores indica este periodo de espera. No equivale a una fecha de competición; el aviso verde oficial confirma la celebración.",
+    "text": "Evento invitacional condicionado por el oleaje. La página de información para competidores indica este periodo de espera. Alejo Valido y Jesé de Armas acceden mediante las wildcards del Chinijo Rules. No equivale a una fecha de competición; el aviso verde oficial confirma la celebración.",
       "source": "https://quemaoclass.com/informacioncompetidores",
       "kind": "waiting",
-      "reviewed": "2026-12-16",
+    "reviewed": "2026-12-17",
       "coverSources": [
-        "https://corporativa.turismolanzarote.com/el-lanzarote-quemao-class-presenta-su-10a-edicion-consolidado-como-referente-mundial-del-surf-y-el-bodyboard/"
+      "https://corporativa.turismolanzarote.com/el-lanzarote-quemao-class-presenta-su-10a-edicion-consolidado-como-referente-mundial-del-surf-y-el-bodyboard/",
+      "https://quemaoclass.com/alejo-valido-y-jese-de-armas-ganan-chinijo-rules-y-competiran-en-la-10a-edicion-del-lanzarote-quemao-class"
       ]
     },
     {

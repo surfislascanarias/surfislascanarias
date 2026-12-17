@@ -14,11 +14,11 @@
     "las-americas-pro": {
       "fallback": "editorial/las-americas-pro.svg",
       "preview": {
-        "image": "https://www.eurosurfing.org/images/2026/09/0.jpg",
-        "source": "https://www.eurosurfing.org/news/276-registrations-open-for-the-euromaster-and-eurokids-at-the-spring-surfest-las-americas-pro",
-        "width": 1920,
-        "height": 1080,
-        "title": "Registrations open for the Euromaster and Eurokids at the Spring Surfest Las Américas Pro"
+        "image": "https://www.eurosurfing.org/images/2026/23.jpg",
+        "source": "https://www.eurosurfing.org/news/294-stefano-mandozzi-makes-eurokids-history-as-nahia-calderon-claims-the-u14-european-title-at-the-spring-surfest-las-americas-pro",
+        "width": 5669,
+        "height": 3779,
+        "title": "Stefano Mandozzi makes Eurokids history as Nahia Calderón claims the U14 European title at the Spring Surfest Las Américas Pro"
       },
       "own": null
     },
@@ -41,33 +41,33 @@
     "lpa-surf-city-2026": {
       "fallback": "editorial/lpa-surf-city-2026.svg",
       "preview": {
-        "image": "https://www.fesurf.es/wp-content/uploads/2026/10/IMAGENES-WEB-USAR-scaled.jpg",
-        "source": "https://www.fesurf.es/2026/10/29/abiertas-las-inscripciones-para-el-open-lpa-surf-city-isla-de-gran-canaria-2026-nueva-cita-de-las-ligas-pro-surfing-es-e-iberdrola/",
+        "image": "https://www.fesurf.es/wp-content/uploads/2026/12/IMAGENES-WEB-USAR-5-scaled.jpg",
+        "source": "https://www.fesurf.es/2026/12/13/luis-diaz-y-lucia-machado-conquistan-el-open-lpa-surf-city-pro-2026/",
         "width": 2560,
         "height": 1920,
-        "title": "ABIERTAS LAS INSCRIPCIONES PARA EL OPEN LPA SURF CITY ISLA DE GRAN CANARIA 2026, NUEVA CITA DE LAS LIGAS PRO SURFING.ES E IBERDROLA - FESURF"
+        "title": "LUIS DÍAZ Y LUCÍA MACHADO CONQUISTAN EL OPEN LPA SURF CITY PRO 2026 - FESURF"
       },
       "own": null
     },
     "punta-blanca-open-2026": {
       "fallback": "editorial/punta-blanca-open-2026.svg",
       "preview": {
-        "image": "https://www.fesurf.es/wp-content/uploads/2026/12/IMAGENES-WEB-USAR-1-scaled.jpg",
-        "source": "https://www.fesurf.es/2026/12/05/todo-preparado-en-punta-blanca-para-una-nueva-cita-de-las-ligas-pro-surfing-es-e-iberdrola-2026/",
+        "image": "https://www.fesurf.es/wp-content/uploads/2026/12/DSC07331.jpg-scaled.jpeg",
+        "source": "https://www.fesurf.es/2026/12/07/nestor-garcia-y-julieta-rodriguez-villamil-conquistan-punta-blanca-y-las-ligas-pro-ponen-rumbo-a-gran-canaria/",
         "width": 2560,
-        "height": 1920,
-        "title": "TODO PREPARADO EN PUNTA BLANCA PARA UNA NUEVA CITA DE LAS LIGAS PRO SURFING.ES E IBERDROLA 2026 - FESURF"
+        "height": 1707,
+        "title": "NÉSTOR GARCÍA Y JULIETA RODRÍGUEZ-VILLAMIL CONQUISTAN PUNTA BLANCA Y LAS LIGAS PRO PONEN RUMBO A GRAN CANARIA - FESURF"
       },
       "own": null
     },
     "eurokids-2026": {
       "fallback": "editorial/eurokids-2026.svg",
       "preview": {
-        "image": "https://www.eurosurfing.org/images/2026/09/0.jpg",
-        "source": "https://www.eurosurfing.org/news/276-registrations-open-for-the-euromaster-and-eurokids-at-the-spring-surfest-las-americas-pro",
-        "width": 1920,
-        "height": 1080,
-        "title": "Registrations open for the Euromaster and Eurokids at the Spring Surfest Las Américas Pro"
+        "image": "https://www.eurosurfing.org/images/2026/23.jpg",
+        "source": "https://www.eurosurfing.org/news/294-stefano-mandozzi-makes-eurokids-history-as-nahia-calderon-claims-the-u14-european-title-at-the-spring-surfest-las-americas-pro",
+        "width": 5669,
+        "height": 3779,
+        "title": "Stefano Mandozzi makes Eurokids history as Nahia Calderón claims the U14 European title at the Spring Surfest Las Américas Pro"
       },
       "own": null
     },
@@ -117,13 +117,7 @@
     },
     "gwa-fuerteventura-2027": {
       "fallback": "editorial/gwa-fuerteventura-2027.svg",
-      "preview": {
-        "image": "https://www.wingfoilworldtour.com/wp-content/uploads/2026/10/descarga.jpeg",
-        "source": "https://www.wingfoilworldtour.com/events/gwa-wingfoil-world-cup-fuerteventura-2027",
-        "width": 2000,
-        "height": 400,
-        "title": "GWA Wingfoil World Cup Fuerteventura 2027 - GWA Wingfoil World Tour"
-      },
+      "preview": null,
       "own": null
     },
     "gwa-gran-canaria-2027": {
@@ -355,6 +349,94 @@
     }
   },
   "news": {
+    "f45a6614bafae085": {
+      "fallback": "editorial/news-f45a6614bafae085.svg",
+      "preview": {
+        "image": "https://quemaoclass.com/wp-content/uploads/2026/12/WILDCARDS-LANZAROTE-QUEMAO-CLASS-10a-EDICION-4-5-819x1024.jpg",
+        "source": "https://quemaoclass.com/alejo-valido-y-jese-de-armas-ganan-chinijo-rules-y-competiran-en-la-10a-edicion-del-lanzarote-quemao-class",
+        "width": 819,
+        "height": 1024,
+        "title": "ALEJO VALIDO Y JESÉ DE ARMAS GANAN CHINIJO RULES Y COMPETIRÁN EN LA 10ª EDICIÓN DEL LANZAROTE QUEMAO CLASS - LANZAROTE QUEMAO CLASS"
+      },
+      "own": null
+    },
+    "08377fd5e3261393": {
+      "fallback": "editorial/news-08377fd5e3261393.svg",
+      "preview": {
+        "image": "https://www.fesurf.es/wp-content/uploads/2026/12/IMAGENES-WEB-USAR-5-scaled.jpg",
+        "source": "https://www.fesurf.es/2026/12/13/luis-diaz-y-lucia-machado-conquistan-el-open-lpa-surf-city-pro-2026/",
+        "width": 2560,
+        "height": 1920,
+        "title": "LUIS DÍAZ Y LUCÍA MACHADO CONQUISTAN EL OPEN LPA SURF CITY PRO 2026 - FESURF"
+      },
+      "own": null
+    },
+    "1a66e691e43ce6f7": {
+      "fallback": "editorial/news-1a66e691e43ce6f7.svg",
+      "preview": {
+        "image": "https://www.fesurf.es/wp-content/uploads/2026/12/IMAGENES-WEB-USAR-7-scaled.jpg",
+        "source": "https://www.fesurf.es/2026/12/13/luis-diaz-y-julieta-rodriguez-villamil-campeones-de-las-ligas-pro-surfing-es-e-iberdrola-2026/",
+        "width": 2560,
+        "height": 1920,
+        "title": "LUIS DÍAZ Y JULIETA RODRÍGUEZ-VILLAMIL, CAMPEONES DE LAS LIGAS PRO SURFING.ES E IBERDROLA 2026 - FESURF"
+      },
+      "own": null
+    },
+    "4c64d0998e8137e7": {
+      "fallback": "editorial/news-4c64d0998e8137e7.svg",
+      "preview": {
+        "image": "https://www.fesurf.es/wp-content/uploads/2026/12/PODIO-SUB-14.jpg",
+        "source": "https://www.fesurf.es/2026/12/13/airam-david-martin-rodriguez-campeon-de-espana-sub14-de-bodyboard-en-las-conchas/",
+        "width": 2048,
+        "height": 1365,
+        "title": "AIRAM DAVID MARTÍN RODRÍGUEZ, CAMPEÓN DE ESPAÑA SUB14 DE BODYBOARD EN LAS CONCHAS - FESURF"
+      },
+      "own": null
+    },
+    "6c5bde38bc220863": {
+      "fallback": "editorial/news-6c5bde38bc220863.svg",
+      "preview": {
+        "image": "https://www.eurosurfing.org/images/2026/23.jpg",
+        "source": "https://www.eurosurfing.org/news/294-stefano-mandozzi-makes-eurokids-history-as-nahia-calderon-claims-the-u14-european-title-at-the-spring-surfest-las-americas-pro",
+        "width": 5669,
+        "height": 3779,
+        "title": "Stefano Mandozzi makes Eurokids history as Nahia Calderón claims the U14 European title at the Spring Surfest Las Américas Pro"
+      },
+      "own": null
+    },
+    "3331366758a4e89a": {
+      "fallback": "editorial/news-3331366758a4e89a.svg",
+      "preview": {
+        "image": "https://www.fesurf.es/wp-content/uploads/2026/12/DSC07331.jpg-scaled.jpeg",
+        "source": "https://www.fesurf.es/2026/12/07/nestor-garcia-y-julieta-rodriguez-villamil-conquistan-punta-blanca-y-las-ligas-pro-ponen-rumbo-a-gran-canaria/",
+        "width": 2560,
+        "height": 1707,
+        "title": "NÉSTOR GARCÍA Y JULIETA RODRÍGUEZ-VILLAMIL CONQUISTAN PUNTA BLANCA Y LAS LIGAS PRO PONEN RUMBO A GRAN CANARIA - FESURF"
+      },
+      "own": null
+    },
+    "9489735dc2ac0709": {
+      "fallback": "editorial/news-9489735dc2ac0709.svg",
+      "preview": {
+        "image": "https://www.fesurf.es/wp-content/uploads/2026/12/DSC06914.jpg-scaled.jpeg",
+        "source": "https://www.fesurf.es/2026/12/07/alexandra-rinder-y-alvaro-padron-cierran-con-victoria-el-circuito-nacional-100-bodyboard-2026-en-punta-blanca/",
+        "width": 2560,
+        "height": 1707,
+        "title": "ALEXANDRA RINDER Y ÁLVARO PADRÓN CIERRAN CON VICTORIA EL CIRCUITO NACIONAL 100 % BODYBOARD 2026 EN PUNTA BLANCA - FESURF"
+      },
+      "own": null
+    },
+    "bca114375ab8b6b8": {
+      "fallback": "editorial/news-bca114375ab8b6b8.svg",
+      "preview": {
+        "image": "https://quemaoclass.com/wp-content/uploads/2026/12/2.22.2026-FOTOGRAFIAS-ACCION-20-1024x683.jpg",
+        "source": "https://quemaoclass.com/confirmados-los-primeros-competidores-para-la-10a-edicion-del-lanzarote-quemao-class",
+        "width": 1024,
+        "height": 683,
+        "title": "CONFIRMADOS LOS PRIMEROS COMPETIDORES PARA LA 10ª EDICIÓN DEL LANZAROTE QUEMAO CLASS - LANZAROTE QUEMAO CLASS"
+      },
+      "own": null
+    },
     "6782f26e2098a8de": {
       "fallback": "editorial/news-6782f26e2098a8de.svg",
       "preview": {
@@ -585,6 +667,11 @@
       "preview": null,
       "own": null
     },
+    "e15c2c02a60129ea": {
+      "fallback": "editorial/news-e15c2c02a60129ea.svg",
+      "preview": null,
+      "own": null
+    },
     "5f59b98865c2c136": {
       "fallback": "editorial/news-5f59b98865c2c136.svg",
       "preview": null,
@@ -647,46 +734,6 @@
         "height": 1080,
         "title": "Registrations open for the Euromaster and Eurokids at the Spring Surfest Las Américas Pro"
       },
-      "own": null
-    },
-    "08377fd5e3261393": {
-      "fallback": "editorial/news-08377fd5e3261393.svg",
-      "preview": null,
-      "own": null
-    },
-    "1a66e691e43ce6f7": {
-      "fallback": "editorial/news-1a66e691e43ce6f7.svg",
-      "preview": null,
-      "own": null
-    },
-    "4c64d0998e8137e7": {
-      "fallback": "editorial/news-4c64d0998e8137e7.svg",
-      "preview": null,
-      "own": null
-    },
-    "6c5bde38bc220863": {
-      "fallback": "editorial/news-6c5bde38bc220863.svg",
-      "preview": null,
-      "own": null
-    },
-    "3331366758a4e89a": {
-      "fallback": "editorial/news-3331366758a4e89a.svg",
-      "preview": null,
-      "own": null
-    },
-    "9489735dc2ac0709": {
-      "fallback": "editorial/news-9489735dc2ac0709.svg",
-      "preview": null,
-      "own": null
-    },
-    "bca114375ab8b6b8": {
-      "fallback": "editorial/news-bca114375ab8b6b8.svg",
-      "preview": null,
-      "own": null
-    },
-    "e15c2c02a60129ea": {
-      "fallback": "editorial/news-e15c2c02a60129ea.svg",
-      "preview": null,
       "own": null
     }
   }
