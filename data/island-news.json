@@ -1,5 +1,21 @@
 [
   {
+    "island": "tenerife",
+    "date": null,
+    "title": "El Médano anuncia clínicas de windsurf para febrero y marzo de 2027",
+    "text": "Wind Center Playa Surf confirma una experiencia de windsurf con Nico Prien del 14 al 20 de febrero y una clínica de Fabio Calò del 24 al 29 de marzo de 2027. Ambas se celebran en El Médano; la primera está dirigida a nivel intermedio-avanzado y la segunda a todos los niveles.",
+    "url": "https://windcenterplayasurf.com/es/clinicas/",
+    "publisher": "Wind Center Playa Surf",
+    "type": "Clínica / formación",
+    "sports": [
+      "windsurf",
+      "wingfoil"
+    ],
+    "eventDateLabel": "El Médano, Tenerife: Nico Prien, 14–20 febrero 2027; Fabio Calò, 24–29 marzo 2027. La fuente no muestra fecha de publicación.",
+    "reviewed": "2026-12-17",
+    "verification": "official"
+  },
+  {
     "island": "lanzarote",
     "date": "2026-12-14",
     "title": "Alejo Valido y Jesé de Armas obtienen las wildcards del Chinijo Rules para el Quemao Class",
