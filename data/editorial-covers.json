@@ -349,6 +349,11 @@
     }
   },
   "news": {
+    "dc5aa963c0a91ad0": {
+      "fallback": "editorial/news-dc5aa963c0a91ad0.svg",
+      "preview": null,
+      "own": null
+    },
     "f45a6614bafae085": {
       "fallback": "editorial/news-f45a6614bafae085.svg",
       "preview": {
