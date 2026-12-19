@@ -1,5 +1,22 @@
 [
   {
+    "island": "fuerteventura",
+    "date": "2026-12-18",
+    "title": "La PWA prevé el regreso del Grand Slam de Fuerteventura en 2027",
+    "text": "La PWA incluye el regreso del Fuerteventura PWA Grand Slam en su calendario 2027, con Slalom X y Freestyle. El organismo advierte que el programa es tentativo y que el calendario final se confirmará a comienzos de enero; la publicación no detalla fechas, sede ni apertura de inscripciones.",
+    "url": "https://www.pwaworldtour.com/news/detail/2027-pwa-world-tour-calendar/",
+    "publisher": "PWA World Tour",
+    "type": "Calendario provisional",
+    "eventId": "pwa-fuerteventura-2027",
+    "sports": [
+      "windsurf",
+      "foil"
+    ],
+    "eventDateLabel": "Fuerteventura · 2027; fechas, sede e inscripciones pendientes de confirmación oficial.",
+    "reviewed": "2026-12-19",
+    "verification": "official"
+  },
+  {
     "island": "lanzarote",
     "date": "2026-12-16",
     "title": "Maya Gysler y Stanisław Trepczyński ganan los iQFOiL Games de Lanzarote",
