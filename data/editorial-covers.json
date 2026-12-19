@@ -351,6 +351,11 @@
       "fallback": "editorial/iqfoil-lanzarote-2026.svg",
       "preview": null,
       "own": null
+    },
+    "pwa-fuerteventura-2027": {
+      "fallback": "editorial/pwa-fuerteventura-2027.svg",
+      "preview": null,
+      "own": null
     }
   },
   "news": {
@@ -748,6 +753,11 @@
     },
     "8a112246a377f85e": {
       "fallback": "editorial/iqfoil-lanzarote-2026.svg",
+      "preview": null,
+      "own": null
+    },
+    "pwa-fuerteventura-2027-20261218": {
+      "fallback": "editorial/pwa-fuerteventura-2027.svg",
       "preview": null,
       "own": null
     }
