@@ -651,6 +651,25 @@
   ],
   "events": [
     {
+      "id": "pwa-fuerteventura-2027",
+      "name": "Fuerteventura PWA Grand Slam 2027",
+      "island": "fuerteventura",
+      "sport": "windsurf",
+      "category": "Windsurf · PWA",
+      "start": null,
+      "end": null,
+      "dateLabel": "2027 · fechas y sede pendientes de confirmación",
+      "place": "Fuerteventura",
+      "status": "Calendario tentativo",
+      "text": "La PWA anuncia el regreso previsto de la cita de Fuerteventura con Slalom X y Freestyle. El calendario continúa sujeto a cambios y la publicación no aporta fecha, sede concreta ni inscripción.",
+      "source": "https://www.pwaworldtour.com/news/detail/2027-pwa-world-tour-calendar/",
+      "kind": "provisional",
+      "reviewed": "2026-12-19",
+      "editorialPriority": 8,
+      "editorialGuideLocated": true,
+      "editorialNote": "Calendario PWA publicado el 18 de diciembre de 2026; la PWA prevé confirmar su programa final a comienzos de enero."
+    },
+    {
       "id": "fronton-king-2026",
       "name": "Gran Canaria Frontón King 2026",
       "island": "gran-canaria",
