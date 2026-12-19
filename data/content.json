@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-19",
   "brand": {
     "name": "Surf Islas Canarias",
     "instagram": "https://www.instagram.com/surfislascanarias/",
@@ -700,13 +700,13 @@
       "dateLabel": "Ventana: 17 noviembre 2026–27 mayo 2027",
       "place": "La Santa · Tinajo",
       "status": "Periodo de espera oficial",
-    "text": "Evento invitacional condicionado por el oleaje. La página de información para competidores indica este periodo de espera. Alejo Valido y Jesé de Armas acceden mediante las wildcards del Chinijo Rules. No equivale a una fecha de competición; el aviso verde oficial confirma la celebración.",
+      "text": "Evento invitacional condicionado por el oleaje. La página de información para competidores indica este periodo de espera. Alejo Valido y Jesé de Armas acceden mediante las wildcards del Chinijo Rules. No equivale a una fecha de competición; el aviso verde oficial confirma la celebración.",
       "source": "https://quemaoclass.com/informacioncompetidores",
       "kind": "waiting",
-    "reviewed": "2026-12-17",
+      "reviewed": "2026-12-17",
       "coverSources": [
-      "https://corporativa.turismolanzarote.com/el-lanzarote-quemao-class-presenta-su-10a-edicion-consolidado-como-referente-mundial-del-surf-y-el-bodyboard/",
-      "https://quemaoclass.com/alejo-valido-y-jese-de-armas-ganan-chinijo-rules-y-competiran-en-la-10a-edicion-del-lanzarote-quemao-class"
+        "https://corporativa.turismolanzarote.com/el-lanzarote-quemao-class-presenta-su-10a-edicion-consolidado-como-referente-mundial-del-surf-y-el-bodyboard/",
+        "https://quemaoclass.com/alejo-valido-y-jese-de-armas-ganan-chinijo-rules-y-competiran-en-la-10a-edicion-del-lanzarote-quemao-class"
       ]
     },
     {
@@ -1393,6 +1393,25 @@
       "source": "https://www.fesurf.es/competicion-2026/",
       "kind": "watch",
       "reviewed": "2026-12-06"
+    },
+    {
+      "id": "iqfoil-lanzarote-2026",
+      "name": "Lanzarote iQFOiL International Games #5 2026",
+      "island": "lanzarote",
+      "sport": "windsurf",
+      "category": "Windsurf olímpico / foil",
+      "start": "2026-12-11",
+      "end": "2026-12-16",
+      "dateLabel": "11–16 diciembre 2026",
+      "place": "Marina Rubicón · Playa Blanca",
+      "status": "Resultados publicados",
+      "text": "Maya Gysler y Stanisław Trepczyński ganaron las categorías femenina y masculina. La clase iQFOiL publicó los podios finales tras cinco jornadas de competición.",
+      "source": "https://www.iqfoilclassofficial.org/post/iqfoil-international-games-5-lanzarote-maya-gysler-and-stanis%C5%82aw-trepczy%C5%84ski-take-the-titles",
+      "kind": "archive",
+      "reviewed": "2026-12-19",
+      "editorialPriority": 4,
+      "editorialGuideLocated": true,
+      "editorialNote": "Resultado definitivo verificado en la clase internacional iQFOiL."
     }
   ],
   "forecastLocations": [
