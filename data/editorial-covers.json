@@ -346,6 +346,11 @@
       "fallback": "editorial/punta-blanca-masters-2026.svg",
       "preview": null,
       "own": null
+    },
+    "iqfoil-lanzarote-2026": {
+      "fallback": "editorial/iqfoil-lanzarote-2026.svg",
+      "preview": null,
+      "own": "editorial/iqfoil-lanzarote-2026.svg"
     }
   },
   "news": {
