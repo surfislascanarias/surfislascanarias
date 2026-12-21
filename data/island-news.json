@@ -398,11 +398,17 @@
     "island": "gran-canaria",
     "date": "2026-06-15",
     "title": "Gran Canaria Longboard Challenge 2026",
-    "text": "Primera prueba del circuito nacional de longboard, celebrada en el marco del Gran Canaria Surf Fest.",
+    "text": "La primera parada nacional se disputó en La Cícer durante el Gran Canaria Surf Fest, con finales el 14 de junio. Open M: Nicolás García, Jon Garmendia y Martín García; Open F: Mía Ramakers, Lorena Mazzola y Taisiia Bykova. Sub18: Martín García, Matías Plumed y Ubai Medina. Máster M: Jaran Rodríguez, Francisco Domínguez y Tony Araya; Máster F: Claudia Luchetta y Mercedes Peña; Gran Máster: Tony Araya y Carlos Siverio.",
     "url": "https://fcsurf.es/noticias/resultados-campeonatos/el-gran-canaria-longboard-challenge-2026-inaugura-el-circuito-nacional-de-longboard-con-un-gran-fin-de-semana-de-competicion-en-la-cicer/",
     "publisher": "FCS",
     "type": "Resultado",
-    "eventId": "gc-longboard-challenge-2026"
+    "eventId": "gc-longboard-challenge-2026",
+    "sports": [
+      "longboard"
+    ],
+    "eventDateLabel": "12–14 junio 2026 · programa; finales el 14",
+    "reviewed": "2026-12-21",
+    "verification": "official"
   },
   {
     "island": "tenerife",
@@ -1346,5 +1352,120 @@
     "eventDateLabel": "Temporada 2026 · Gáldar, 13–15 noviembre; Punta Blanca, 6–7 diciembre; Las Conchas, 12 diciembre",
     "reviewed": "2026-12-21",
     "verification": "official"
+  },
+  {
+    "island": "tenerife",
+    "date": "2026-10-13",
+    "title": "Adriana Hidalgo logra el doblete en el Socorro Classic; Kalani da Silva gana el Open masculino",
+    "text": "La crónica federativa del 13 de octubre confirma las finales del día 12. Open masculino: Kalani da Silva, Alejo Valido y Stefano Mandozzi; femenino: Adriana Hidalgo, Lilias Tebbai y Enara Palacios. Nacional Junior, Sub18 M: Marco Albacete, Daniel Román y Alejo Valido; F: Adriana Hidalgo, Ana Piñón e Inés Marta Kramna. Sub16 M: Samuele Agliani, Gonzalo Trapero y Santiago Delgado; F: Nadia Nalesso, Martina Pertega y Emma Ridolfini. Sub14 M: Stefano Mandozzi, Gael Rivera e Izan Calvo; F: Mía Álvarez, Lara Rico y Mariana Simik. Son resultados de la prueba, no de la general del circuito.",
+    "url": "https://www.fesurf.es/2026/10/13/marco-albacete-y-adriana-hidalgo-destacan-en-el-socorro-classic-junior-surfing-series/",
+    "publisher": "Federación Española de Surfing",
+    "type": "Resultado · archivo",
+    "eventId": "socorro-open-canarias-2026",
+    "sports": [
+      "surf"
+    ],
+    "eventDateLabel": "11–12 octubre 2026 · El Socorro; finales el 12",
+    "reviewed": "2026-12-21",
+    "verification": "official"
+  },
+  {
+    "island": "tenerife",
+    "date": "2026-10-07",
+    "title": "Margaux Vieuge y Antonio Dantas ganan la parada europea de longboard en El Socorro",
+    "text": "La ESF confirma el triunfo de Margaux Vieuge y Antonio Dantas en Open, y de Vieuge y Reggie Roynon en las divisiones júnior. Dantas superó a Rodrigo Sphaier y Roynon a Rowan Curbishley en sus finales. Vieuge venció a Puddiphatt en júnior. La crónica europea del 7 de octubre confirma las finales dentro del programa anunciado del 6 al 8; no publica todos los terceros puestos.",
+    "url": "https://www.eurosurfing.org/news/89-etl/281-margaux-vieuge-claims-a-double-title-as-antonio-dantas-and-reggie-roynon-triumph-at-the-socorro-classic",
+    "publisher": "European Surfing Federation",
+    "type": "Resultado · archivo",
+    "eventId": "socorro-classic-2026",
+    "sports": [
+      "longboard"
+    ],
+    "eventDateLabel": "6–8 octubre 2026 · ventana anunciada; finales comunicadas el 7",
+    "reviewed": "2026-12-21",
+    "verification": "official"
+  },
+  {
+    "island": "tenerife",
+    "date": "2026-10-11",
+    "title": "Luana Dourado y Ricardo Rosmaninho vencen en el ETB del Socorro Classic",
+    "text": "El Open masculino terminó con Ricardo Rosmaninho, Amaury Lavernhe y Álvaro Padrón en el podio; el femenino, con Luana Dourado, Teresa Padilla Miranda y Teresa Padrela. En Pro Junior masculino: Vicente Campos, Ezequiel Bello y Nóbrega; femenino: Dourado, Carolina Dias y Teotonio. Fabien Thazar ganó Dropknee; Regalado fue tercero y Valladares cuarto. La crónica no identifica al segundo clasificado de Dropknee. La ESF confirmó los resultados el 12 de octubre.",
+    "url": "https://socorroclassic.com/actualidad/dourado-revalida-titulo-y-firma-el-doblete-en-el-bodyboard-europe-del-socorro-classic/",
+    "publisher": "Socorro Classic",
+    "type": "Resultado · archivo",
+    "eventId": "socorro-classic-2026",
+    "sports": [
+      "bodyboard"
+    ],
+    "eventDateLabel": "7–10 octubre 2026 · El Socorro; programa oficial",
+    "reviewed": "2026-12-21",
+    "verification": "official"
+  },
+  {
+    "island": "tenerife",
+    "date": "2026-10-19",
+    "title": "La Tembladera gana el Interclubes que cerró el Socorro Classic",
+    "text": "El club La Tembladera encabezó la clasificación por equipos; La Bajeta y Punta Blanca completaron el podio. La competición invitacional reunió surf, bodyboard y longboard en El Socorro, dentro del fin de semana de cierre del festival. La organización publicó el balance el 19 de octubre.",
+    "url": "https://socorroclassic.com/actualidad/campeonato-interclubes-cierre-socorro-classic-2026/",
+    "publisher": "Socorro Classic",
+    "type": "Resultado · archivo",
+    "eventId": "socorro-classic-2026",
+    "sports": [
+      "surf",
+      "bodyboard",
+      "longboard"
+    ],
+    "eventDateLabel": "17–18 octubre 2026 · Playa de El Socorro (programa)",
+    "reviewed": "2026-12-21",
+    "verification": "official"
+  },
+  {
+    "island": "tenerife",
+    "date": null,
+    "title": "Nadia Nalesso lidera el ranking provisional de la Junior Surfing Series 2026",
+    "text": "El PDF de FESurfing incluye la parada de El Socorro y ordena la general por los tres mejores resultados. Primeros tres, con puntos: Sub18 M, Marco Albacete (2.610), Alejo Valido (2.400), Daniel Román (1.870); F, Julieta Rodríguez-Villamil (2.860), Adriana Hidalgo (2.730), Daniela Alonso (2.260). Sub16 M, Ander Mendiluze (2.400), Gonzalo Trapero (2.220), Teo García (2.140); F, Nadia Nalesso (2.225), Ane Illarramendi (2.220), Oihane Goñi (2.000). Sub14 M, Stefano Mandozzi (3.000), Gael Rivera (2.580), Izan Calvo (2.460); F, Lara Rico (3.000), Mía Álvarez (2.720), Mariana Simik (1.955). La federación identifica el documento como final provisional, no definitivo.",
+    "url": "https://www.fesurf.es/wp-content/uploads/2026/12/2026RANKING_FESURFING_JUNIOR_SERIES_FINAL_PROVISIONAL.pdf",
+    "publisher": "Federación Española de Surfing",
+    "type": "Resultado provisional",
+    "eventId": "socorro-classic-2026",
+    "sports": [
+      "surf"
+    ],
+    "eventDateLabel": "Temporada nacional 2026 · incluye El Socorro",
+    "reviewed": "2026-12-21",
+    "verification": "official"
+  },
+  {
+    "island": "gran-canaria",
+    "date": null,
+    "title": "Mía Ramakers encabeza la general provisional del longboard nacional 2026",
+    "text": "El ranking nacional de FESurfing incluye la prueba de La Cícer. Primeros tres Open M: Nicolás García (2.762 puntos), Martín García (2.256), Jon Garmendia (2.060); Joel Rodríguez es cuarto (1.787). Open F: Mía Ramakers (3.032), Kenia López (1.534) y Julieta Rodríguez-Villamil (1.200). En Sub18, Martín García, Ramakers y Matías Plumed ocupan las tres primeras posiciones. Los líderes de las otras divisiones son Tony Araya en Máster M y Gran Máster, Claudia Luchetta en Máster F y Ricardo Fernández Palomeque en Kahuna. El PDF recoge las siete categorías; la clasificación continúa siendo provisional.",
+    "url": "https://www.fesurf.es/wp-content/uploads/2026/11/2026RANKING_FESURFING_LONGBOARD_FINAL_PROVISIONALv2.pdf",
+    "publisher": "Federación Española de Surfing",
+    "type": "Resultado provisional",
+    "eventId": "gc-longboard-challenge-2026",
+    "sports": [
+      "longboard"
+    ],
+    "eventDateLabel": "Temporada nacional 2026 · incluye Gran Canaria",
+    "reviewed": "2026-12-21",
+    "verification": "official"
+  },
+  {
+    "island": "tenerife",
+    "date": null,
+    "title": "Archivo de la convocatoria del Campeonato de Canarias Surf Open en El Socorro",
+    "text": "La convocatoria anunciaba las categorías Open masculina y femenina para el 11 y 12 de octubre, con licencia federativa y plazas limitadas. La competición terminó el 12 de octubre; las inscripciones de esa edición forman parte del archivo. Consulta la crónica de resultados vinculada.",
+    "url": "https://socorroclassic.com/campeonato-de-canarias-surf-open/",
+    "publisher": "Socorro Classic",
+    "type": "Archivo de convocatoria",
+    "eventId": "socorro-open-canarias-2026",
+    "sports": [
+      "surf"
+    ],
+    "eventDateLabel": "11–12 octubre 2026 · convocatoria original",
+    "reviewed": "2026-12-21",
+    "verification": "official",
+    "superseded": "https://www.fesurf.es/2026/10/13/marco-albacete-y-adriana-hidalgo-destacan-en-el-socorro-classic-junior-surfing-series/"
   }
 ]
