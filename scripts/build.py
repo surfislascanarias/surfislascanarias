@@ -200,7 +200,8 @@ def verified_news_card(n):
     stamp=n.get('date') or 'Fecha de publicación no registrada'
     key=sha256((n['url']+'\n'+n['title']).encode()).hexdigest()[:16]
     media=cover_markup(EDITORIAL_COVERS['news'][key],n['title'],n['url'])
-    related=f'<a class="underlink" href="eventos/{esc(n["eventId"])}.html">Ficha del campeonato</a>' if n.get('eventId') else ''
+    related_label="Ficha de la actividad" if label.startswith(("Clínica", "Jornada")) else "Ficha del campeonato"
+    related=f'<a class="underlink" href="eventos/{esc(n["eventId"])}.html">{related_label}</a>' if n.get('eventId') else ''
     event=next((e for e in D['events'] if e['id']==n.get('eventId')),None)
     sports=n.get('sports') or ([event['sport']] if event else [])
     details=f'<p class="micro news-dates">Fecha del evento: {esc(n["eventDateLabel"])}</p>' if n.get('eventDateLabel') else ''

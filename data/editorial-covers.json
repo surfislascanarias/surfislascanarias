@@ -356,6 +356,51 @@
       "fallback": "editorial/pwa-fuerteventura-2027.svg",
       "preview": null,
       "own": null
+    },
+    "vgr-sup-navidad-29-2026": {
+      "fallback": "editorial/vgr-sup-navidad-29-2026.svg",
+      "preview": null,
+      "own": null
+    },
+    "vgr-sup-navidad-30-2026": {
+      "fallback": "editorial/vgr-sup-navidad-30-2026.svg",
+      "preview": null,
+      "own": null
+    },
+    "lanzarote-active-week-enero-2027": {
+      "fallback": "editorial/lanzarote-active-week-enero-2027.svg",
+      "preview": null,
+      "own": null
+    },
+    "lanzarote-active-week-febrero-2027": {
+      "fallback": "editorial/lanzarote-active-week-febrero-2027.svg",
+      "preview": null,
+      "own": null
+    },
+    "tom-brendt-tenerife-marzo-1-2027": {
+      "fallback": "editorial/tom-brendt-tenerife-marzo-1-2027.svg",
+      "preview": null,
+      "own": null
+    },
+    "tom-brendt-tenerife-marzo-2-2027": {
+      "fallback": "editorial/tom-brendt-tenerife-marzo-2-2027.svg",
+      "preview": null,
+      "own": null
+    },
+    "tom-brendt-tenerife-junio-2027": {
+      "fallback": "editorial/tom-brendt-tenerife-junio-2027.svg",
+      "preview": null,
+      "own": null
+    },
+    "tom-brendt-lanzarote-mayo-2027": {
+      "fallback": "editorial/tom-brendt-lanzarote-mayo-2027.svg",
+      "preview": null,
+      "own": null
+    },
+    "tom-brendt-lanzarote-junio-2027": {
+      "fallback": "editorial/tom-brendt-lanzarote-junio-2027.svg",
+      "preview": null,
+      "own": null
     }
   },
   "news": {
@@ -758,6 +803,26 @@
     },
     "d4b659a13e861cf0": {
       "fallback": "editorial/pwa-fuerteventura-2027.svg",
+      "preview": null,
+      "own": null
+    },
+    "73f6f142a6e7d772": {
+      "fallback": "editorial/news-73f6f142a6e7d772.svg",
+      "preview": null,
+      "own": null
+    },
+    "a25d6e1ed94c9b75": {
+      "fallback": "editorial/news-a25d6e1ed94c9b75.svg",
+      "preview": null,
+      "own": null
+    },
+    "1c0f5b7de74414c2": {
+      "fallback": "editorial/news-1c0f5b7de74414c2.svg",
+      "preview": null,
+      "own": null
+    },
+    "69d22640726e0d5a": {
+      "fallback": "editorial/news-69d22640726e0d5a.svg",
       "preview": null,
       "own": null
     }

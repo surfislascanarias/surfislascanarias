@@ -529,5 +529,72 @@
     "type": "Archivo de convocatoria",
     "eventId": "las-americas-pro",
     "superseded": "https://www.eurosurfing.org/news/294-stefano-mandozzi-makes-eurokids-history-as-nahia-calderon-claims-the-u14-european-title-at-the-spring-surfest-las-americas-pro"
+  },
+  {
+    "island": "la-gomera",
+    "date": "2026-12-08",
+    "title": "Valle Gran Rey programa talleres navideños de SUP en la Playa de Vueltas",
+    "text": "El Ayuntamiento y Gomera Activa anuncian cuatro sesiones de paddle surf. Quedan programadas las del 29 de diciembre (familiar) y el 30 de diciembre (SUP), ambas a las 10:00. Se exige inscripción previa por WhatsApp (638 239 854); no se indica plazo ni plazas disponibles. Las sesiones del 13 y 20 figuraban en la convocatoria, sin confirmación aquí de su celebración.",
+    "url": "https://www.instagram.com/vallegranrey/p/DgsRtYotnaz/",
+    "publisher": "Ayuntamiento de Valle Gran Rey",
+    "type": "Jornada / comunidad",
+    "eventId": "vgr-sup-navidad-29-2026",
+    "sports": [
+      "sup"
+    ],
+    "eventDateLabel": "13, 20, 29 y 30 diciembre 2026 · Playa de Vueltas; próximas sesiones: 29 y 30",
+    "reviewed": "2026-12-21",
+    "verification": "official"
+  },
+  {
+    "island": "lanzarote",
+    "date": null,
+    "title": "Lanzarote Active Week: dos semanas multideporte en enero y febrero de 2027",
+    "text": "Tom Brendt Coach ofrece dos programas de cinco días con base en Windsurfing Club Las Cucharas. Según las condiciones incluyen windsurf, surf, SUP y wingfoil de iniciación, además de MTB. Requisitos específicos para windsurf; la página ofrece formulario de consulta sin indicar plazo, precio ni plazas disponibles.",
+    "url": "https://tombrendtcoach.com/lanzarote-active-week/",
+    "publisher": "Tom Brendt Coach",
+    "type": "Clínica / formación",
+    "eventId": "lanzarote-active-week-enero-2027",
+    "sports": [
+      "windsurf",
+      "surf",
+      "sup",
+      "wingfoil"
+    ],
+    "eventDateLabel": "10–14 enero y 9–13 febrero 2027 · Costa Teguise",
+    "reviewed": "2026-12-21",
+    "verification": "official"
+  },
+  {
+    "island": "tenerife",
+    "date": null,
+    "title": "Tom Brendt programa tres clínicas de windsurf en El Médano en 2027",
+    "text": "El entrenador anuncia dos clínicas en marzo y otra en junio, con base en Duotone Pro Center Tenerife. Son seis días de entrenamiento, vídeo, maniobras y progresión hacia las olas; se exige dominio de footstraps y waterstart. Formulario de consulta disponible, sin precio, plazas ni fecha límite publicados.",
+    "url": "https://tombrendtcoach.com/tenerife/",
+    "publisher": "Tom Brendt Coach",
+    "type": "Clínica / formación",
+    "eventId": "tom-brendt-tenerife-marzo-1-2027",
+    "sports": [
+      "windsurf"
+    ],
+    "eventDateLabel": "8–13 y 15–20 marzo; 20–25 junio 2027 · El Médano",
+    "reviewed": "2026-12-21",
+    "verification": "official"
+  },
+  {
+    "island": "lanzarote",
+    "date": null,
+    "title": "Dos clínicas de windsurf Tom Brendt en Costa Teguise para mayo y junio de 2027",
+    "text": "El organizador ofrece dos tandas de seis días en Las Cucharas, enfocadas en freeride, maniobras y progresión en olas. Requiere dominio de footstraps y waterstart. La consulta de reserva está disponible en su web; no indica precio, plazo ni plazas disponibles.",
+    "url": "https://tombrendtcoach.com/lanzarote/",
+    "publisher": "Tom Brendt Coach",
+    "type": "Clínica / formación",
+    "eventId": "tom-brendt-lanzarote-mayo-2027",
+    "sports": [
+      "windsurf"
+    ],
+    "eventDateLabel": "29 mayo–3 junio y 5–10 junio 2027 · Las Cucharas, Costa Teguise",
+    "reviewed": "2026-12-21",
+    "verification": "official"
   }
 ]
