@@ -1532,5 +1532,21 @@
       "sup"
     ],
     "eventDateLabel": "3 octubre 2026–22 junio 2027 · provisional"
+  },
+  {
+    "island": "gran-canaria",
+    "date": null,
+    "title": "Next on Tour anuncia su primer campamento juvenil de windsurf en Pozo Izquierdo",
+    "text": "Girls on Tour anuncia la primera edición de Next on Tour en Pozo Izquierdo, del 19 de junio al 18 de julio de 2027, para jóvenes de 12 a 18 años con experiencia en windsurf de olas. Admite chicas y chicos, con estancias de una o varias semanas, entrenamiento técnico y análisis de vídeo. La organización ofrece un paquete de 750 € por semana con alojamiento y manutención, o de 500 € por semana con entrenamiento y almuerzo. Está publicado el enlace de registro (https://www.girlsontourwind.com/camps/gc-youth-wave-2027/register/), pero no consta plazo de cierre ni disponibilidad de plazas.",
+    "url": "https://www.girlsontourwind.com/camps/gc-youth-wave-2027",
+    "publisher": "Girls on Tour · Next on Tour",
+    "type": "Clínica / cantera",
+    "eventId": "next-on-tour-youth-wave-camp-2027",
+    "sports": [
+      "windsurf"
+    ],
+    "eventDateLabel": "19 junio–18 julio 2027 · Pozo Izquierdo, Gran Canaria",
+    "reviewed": "2026-12-21",
+    "verification": "official"
   }
 ]

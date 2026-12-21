@@ -776,6 +776,11 @@
       "fallback": "editorial/crfiv-centro-nautico-insular-2026-27.svg",
       "preview": null,
       "own": null
+    },
+    "next-on-tour-youth-wave-camp-2027": {
+      "fallback": "editorial/next-on-tour-youth-wave-camp-2027.svg",
+      "preview": null,
+      "own": null
     }
   },
   "news": {
@@ -1483,6 +1488,11 @@
     },
     "3750c791963c5767": {
       "fallback": "editorial/news-3750c791963c5767.svg",
+      "preview": null,
+      "own": null
+    },
+    "02442491210ec1f0": {
+      "fallback": "editorial/news-02442491210ec1f0.svg",
       "preview": null,
       "own": null
     }
