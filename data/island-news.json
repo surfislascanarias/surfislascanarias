@@ -1330,5 +1330,21 @@
     "eventDateLabel": "28 enero, 9 marzo, 15 y 27 abril 2027 · fechas programadas sujetas a cambios",
     "reviewed": "2026-12-21",
     "verification": "official"
+  },
+  {
+    "island": "tenerife",
+    "date": null,
+    "title": "Soliveres y Padilla lideran el ranking provisional de la Liga 100 % Bodyboard",
+    "text": "Tras el cierre absoluto en Punta Blanca y júnior en Las Conchas, FESurfing ofrece la clasificación acumulada de 2026 como provisional. Primeros tres puestos por categoría, con puntos: Open masculino, Armide Soliveres (2.838), Mauro Bolaños (2.250) y Alberto Pérez (2.072); Open femenino, Teresa Padilla Miranda (2.060), Lucía González (1.702) y Eire Martínez (1.612); Máster 40+, Jorge Bruquetas (1.766), Alejandro Artiles (1.612) y Amaury Lavernhe (1.200); Dropknee, David Valladares (2.300), Alejandro Artiles (1.750) y Hugo Hernández (1.679); Sub18 masculino, Alberto Pérez (2.992), Ezequiel Bello (2.376) y Damiano Bonazzi (2.200); Sub18 femenino, Lucía González Santana (2.876), María Guadalupe Calderín (2.322) y Eire Martínez (2.132); Sub14, Alexis Daniel Pérez (2.708), Airam David Martín (2.200) y Pablo Rodríguez (1.100). El ranking de la liga no sustituye los títulos ni los resultados de cada campeonato; se mantiene provisional. El PDF no indica día de publicación. Página de rankings: https://www.fesurf.es/rankings/ranking-2026/",
+    "url": "https://www.fesurf.es/wp-content/uploads/2026/12/2026RANKING_BBOARD_FESURFING_FINAL_provisional.pdf",
+    "publisher": "FESURF",
+    "type": "Resultado provisional",
+    "eventId": "landmar-las-conchas-2026",
+    "sports": [
+      "bodyboard"
+    ],
+    "eventDateLabel": "Temporada 2026 · Gáldar, 13–15 noviembre; Punta Blanca, 6–7 diciembre; Las Conchas, 12 diciembre",
+    "reviewed": "2026-12-21",
+    "verification": "official"
   }
 ]
