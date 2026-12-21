@@ -431,12 +431,12 @@
     "island": "fuerteventura",
     "date": null,
     "title": "Wingfoil 2027: Fuerteventura figura en el calendario mundial",
-    "text": "El anuncio de temporada prevé Fuerteventura del 26 al 31 de julio de 2027 con Surf-Freestyle y FreeFly-Slalom. El listado actual de la GWA marca también esta parada como TBC, pendiente de confirmación definitiva.",
-    "url": "https://www.wingfoilworldtour.com/events/",
+    "text": "La ficha individual de la GWA anuncia Surf-Freestyle y FreeFly-Slalom y menciona Playa Sotavento como sede prevista. La prueba aún no está confirmada (Confirmed: No) y las inscripciones no se han abierto; fechas, sede y premios pendientes de confirmación.",
+    "url": "https://www.wingfoilworldtour.com/events/gwa-wingfoil-world-cup-fuerteventura-2027",
     "publisher": "GWA",
     "type": "Calendario provisional",
     "eventId": "gwa-fuerteventura-2027",
-    "reviewed": "2026-12-16",
+    "reviewed": "2026-12-21",
     "verification": "official",
     "sports": [
       "wingfoil"
@@ -447,12 +447,12 @@
     "island": "gran-canaria",
     "date": null,
     "title": "Gran Canaria figura en el calendario GWA 2027",
-    "text": "El anuncio de la temporada GWA propone el 20–24 de julio, pero el listado de eventos mantiene Gran Canaria como TBC. La parada continúa pendiente de confirmación definitiva.",
-    "url": "https://www.wingfoilworldtour.com/events/",
+    "text": "La ficha individual de la GWA anuncia Surf-Freestyle y FreeFly-Slalom y menciona Playa El Burrero como sede prevista. La prueba aún no está confirmada (Confirmed: No) y las inscripciones no se han abierto; fechas, sede y premios pendientes de confirmación.",
+    "url": "https://www.wingfoilworldtour.com/events/gwa-wingfoil-world-cup-gran-canaria-2027",
     "publisher": "GWA",
     "type": "Calendario provisional",
     "eventId": "gwa-gran-canaria-2027",
-    "reviewed": "2026-12-16",
+    "reviewed": "2026-12-21",
     "verification": "official",
     "sports": [
       "wingfoil"
@@ -569,7 +569,7 @@
     "island": "tenerife",
     "date": null,
     "title": "Tom Brendt programa tres clínicas de windsurf en El Médano en 2027",
-    "text": "El entrenador anuncia dos clínicas en marzo y otra en junio, con base en Duotone Pro Center Tenerife. Son seis días de entrenamiento, vídeo, maniobras y progresión hacia las olas; se exige dominio de footstraps y waterstart. Formulario de consulta disponible, sin precio, plazas ni fecha límite publicados.",
+    "text": "El entrenador anuncia dos clínicas en marzo y otra en junio, con base en Duotone Pro Center Tenerife. Son seis días de entrenamiento, vídeo, maniobras y progresión hacia las olas; se exige dominio de footstraps y waterstart. Formulario de consulta disponible, sin precio, plazas ni fecha límite publicados. El centro anfitrión anuncia ventanas del 7 al 14 y del 14 al 21 de marzo, con seis días de entrenamiento; el entrenador indica 8–13 y 15–20. Las fechas exactas de las sesiones de marzo quedan por aclarar. La ficha del centro no concreta fecha para junio: https://www.dpc-tenerife.com/more/news/detail/windsurf-pro-camp-with-tom-brendt.",
     "url": "https://tombrendtcoach.com/tenerife/",
     "publisher": "Tom Brendt Coach",
     "type": "Clínica / formación",
@@ -577,7 +577,7 @@
     "sports": [
       "windsurf"
     ],
-    "eventDateLabel": "8–13 y 15–20 marzo; 20–25 junio 2027 · El Médano",
+    "eventDateLabel": "8–13 y 15–20 marzo según entrenador; centro: 7–14 y 14–21 marzo (provisional); 20–25 junio 2027 según entrenador",
     "reviewed": "2026-12-21",
     "verification": "official"
   },
@@ -594,6 +594,218 @@
       "windsurf"
     ],
     "eventDateLabel": "29 mayo–3 junio y 5–10 junio 2027 · Las Cucharas, Costa Teguise",
+    "reviewed": "2026-12-21",
+    "verification": "official"
+  },
+  {
+    "island": "lanzarote",
+    "date": null,
+    "title": "Wingfoil navideño del Club de Regatas 4Vientos, del 28 al 31 de diciembre",
+    "text": "La Real Federación Canaria de Vela incluye Wing Foil Experience Xmas 2026 en su agenda de actividades locales, con el CR 4Vientos como organizador. Pendientes de publicación las condiciones de participación, la sede concreta y las inscripciones.",
+    "url": "https://regatas.rfcvela.com/",
+    "publisher": "Real Federación Canaria de Vela",
+    "type": "Jornada / comunidad",
+    "eventId": "wing-foil-experience-xmas-2026",
+    "sports": [
+      "wingfoil"
+    ],
+    "eventDateLabel": "28–31 diciembre 2026 · Lanzarote",
+    "reviewed": "2026-12-21",
+    "verification": "official"
+  },
+  {
+    "island": "gran-canaria",
+    "date": null,
+    "title": "Techno 293: dos citas autonómicas previstas en Gran Canaria en 2027",
+    "text": "El calendario de la Real Federación Canaria de Vela recoge la Copa de Canarias Techno, el 9 y 10 de enero, y el Campeonato de Canarias Techno, el 13 y 14 de marzo. Ambas figuran como clasificatorias autonómicas organizadas por el Real Club Náutico de Gran Canaria; faltan las convocatorias detalladas, categorías y plazos de inscripción.",
+    "url": "https://regatas.rfcvela.com/",
+    "publisher": "Real Federación Canaria de Vela",
+    "type": "Calendario federativo",
+    "eventId": "copa-canarias-techno-2027",
+    "sports": [
+      "windsurf"
+    ],
+    "eventDateLabel": "9–10 enero y 13–14 marzo 2027",
+    "reviewed": "2026-12-21",
+    "verification": "official"
+  },
+  {
+    "island": "lanzarote",
+    "date": "2026-09-18",
+    "title": "NASAS abre la convocatoria de su cuarta edición para creadores audiovisuales de surf y bodyboard",
+    "text": "La convocatoria NASAS del Quemao Class admite obras audiovisuales de surf y bodyboard hasta el 10 de abril de 2027. Categorías: internacional abierta, regional para residentes en Canarias y joven canario menor de 25 años residente. Premios de 1.000 € en internacional y regional; 500 € en joven. La organización anuncia la gala el 16 de abril a las 20:00 en Tinajo; el calendario del Cabildo sitúa NASAS en mayo (https://lanzarotedeportes.com/eventos-deportivos-lanzarote-y-la-graciosa-2027/). Fecha de la gala provisional por discrepancia.",
+    "url": "https://quemaoclass.com/nasas-4-edicion-inscripciones",
+    "publisher": "Lanzarote Quemao Class",
+    "type": "Jornada / cultura",
+    "eventId": "nasas-4-2027",
+    "sports": [
+      "surf",
+      "bodyboard"
+    ],
+    "eventDateLabel": "Envío de obras: 18 septiembre 2026–10 abril 2027 · Gala: 16 abril según organización, mayo según Cabildo (provisional)",
+    "reviewed": "2026-12-21",
+    "verification": "official"
+  },
+  {
+    "island": "lanzarote",
+    "date": null,
+    "title": "El II Memorial Javier Hidalgo de Windsurfer figura en dos calendarios con fechas distintas",
+    "text": "El calendario del Real Club Náutico de Arrecife sitúa el II Memorial Javier Hidalgo, Windsurfer Class, entre el 11 y el 14 de febrero de 2027. El calendario insular del Cabildo publicado el 10 de noviembre indica el 11 de abril (https://lanzarotedeportes.com/eventos-deportivos-lanzarote-y-la-graciosa-2027/). No se ha localizado anuncio que resuelva la discrepancia; sede de regata, categorías y plazo de inscripción pendientes.",
+    "url": "https://regatas.rcna.es/Regattas",
+    "publisher": "Real Club Náutico de Arrecife",
+    "type": "Calendario provisional",
+    "eventId": "memorial-javier-hidalgo-2027",
+    "sports": [
+      "windsurf"
+    ],
+    "eventDateLabel": "Club: 11–14 febrero 2027; Cabildo: 11 abril 2027 · pendientes de aclaración",
+    "reviewed": "2026-12-21",
+    "verification": "official"
+  },
+  {
+    "island": "tenerife",
+    "date": null,
+    "title": "Arrianne Aukes programa una clínica de windsurf de olas en El Médano en enero",
+    "text": "Arrianne Aukes ofrece una semana orientada a la progresión en olas, con cuatro jornadas de entrenamiento elegidas por las condiciones. Dirigida a windsurfistas que dominan waterstart, rumbo de ceñida y footstraps. Formulario de consulta de reserva no vinculante; no constan precio, plazo ni disponibilidad.",
+    "url": "https://www.arrianneaukes.com/clinic-v2/tenerife-wave-clinic-2027/",
+    "publisher": "Arrianne Aukes",
+    "type": "Clínica / formación",
+    "eventId": "arrianne-aukes-tenerife-2027",
+    "sports": [
+      "windsurf"
+    ],
+    "eventDateLabel": "10–16 enero 2027 · El Médano",
+    "reviewed": "2026-12-21",
+    "verification": "official"
+  },
+  {
+    "island": "tenerife",
+    "date": null,
+    "title": "Tim van Dam anuncia 14 semanas de clínicas de windsurf en El Médano en 2027",
+    "text": "El entrenador Tim van Dam anuncia una ventana de siete días con cuatro jornadas de entrenamiento en olas, para iniciación o nivel intermedio. Máximo 10 participantes; tarifa anunciada de 550 € por clínica o 999 € con siete días de alquiler de material. Solicitud de reserva en la web; sin plazo publicado ni disponibilidad comprobada.",
+    "url": "https://timvandam-coaching.com/",
+    "publisher": "Tim van Dam Coaching",
+    "type": "Clínica / formación",
+    "eventId": "tim-van-dam-tenerife-2027-01-16",
+    "sports": [
+      "windsurf"
+    ],
+    "eventDateLabel": "16–22 enero 2027; 6–12 febrero 2027; 20–26 marzo 2027; 27 marzo–2 abril 2027; 3–9 abril 2027; 1–7 mayo 2027; 22–28 mayo 2027; 19–25 junio 2027; 17–23 julio 2027; 14–20 agosto 2027; 21–27 agosto 2027; 4–10 septiembre 2027; 23–29 octubre 2027; 11–17 diciembre 2027",
+    "reviewed": "2026-12-21",
+    "verification": "official"
+  },
+  {
+    "island": "tenerife",
+    "date": null,
+    "title": "Jordy Vonk anuncia una semana de slalom en Tenerife del 23 al 30 de enero",
+    "text": "Semana de slalom con Jordy Vonk, organizada en El Médano con base en TWS Center. Cuatro días de entrenamiento, destinados a nivel intermedio, avanzado o semiprofesional con arnés y footstraps. Paquete anunciado de 1.750 €; formulario de reserva en la fuente, sin plazo ni plazas disponibles publicados.",
+    "url": "https://surfcenter-experience.com/event/tenerife-slalom-week-with-jordy-vonk/",
+    "publisher": "Surf Center Experience",
+    "type": "Clínica / formación",
+    "eventId": "jordy-vonk-slalom-tenerife-2027",
+    "sports": [
+      "windsurf"
+    ],
+    "eventDateLabel": "23–30 enero 2027 · El Médano",
+    "reviewed": "2026-12-21",
+    "verification": "official"
+  },
+  {
+    "island": "tenerife",
+    "date": null,
+    "title": "Toby Cunliffe programa dos campamentos Wingman de wingfoil en El Médano",
+    "text": "El Duotone Pro Center anuncia dos campamentos Wingman de Toby Cunliffe para practicantes de nivel intermedio o superior que ya vuelan con foil y navegan de forma autónoma a barlovento. Precio publicado: 599 € de entrenamiento o 899 € con alquiler. Formulario de inscripción disponible; plazo y disponibilidad no indicados.",
+    "url": "https://www.duotoneprocenter.com/more/about/news/detail/wingman-wing-foil-camp",
+    "publisher": "Duotone Pro Center",
+    "type": "Clínica / formación",
+    "eventId": "wingman-toby-cunliffe-2027-02-01",
+    "sports": [
+      "wingfoil"
+    ],
+    "eventDateLabel": "1–5 febrero y 1–5 marzo 2027 · El Médano",
+    "reviewed": "2026-12-21",
+    "verification": "official"
+  },
+  {
+    "island": "tenerife",
+    "date": null,
+    "title": "First Waves: clínica de kitesurf strapless con Karol Jonasik en enero",
+    "text": "Karol Jonasik ofrece el camp First Waves de kitesurf strapless. Incluye tres días de entrenamiento elegidos por las condiciones, con un máximo de tres participantes. Requiere navegación strapless a barlovento en ambos sentidos, cambio de stance y alrededor de la mitad de las trasluchadas. Precio anunciado: 450 € sin material, 799 € con material; formulario sin plazo de cierre publicado.",
+    "url": "https://www.duotoneprocenter.com/more/about/news/detail/first-waves-strapless-kite-camp",
+    "publisher": "Duotone Pro Center",
+    "type": "Clínica / formación",
+    "eventId": "karol-jonasik-strapless-2027",
+    "sports": [
+      "kitesurf"
+    ],
+    "eventDateLabel": "24–30 enero 2027 · El Médano",
+    "reviewed": "2026-12-21",
+    "verification": "official"
+  },
+  {
+    "island": "tenerife",
+    "date": null,
+    "title": "East Coast Watersports anuncia un campamento de wingfoil en Tenerife en marzo",
+    "text": "East Coast Watersports y Duotone Pro Center Tenerife programan una clínica de wingfoil para personas que ya vuelan de forma autónoma, de nivel inicial-intermedio en progresión. Trabajará vuelos largos, giros, viradas y saltos según nivel y condiciones. El centro concreta las fechas en su calendario de clínicas (https://www.dpc-tenerife.com/clinics); dispone de formulario de consulta, sin plazo ni plazas publicados.",
+    "url": "https://www.dpc-tenerife.com/more/news/detail/east-coasts-watersports-wingfoil",
+    "publisher": "Duotone Pro Center Tenerife",
+    "type": "Clínica / formación",
+    "eventId": "east-coast-watersports-wingfoil-2027",
+    "sports": [
+      "wingfoil"
+    ],
+    "eventDateLabel": "6–12 marzo 2027 · El Médano",
+    "reviewed": "2026-12-21",
+    "verification": "official"
+  },
+  {
+    "island": "tenerife",
+    "date": null,
+    "title": "Tres clínicas de downwind foil con Jelle Stoop en El Médano para 2027",
+    "text": "Jelle Stoop y Duotone Pro Center Tenerife ofrecen tres semanas de downwind foil con cinco jornadas de entrenamiento, dirigidas a nivel intermedio-avanzado que controla el foil en ambos sentidos. Modalidades SUP foil, parawing o wing; análisis de vídeo y apoyo de embarcación. Tarifas anunciadas desde 1.099 € sin equipo; 1.499 € con alquiler. Formulario de inscripción; no se indica plazo ni disponibilidad.",
+    "url": "https://www.dpc-tenerife.com/more/news/detail/downwind-camp-with-jelle-stoop",
+    "publisher": "Duotone Pro Center Tenerife",
+    "type": "Clínica / formación",
+    "eventId": "jelle-stoop-downwind-2027-01-18",
+    "sports": [
+      "foil",
+      "wingfoil",
+      "sup"
+    ],
+    "eventDateLabel": "18–23 enero, 1–6 febrero y 1–6 marzo 2027 · El Médano",
+    "reviewed": "2026-12-21",
+    "verification": "official"
+  },
+  {
+    "island": "fuerteventura",
+    "date": null,
+    "title": "PKS anuncia una semana de wingfoil y kitesurf en Fuerteventura en febrero",
+    "text": "PKS anuncia una semana de navegación en grupo para practicantes autónomos de nivel intermedio-avanzado del 20 al 27 de febrero de 2027. La actividad no incluye clases programadas. En la oferta consultada, Wing Experience figura con últimas plazas y Kite Experience como agotada; consultar las condiciones de los paquetes y confirmar disponibilidad antes de reservar. No consta plazo de cierre.",
+    "url": "https://pkskitesurf.it/en/pks-trips/kite-experience-fuerteventura/",
+    "publisher": "PKS Kitesurf",
+    "type": "Jornada / experiencia",
+    "eventId": "pks-wingfoil-fuerteventura-2027",
+    "sports": [
+      "wingfoil",
+      "kitesurf"
+    ],
+    "eventDateLabel": "20–27 febrero 2027 · Fuerteventura",
+    "reviewed": "2026-12-21",
+    "verification": "official"
+  },
+  {
+    "island": "lanzarote",
+    "date": null,
+    "title": "La Lemes Cup 2027 programa tres ligas con la clase Windsurfer en Arrecife",
+    "text": "El club organiza la Lemes Cup con las clases Snipe y Windsurfer. Su calendario público incluye ligas de invierno, primavera y verano; las fechas son intervalos de liga, no una regata continua. No constan el desglose de jornadas, las bases, categorías de edad ni los plazos de inscripción.",
+    "url": "https://regatas.rcna.es/Regattas",
+    "publisher": "Real Club Náutico de Arrecife",
+    "type": "Calendario de club",
+    "eventId": "lemes-cup-invierno-2027",
+    "sports": [
+      "windsurf"
+    ],
+    "eventDateLabel": "Invierno: 24 enero–20 marzo; primavera: 20 marzo–8 mayo; verano: 29 mayo–3 julio 2027 · jornadas por concretar",
     "reviewed": "2026-12-21",
     "verification": "official"
   }

@@ -401,6 +401,171 @@
       "fallback": "editorial/tom-brendt-lanzarote-junio-2027.svg",
       "preview": null,
       "own": null
+    },
+    "wing-foil-experience-xmas-2026": {
+      "fallback": "editorial/wing-foil-experience-xmas-2026.svg",
+      "preview": null,
+      "own": null
+    },
+    "copa-canarias-techno-2027": {
+      "fallback": "editorial/copa-canarias-techno-2027.svg",
+      "preview": null,
+      "own": null
+    },
+    "campeonato-canarias-techno-2027": {
+      "fallback": "editorial/campeonato-canarias-techno-2027.svg",
+      "preview": null,
+      "own": null
+    },
+    "nasas-4-2027": {
+      "fallback": "editorial/nasas-4-2027.svg",
+      "preview": null,
+      "own": null
+    },
+    "memorial-javier-hidalgo-2027": {
+      "fallback": "editorial/memorial-javier-hidalgo-2027.svg",
+      "preview": null,
+      "own": null
+    },
+    "arrianne-aukes-tenerife-2027": {
+      "fallback": "editorial/arrianne-aukes-tenerife-2027.svg",
+      "preview": null,
+      "own": null
+    },
+    "tim-van-dam-tenerife-2027-01-16": {
+      "fallback": "editorial/tim-van-dam-tenerife-2027-01-16.svg",
+      "preview": null,
+      "own": null
+    },
+    "tim-van-dam-tenerife-2027-02-06": {
+      "fallback": "editorial/tim-van-dam-tenerife-2027-02-06.svg",
+      "preview": null,
+      "own": null
+    },
+    "tim-van-dam-tenerife-2027-03-20": {
+      "fallback": "editorial/tim-van-dam-tenerife-2027-03-20.svg",
+      "preview": null,
+      "own": null
+    },
+    "tim-van-dam-tenerife-2027-03-27": {
+      "fallback": "editorial/tim-van-dam-tenerife-2027-03-27.svg",
+      "preview": null,
+      "own": null
+    },
+    "tim-van-dam-tenerife-2027-04-03": {
+      "fallback": "editorial/tim-van-dam-tenerife-2027-04-03.svg",
+      "preview": null,
+      "own": null
+    },
+    "tim-van-dam-tenerife-2027-05-01": {
+      "fallback": "editorial/tim-van-dam-tenerife-2027-05-01.svg",
+      "preview": null,
+      "own": null
+    },
+    "tim-van-dam-tenerife-2027-05-22": {
+      "fallback": "editorial/tim-van-dam-tenerife-2027-05-22.svg",
+      "preview": null,
+      "own": null
+    },
+    "tim-van-dam-tenerife-2027-06-19": {
+      "fallback": "editorial/tim-van-dam-tenerife-2027-06-19.svg",
+      "preview": null,
+      "own": null
+    },
+    "tim-van-dam-tenerife-2027-07-17": {
+      "fallback": "editorial/tim-van-dam-tenerife-2027-07-17.svg",
+      "preview": null,
+      "own": null
+    },
+    "tim-van-dam-tenerife-2027-08-14": {
+      "fallback": "editorial/tim-van-dam-tenerife-2027-08-14.svg",
+      "preview": null,
+      "own": null
+    },
+    "tim-van-dam-tenerife-2027-08-21": {
+      "fallback": "editorial/tim-van-dam-tenerife-2027-08-21.svg",
+      "preview": null,
+      "own": null
+    },
+    "tim-van-dam-tenerife-2027-09-04": {
+      "fallback": "editorial/tim-van-dam-tenerife-2027-09-04.svg",
+      "preview": null,
+      "own": null
+    },
+    "tim-van-dam-tenerife-2027-10-23": {
+      "fallback": "editorial/tim-van-dam-tenerife-2027-10-23.svg",
+      "preview": null,
+      "own": null
+    },
+    "tim-van-dam-tenerife-2027-12-11": {
+      "fallback": "editorial/tim-van-dam-tenerife-2027-12-11.svg",
+      "preview": null,
+      "own": null
+    },
+    "jordy-vonk-slalom-tenerife-2027": {
+      "fallback": "editorial/jordy-vonk-slalom-tenerife-2027.svg",
+      "preview": null,
+      "own": null
+    },
+    "wingman-toby-cunliffe-2027-02-01": {
+      "fallback": "editorial/wingman-toby-cunliffe-2027-02-01.svg",
+      "preview": null,
+      "own": null
+    },
+    "wingman-toby-cunliffe-2027-03-01": {
+      "fallback": "editorial/wingman-toby-cunliffe-2027-03-01.svg",
+      "preview": null,
+      "own": null
+    },
+    "karol-jonasik-strapless-2027": {
+      "fallback": "editorial/karol-jonasik-strapless-2027.svg",
+      "preview": null,
+      "own": null
+    },
+    "east-coast-watersports-wingfoil-2027": {
+      "fallback": "editorial/east-coast-watersports-wingfoil-2027.svg",
+      "preview": null,
+      "own": null
+    },
+    "jelle-stoop-downwind-2027-01-18": {
+      "fallback": "editorial/jelle-stoop-downwind-2027-01-18.svg",
+      "preview": null,
+      "own": null
+    },
+    "jelle-stoop-downwind-2027-02-01": {
+      "fallback": "editorial/jelle-stoop-downwind-2027-02-01.svg",
+      "preview": null,
+      "own": null
+    },
+    "jelle-stoop-downwind-2027-03-01": {
+      "fallback": "editorial/jelle-stoop-downwind-2027-03-01.svg",
+      "preview": null,
+      "own": null
+    },
+    "pks-wingfoil-fuerteventura-2027": {
+      "fallback": "editorial/pks-wingfoil-fuerteventura-2027.svg",
+      "preview": null,
+      "own": null
+    },
+    "pks-kitesurf-fuerteventura-2027": {
+      "fallback": "editorial/pks-kitesurf-fuerteventura-2027.svg",
+      "preview": null,
+      "own": null
+    },
+    "lemes-cup-invierno-2027": {
+      "fallback": "editorial/lemes-cup-invierno-2027.svg",
+      "preview": null,
+      "own": null
+    },
+    "lemes-cup-primavera-2027": {
+      "fallback": "editorial/lemes-cup-primavera-2027.svg",
+      "preview": null,
+      "own": null
+    },
+    "lemes-cup-verano-2027": {
+      "fallback": "editorial/lemes-cup-verano-2027.svg",
+      "preview": null,
+      "own": null
     }
   },
   "news": {
@@ -727,16 +892,6 @@
       "preview": null,
       "own": null
     },
-    "e15c2c02a60129ea": {
-      "fallback": "editorial/news-e15c2c02a60129ea.svg",
-      "preview": null,
-      "own": null
-    },
-    "5f59b98865c2c136": {
-      "fallback": "editorial/news-5f59b98865c2c136.svg",
-      "preview": null,
-      "own": null
-    },
     "a52404b8e7de5110": {
       "fallback": "editorial/news-a52404b8e7de5110.svg",
       "preview": {
@@ -823,6 +978,81 @@
     },
     "69d22640726e0d5a": {
       "fallback": "editorial/news-69d22640726e0d5a.svg",
+      "preview": null,
+      "own": null
+    },
+    "c6f51a571a407d70": {
+      "fallback": "editorial/news-c6f51a571a407d70.svg",
+      "preview": null,
+      "own": null
+    },
+    "b2b60516da9adc27": {
+      "fallback": "editorial/news-b2b60516da9adc27.svg",
+      "preview": null,
+      "own": null
+    },
+    "3052f531af9ba8f3": {
+      "fallback": "editorial/news-3052f531af9ba8f3.svg",
+      "preview": null,
+      "own": null
+    },
+    "f1b1d98be1b32e2c": {
+      "fallback": "editorial/news-f1b1d98be1b32e2c.svg",
+      "preview": null,
+      "own": null
+    },
+    "f1f95c75bcc59884": {
+      "fallback": "editorial/news-f1f95c75bcc59884.svg",
+      "preview": null,
+      "own": null
+    },
+    "ae3af47d84e7d6f0": {
+      "fallback": "editorial/news-ae3af47d84e7d6f0.svg",
+      "preview": null,
+      "own": null
+    },
+    "2d88ed2497d14974": {
+      "fallback": "editorial/news-2d88ed2497d14974.svg",
+      "preview": null,
+      "own": null
+    },
+    "f0633f7d820ff5fa": {
+      "fallback": "editorial/news-f0633f7d820ff5fa.svg",
+      "preview": null,
+      "own": null
+    },
+    "92b109e19c235306": {
+      "fallback": "editorial/news-92b109e19c235306.svg",
+      "preview": null,
+      "own": null
+    },
+    "488b800971d4a21e": {
+      "fallback": "editorial/news-488b800971d4a21e.svg",
+      "preview": null,
+      "own": null
+    },
+    "3bf28764de878b21": {
+      "fallback": "editorial/news-3bf28764de878b21.svg",
+      "preview": null,
+      "own": null
+    },
+    "84d3d06a7c236ec8": {
+      "fallback": "editorial/news-84d3d06a7c236ec8.svg",
+      "preview": null,
+      "own": null
+    },
+    "afdf56804ee75d9e": {
+      "fallback": "editorial/news-e15c2c02a60129ea.svg",
+      "preview": null,
+      "own": null
+    },
+    "e62008e9e4f5cb3c": {
+      "fallback": "editorial/news-5f59b98865c2c136.svg",
+      "preview": null,
+      "own": null
+    },
+    "8fe3b284b31d7900": {
+      "fallback": "editorial/news-8fe3b284b31d7900.svg",
       "preview": null,
       "own": null
     }
