@@ -771,6 +771,11 @@
       "fallback": "editorial/travesia-rio-2027.svg",
       "preview": null,
       "own": null
+    },
+    "crfiv-centro-nautico-insular-2026-27": {
+      "fallback": "editorial/crfiv-centro-nautico-insular-2026-27.svg",
+      "preview": null,
+      "own": null
     }
   },
   "news": {
@@ -1473,6 +1478,11 @@
     },
     "0c0f70f94396db5c": {
       "fallback": "editorial/news-0c0f70f94396db5c.svg",
+      "preview": null,
+      "own": null
+    },
+    "3750c791963c5767": {
+      "fallback": "editorial/news-3750c791963c5767.svg",
       "preview": null,
       "own": null
     }

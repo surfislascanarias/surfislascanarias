@@ -1515,5 +1515,22 @@
       "aguas-abiertas"
     ],
     "eventDateLabel": "9 octubre 2027 · 12:30 h aprox."
+  },
+  {
+    "island": "fuerteventura",
+    "date": null,
+    "title": "Windsurf y SUP en la programación provisional del Centro Náutico Insular",
+    "text": "El calendario de uso de instalaciones del Cabildo de Fuerteventura recoge la actividad anual del Club de Regatas Fuerteventura Isla del Viento en Puerto del Rosario. Prevé windsurf los miércoles y viernes de 15:30 a 18:30 y los sábados de 9:00 a 13:30; SUP los martes y jueves de 15:30 a 19:00. El documento exceptúa el 5 y 6 de enero y del 25 al 28 de marzo de 2027, y advierte de posibles modificaciones. Son franjas provisionales de uso, no una convocatoria de plazas ni confirmación de sesiones individuales. No constan categorías, tarifas ni plazos de inscripción de la temporada. La web del club confirma sus modalidades y sede: https://www.crfisladelviento.com/inicio.",
+    "url": "https://www.cabildofuer.es/documentos/Deportes/area%20de%20infraestructuras/centro%20nautico%20insular.pdf",
+    "publisher": "Cabildo de Fuerteventura · Servicio de Deportes",
+    "type": "Agenda provisional / clubes",
+    "eventId": "crfiv-centro-nautico-insular-2026-27",
+    "reviewed": "2026-12-21",
+    "verification": "official",
+    "sports": [
+      "windsurf",
+      "sup"
+    ],
+    "eventDateLabel": "3 octubre 2026–22 junio 2027 · provisional"
   }
 ]
