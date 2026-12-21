@@ -1467,5 +1467,37 @@
     "reviewed": "2026-12-21",
     "verification": "official",
     "superseded": "https://www.fesurf.es/2026/10/13/marco-albacete-y-adriana-hidalgo-destacan-en-el-socorro-classic-junior-surfing-series/"
+  },
+  {
+    "island": "tenerife",
+    "date": null,
+    "title": "The Final Edge: cita de cine de surf en La Laguna el 21 de enero",
+    "text": "La agenda de Aguere Cultural en Tickety programa The Final Edge el 21 de enero a las 19:30. La obra del realizador tinerfeño Diego Borges explora el surf en el Ártico. Entradas anunciadas desde 5 € en la cartelera del recinto; no consta fecha de cierre de venta. No es una competición. Ficha del autor y obra: https://archivocanarias.com/ficha/diego-borges/.",
+    "url": "https://tickety.es/event/the-final-edge",
+    "publisher": "Aguere Cultural (cartelera en Tickety)",
+    "type": "Cultura y comunidad",
+    "eventId": "the-final-edge-aguere-2027",
+    "reviewed": "2026-12-21",
+    "verification": "official",
+    "sports": [
+      "surf"
+    ],
+    "eventDateLabel": "21 enero 2027 · 19:30"
+  },
+  {
+    "island": "fuerteventura",
+    "date": null,
+    "title": "Let’s Surf Together anuncia cuatro jornadas de surf y videoanálisis en Fuerteventura",
+    "text": "La propuesta de formación de Let’s Surf Together incluye cuatro clases de surf con material, tres sesiones de videoanálisis y dos grupos por nivel, desde iniciación hasta intermedio. El programa de cinco días comprende alojamiento y movilidad; las playas de las clases dependen de las condiciones. La organización anuncia solicitudes de plaza con tarifa anticipada de 649 € hasta el 17 de enero; después, 699 €. La solicitud no garantiza reserva. No es competición federada.",
+    "url": "https://www.letsurftogether.com/viajes/fuerteventura/",
+    "publisher": "Let’s Surf Together",
+    "type": "Formación e inscripciones",
+    "eventId": "lets-surf-together-fuerteventura-2027-02",
+    "reviewed": "2026-12-21",
+    "verification": "official",
+    "sports": [
+      "surf"
+    ],
+    "eventDateLabel": "12–16 febrero 2027"
   }
 ]

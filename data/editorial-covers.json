@@ -756,6 +756,16 @@
       "fallback": "editorial/padis-sup-2027-04-27.svg",
       "preview": null,
       "own": null
+    },
+    "the-final-edge-aguere-2027": {
+      "fallback": "editorial/the-final-edge-aguere-2027.svg",
+      "preview": null,
+      "own": null
+    },
+    "lets-surf-together-fuerteventura-2027-02": {
+      "fallback": "editorial/lets-surf-together-fuerteventura-2027-02.svg",
+      "preview": null,
+      "own": null
     }
   },
   "news": {
@@ -1443,6 +1453,16 @@
     },
     "6960eec571b37501": {
       "fallback": "editorial/news-6960eec571b37501.svg",
+      "preview": null,
+      "own": null
+    },
+    "0e70e261318e1b27": {
+      "fallback": "editorial/news-0e70e261318e1b27.svg",
+      "preview": null,
+      "own": null
+    },
+    "38d1a743fbbb62d6": {
+      "fallback": "editorial/news-38d1a743fbbb62d6.svg",
       "preview": null,
       "own": null
     }
