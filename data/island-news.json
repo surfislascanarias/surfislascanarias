@@ -1,5 +1,21 @@
 [
   {
+    "island": "gran-canaria",
+    "date": "2026-12-18",
+    "title": "Las Canteras anuncia una jornada navideña de surf y comunidad",
+    "text": "Ocean Side, Turismo LPA y Ciudad de Mar presentaron el 18 de diciembre en La Cícer una campaña navideña de sensibilización sobre el vínculo con el océano. El Ayuntamiento anuncia una actividad abierta en la playa con iniciación al surf y sesiones familiares, además de un encuentro navideño. El comunicado no fija día, horario ni procedimiento de inscripción para la jornada.",
+    "url": "https://www.laspalmasgc.es/es/ayuntamiento/prensa-y-comunicacion/notas-de-prensa/nota-de-prensa/El-Grinch-vuelve-a-la-playa-de-Las-Canteras-esta-Navidad-para-reivindicar-la-magia-del-oceano/",
+    "publisher": "Ayuntamiento de Las Palmas de Gran Canaria",
+    "type": "Jornada / comunidad",
+    "eventId": "oceanside-volver-al-oceano-2026",
+    "sports": [
+      "surf"
+    ],
+    "eventDateLabel": "Presentación 18 diciembre 2026 · jornada sin fecha publicada",
+    "reviewed": "2026-12-21",
+    "verification": "official"
+  },
+  {
     "island": "fuerteventura",
     "date": "2026-12-18",
     "title": "La PWA prevé el regreso del Grand Slam de Fuerteventura en 2027",
@@ -910,7 +926,7 @@
     "island": "fuerteventura",
     "date": null,
     "title": "Outer Reef anuncia dos programas ISA Nivel 1 e ILS en Fuerteventura para 2027",
-    "text": "Outer Reef Surf School ofrece un programa de formación para instructores ISA Surf Nivel 1 y seguridad acuática ISA/ILS. Su calendario de reservas muestra las estancias del 9 al 16 de enero y del 20 al 27 de noviembre de 2027. Incluye evaluación, práctica, alojamiento y formación en rescate; exige completar el módulo en línea de ISA (50 € adicionales). Las fechas corresponden al paquete; las jornadas de evaluación y playa concreta se confirman con la escuela, que puede utilizar el norte o sur de la isla. Reservas disponibles en la página, sin plazo publicado: https://booking.outerreefsurftravel.com/en/checkout/accommodation?camp=ISALAJ&client=OR.",
+    "text": "Outer Reef Surf School ofrece un programa de formación para instructores ISA Surf Nivel 1 y seguridad acuática ISA/ILS. Su calendario de reservas muestra las estancias del 9 al 16 de enero y del 20 al 27 de noviembre de 2027. Incluye evaluación, práctica, alojamiento y formación en rescate; exige completar el módulo en línea de ISA (50 € adicionales). Las fechas corresponden al paquete; las jornadas de evaluación y playa concreta se confirman con la escuela, que puede utilizar el norte o sur de la isla. Reservas disponibles en la página, sin plazo publicado: https://booking.outerreefsurftravel.com/en/checkout/accommodation?camp=ISALAJ&client=OR. El calendario general de la escuela, que identifica Fuerteventura como sede española de formación ISA/ILS, publica inicios en España de seguridad acuática el 10 de enero y de Nivel 1 el 13 de enero; en noviembre de 2027, de Nivel 1 el día 22 y de seguridad acuática el 24. Coinciden con las estancias anunciadas, aunque la sede concreta sigue pendiente. También enumera fechas en febrero para España sin precisar sede ni estancia: no se incorporan como confirmadas en Fuerteventura. Calendario: https://www.outerreefsurfschool.com/instructor-courses/lifeguard-surf-sup-coach-course-dates/.",
     "url": "https://www.outerreefsurfschool.com/instructor-courses/isa-level-1-ils-and-surf-coach-fuerteventura/",
     "publisher": "Outer Reef Surf School",
     "type": "Clínica / formación",
@@ -1215,6 +1231,54 @@
       "bodyboard"
     ],
     "eventDateLabel": "26 septiembre 2026 · playa de Famara, Teguise",
+    "reviewed": "2026-12-21",
+    "verification": "official"
+  },
+  {
+    "island": "gran-canaria",
+    "date": null,
+    "title": "Wavelovers programa una semana navideña de surf en Gran Canaria",
+    "text": "Wavelovers Surf House anuncia su Christmas Surf Week del 21 al 28 de diciembre de 2026 (año indicado en su enlace de reserva). El programa de siete noches incluye seis sesiones grupales de surf de dos horas, material e instructor titulado, además de una cena navideña. La oferta anuncia 399 € por persona y plazas limitadas; no consta disponibilidad actual ni cierre de reservas. La base está cerca de La Laja; las playas de las sesiones no se especifican. Reserva oficial: https://us2.cloudbeds.com/es/reservation/jlLJB6/?checkin=2026-12-21&checkout=2026-12-28&currency=eur&guests=1&promo=CHRISTMAS+SURF+WEEK.",
+    "url": "https://www.waveloverssurfhouse.com/",
+    "publisher": "Wavelovers Surf House",
+    "type": "Campus / formación",
+    "eventId": "wavelovers-christmas-surf-week-2026",
+    "sports": [
+      "surf"
+    ],
+    "eventDateLabel": "21–28 diciembre 2026 · Gran Canaria",
+    "reviewed": "2026-12-21",
+    "verification": "official"
+  },
+  {
+    "island": "tenerife",
+    "date": null,
+    "title": "LASTOUT anuncia tres campus de surf en Las Américas para 2027",
+    "text": "LASTOUT publica tres campus de perfeccionamiento en Las Américas para principiantes, nivel intermedio y avanzado. El programa de diez días incluye cinco entrenamientos acuáticos de dos horas con técnicos locales, vídeo y surfskate. A fecha de consulta, el turno del 22 al 31 de enero figura completo; el del 12 al 21 de febrero anuncia plazas (1.140 €), y Surf & Skate, del 21 de febrero al 2 de marzo, también (1.190 €). No se indica plazo de cierre; disponibilidad sujeta a cambio.",
+    "url": "https://lastoutsurf.com/campy/teneryfa/",
+    "publisher": "LASTOUT Surf",
+    "type": "Campus / formación",
+    "eventId": "lastout-tenerife-2027-01",
+    "sports": [
+      "surf"
+    ],
+    "eventDateLabel": "22–31 enero (completo), 12–21 febrero y 21 febrero–2 marzo 2027",
+    "reviewed": "2026-12-21",
+    "verification": "official"
+  },
+  {
+    "island": "tenerife",
+    "date": null,
+    "title": "Dos campus de surf para familias en Adeje a comienzos de 2027",
+    "text": "La escuela LASTOUT publica dos campus de surf familiar en Adeje para adultos y menores de 5 a 18 años. Cada turno dura siete días e incluye cinco entrenamientos acuáticos con técnicos locales, vídeo, surfskate y actividades para los menores. El organizador indica plazas para ambas fechas y 1.150 € por participante, con igual tarifa para adultos y menores. No consta cierre de inscripciones.",
+    "url": "https://lastoutsurf.com/campy/teneryfa-family/",
+    "publisher": "LASTOUT Surf",
+    "type": "Campus / familia",
+    "eventId": "lastout-family-tenerife-2027-01",
+    "sports": [
+      "surf"
+    ],
+    "eventDateLabel": "31 enero–6 febrero y 6–12 febrero 2027 · Adeje",
     "reviewed": "2026-12-21",
     "verification": "official"
   }

@@ -691,6 +691,41 @@
       "fallback": "editorial/lanzarote-hace-surf-2026.svg",
       "preview": null,
       "own": null
+    },
+    "oceanside-volver-al-oceano-2026": {
+      "fallback": "editorial/oceanside-volver-al-oceano-2026.svg",
+      "preview": null,
+      "own": null
+    },
+    "wavelovers-christmas-surf-week-2026": {
+      "fallback": "editorial/wavelovers-christmas-surf-week-2026.svg",
+      "preview": null,
+      "own": null
+    },
+    "lastout-tenerife-2027-01": {
+      "fallback": "editorial/lastout-tenerife-2027-01.svg",
+      "preview": null,
+      "own": null
+    },
+    "lastout-tenerife-2027-02": {
+      "fallback": "editorial/lastout-tenerife-2027-02.svg",
+      "preview": null,
+      "own": null
+    },
+    "lastout-tenerife-2027-surf-skate": {
+      "fallback": "editorial/lastout-tenerife-2027-surf-skate.svg",
+      "preview": null,
+      "own": null
+    },
+    "lastout-family-tenerife-2027-01": {
+      "fallback": "editorial/lastout-family-tenerife-2027-01.svg",
+      "preview": null,
+      "own": null
+    },
+    "lastout-family-tenerife-2027-02": {
+      "fallback": "editorial/lastout-family-tenerife-2027-02.svg",
+      "preview": null,
+      "own": null
     }
   },
   "news": {
@@ -1303,6 +1338,26 @@
     },
     "c4804d4c439247e0": {
       "fallback": "editorial/news-c4804d4c439247e0.svg",
+      "preview": null,
+      "own": null
+    },
+    "efef2c9a2e99e157": {
+      "fallback": "editorial/news-efef2c9a2e99e157.svg",
+      "preview": null,
+      "own": null
+    },
+    "270b6e9d193b03f6": {
+      "fallback": "editorial/news-270b6e9d193b03f6.svg",
+      "preview": null,
+      "own": null
+    },
+    "49b4a19746c883eb": {
+      "fallback": "editorial/news-49b4a19746c883eb.svg",
+      "preview": null,
+      "own": null
+    },
+    "84d6e55279005732": {
+      "fallback": "editorial/news-84d6e55279005732.svg",
       "preview": null,
       "own": null
     }
