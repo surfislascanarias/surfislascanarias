@@ -1314,5 +1314,21 @@
     "eventDateLabel": "Temporada 2026/2027 · sábados y domingos; sesiones concretas pendientes",
     "reviewed": "2026-12-21",
     "verification": "official"
+  },
+  {
+    "island": "tenerife",
+    "date": "2026-11-04",
+    "title": "PADIS programa cuatro jornadas de SUP inclusivo en Tenerife para 2027",
+    "text": "El programa del Cabildo gestionado por Ideco incluye paddle surf para personas con discapacidad. Su calendario sitúa una jornada de náutica y SUP el 28 de enero en Los Cristianos y tres de SUP en Las Teresitas: 9 de marzo, 15 y 27 de abril. Las fechas pueden cambiar. La cifra de 1.901 participantes de 126 centros corresponde al PADIS completo, no al SUP. No se anuncian plazas individuales ni plazos de inscripción. Calendario oficial: https://www.idecogestion.net/wp-content/uploads/2026/10/20261028-padis-calendario_actividades_2026_2027_02-1-1.pdf",
+    "url": "https://www.idecogestion.net/news/el-padis-arranca-el-curso-en-el-ciat-con-una-jornada-de-bola-canaria/",
+    "publisher": "Ideco · Cabildo de Tenerife",
+    "type": "Jornada / inclusión social",
+    "eventId": "padis-sup-2027-01-28",
+    "sports": [
+      "sup"
+    ],
+    "eventDateLabel": "28 enero, 9 marzo, 15 y 27 abril 2027 · fechas programadas sujetas a cambios",
+    "reviewed": "2026-12-21",
+    "verification": "official"
   }
 ]

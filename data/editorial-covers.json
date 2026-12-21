@@ -736,6 +736,26 @@
       "fallback": "editorial/pajara-surf-kitesurf-2026-27.svg",
       "preview": null,
       "own": null
+    },
+    "padis-sup-2027-01-28": {
+      "fallback": "editorial/padis-sup-2027-01-28.svg",
+      "preview": null,
+      "own": null
+    },
+    "padis-sup-2027-03-09": {
+      "fallback": "editorial/padis-sup-2027-03-09.svg",
+      "preview": null,
+      "own": null
+    },
+    "padis-sup-2027-04-15": {
+      "fallback": "editorial/padis-sup-2027-04-15.svg",
+      "preview": null,
+      "own": null
+    },
+    "padis-sup-2027-04-27": {
+      "fallback": "editorial/padis-sup-2027-04-27.svg",
+      "preview": null,
+      "own": null
     }
   },
   "news": {
@@ -1378,6 +1398,11 @@
     },
     "48b63400ed4b10cd": {
       "fallback": "editorial/news-48b63400ed4b10cd.svg",
+      "preview": null,
+      "own": null
+    },
+    "69fbc701f3f17cb7": {
+      "fallback": "editorial/news-69fbc701f3f17cb7.svg",
       "preview": null,
       "own": null
     }
