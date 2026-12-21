@@ -717,16 +717,16 @@
       "name": "Lanzarote Quemao Class · 10.ª edición",
       "island": "lanzarote",
       "sport": "surf",
-      "category": "Surf / Bodyboard",
+      "category": "Open mixto de surf / Open mixto de bodyboard",
       "start": null,
       "end": null,
       "dateLabel": "Ventana: 17 noviembre 2026–27 mayo 2027",
       "place": "La Santa · Tinajo",
       "status": "Periodo de espera oficial",
-      "text": "Evento invitacional condicionado por el oleaje. La página de información para competidores indica este periodo de espera. Alejo Valido y Jesé de Armas acceden mediante las wildcards del Chinijo Rules. No equivale a una fecha de competición; el aviso verde oficial confirma la celebración.",
+      "text": "Evento invitacional condicionado por el oleaje, con 32 plazas por modalidad y lista de reservas para suplir bajas; no es una convocatoria abierta. Alejo Valido y Jesé de Armas acceden mediante las wildcards del Chinijo Rules. El periodo de espera no equivale a fechas de competición: la alerta naranja indica espera, la amarilla una posible activación y la verde confirma la celebración.",
       "source": "https://quemaoclass.com/informacioncompetidores",
       "kind": "waiting",
-      "reviewed": "2026-12-17",
+      "reviewed": "2026-12-21",
       "coverSources": [
         "https://corporativa.turismolanzarote.com/el-lanzarote-quemao-class-presenta-su-10a-edicion-consolidado-como-referente-mundial-del-surf-y-el-bodyboard/",
         "https://quemaoclass.com/alejo-valido-y-jese-de-armas-ganan-chinijo-rules-y-competiran-en-la-10a-edicion-del-lanzarote-quemao-class"
@@ -2624,6 +2624,22 @@
       "text": "La escuela LASTOUT publica dos campus de surf familiar en Adeje para adultos y menores de 5 a 18 años. Cada turno dura siete días e incluye cinco entrenamientos acuáticos con técnicos locales, vídeo, surfskate y actividades para los menores. El organizador indica plazas para ambas fechas y 1.150 € por participante, con igual tarifa para adultos y menores. No consta cierre de inscripciones.",
       "source": "https://lastoutsurf.com/campy/teneryfa-family/",
       "kind": "dated",
+      "reviewed": "2026-12-21"
+    },
+    {
+      "id": "zeconsciente-sup-tias-2026",
+      "name": "ZEConsciente · rutas de SUP ambiental",
+      "island": "lanzarote",
+      "sport": "sup",
+      "category": "SUP / Educación ambiental · 18 años o más",
+      "start": null,
+      "end": null,
+      "dateLabel": "Calendario 2026 · incluye diciembre; días pendientes",
+      "place": "Puerto del Carmen · Tías · ZEC Cagafrecho",
+      "status": "Programa municipal previo · salidas pendientes de confirmar",
+      "text": "La agenda municipal 2026 prevé rutas interpretativas de SUP para adultos durante el año, incluido diciembre. Horarios anunciados: 9:00 y 10:20; grupos de hasta diez personas. Reservas según el programa: School3S (https://www.school3s.com). No consta fecha concreta de las salidas restantes, plazo de inscripción, plaza disponible ni precio. No se extiende a 2027 sin anuncio oficial.",
+      "source": "https://www.ayuntamientodetias.es/wp-content/uploads/2026/03/EVENTOS-2026-PARA-PUBLICAR-ACTUALIZADA-3.pdf#page=6",
+      "kind": "provisional",
       "reviewed": "2026-12-21"
     }
   ],

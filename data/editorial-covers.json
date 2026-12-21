@@ -726,6 +726,11 @@
       "fallback": "editorial/lastout-family-tenerife-2027-02.svg",
       "preview": null,
       "own": null
+    },
+    "zeconsciente-sup-tias-2026": {
+      "fallback": "editorial/zeconsciente-sup-tias-2026.svg",
+      "preview": null,
+      "own": null
     }
   },
   "news": {
@@ -1358,6 +1363,11 @@
     },
     "84d6e55279005732": {
       "fallback": "editorial/news-84d6e55279005732.svg",
+      "preview": null,
+      "own": null
+    },
+    "c743c45056d19ff0": {
+      "fallback": "editorial/news-c743c45056d19ff0.svg",
       "preview": null,
       "own": null
     }

@@ -1281,5 +1281,21 @@
     "eventDateLabel": "31 enero–6 febrero y 6–12 febrero 2027 · Adeje",
     "reviewed": "2026-12-21",
     "verification": "official"
+  },
+  {
+    "island": "lanzarote",
+    "date": null,
+    "title": "SUP ambiental en Puerto del Carmen: programa ZEConsciente 2026",
+    "text": "La agenda municipal de 2026, publicada meses atrás, incluye en diciembre rutas guiadas de surf de remo para mayores de 18 años en Puerto del Carmen, dentro de ZEConsciente y con School3S. El objetivo es conocer y conservar la biodiversidad de la ZEC Cagafrecho. El programa indica dos horarios orientativos (9:00 y 10:20) y un máximo de diez participantes por grupo. No se han confirmado días de salida restantes, plazas ni precio para la última parte de diciembre. Es una programación previa, no una nueva apertura de inscripciones.",
+    "url": "https://www.ayuntamientodetias.es/wp-content/uploads/2026/03/EVENTOS-2026-PARA-PUBLICAR-ACTUALIZADA-3.pdf#page=6",
+    "publisher": "Ayuntamiento de Tías",
+    "type": "Jornada / comunidad",
+    "eventId": "zeconsciente-sup-tias-2026",
+    "sports": [
+      "sup"
+    ],
+    "eventDateLabel": "Calendario 2026 · incluye diciembre; días pendientes",
+    "reviewed": "2026-12-21",
+    "verification": "official"
   }
 ]
