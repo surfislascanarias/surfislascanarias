@@ -1297,5 +1297,22 @@
     "eventDateLabel": "Calendario 2026 · incluye diciembre; días pendientes",
     "reviewed": "2026-12-21",
     "verification": "official"
+  },
+  {
+    "island": "fuerteventura",
+    "date": null,
+    "title": "Surf y kitesurf de fin de semana en la agenda deportiva de Pájara",
+    "text": "La Concejalía de Deportes de Pájara incluye surf y kitesurf los sábados y domingos en su agenda de temporada 2026/2027, con fichas para Costa Calma, La Lajita, Morro Jable y Pájara. La programación de temporada no confirma sesiones concretas durante las fiestas. No se indican horas, playa de práctica, entidad ejecutora, categorías, edades, plazas, tarifas ni plazos de inscripción. Se incorpora al seguimiento comunitario como agenda vigente, no como una nueva convocatoria ni como inscripción abierta.",
+    "url": "https://www.pajara.es/agenda-deportiva/index.php?sport=Surf+y+kitesurf",
+    "publisher": "Ayuntamiento de Pájara · Concejalía de Deportes",
+    "type": "Agenda / comunidad",
+    "eventId": "pajara-surf-kitesurf-2026-27",
+    "sports": [
+      "surf",
+      "kitesurf"
+    ],
+    "eventDateLabel": "Temporada 2026/2027 · sábados y domingos; sesiones concretas pendientes",
+    "reviewed": "2026-12-21",
+    "verification": "official"
   }
 ]

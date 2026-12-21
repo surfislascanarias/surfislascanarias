@@ -731,6 +731,11 @@
       "fallback": "editorial/zeconsciente-sup-tias-2026.svg",
       "preview": null,
       "own": null
+    },
+    "pajara-surf-kitesurf-2026-27": {
+      "fallback": "editorial/pajara-surf-kitesurf-2026-27.svg",
+      "preview": null,
+      "own": null
     }
   },
   "news": {
@@ -1368,6 +1373,11 @@
     },
     "c743c45056d19ff0": {
       "fallback": "editorial/news-c743c45056d19ff0.svg",
+      "preview": null,
+      "own": null
+    },
+    "48b63400ed4b10cd": {
+      "fallback": "editorial/news-48b63400ed4b10cd.svg",
       "preview": null,
       "own": null
     }
