@@ -696,17 +696,20 @@
       "dateLabel": "25 noviembre–8 diciembre 2026",
       "place": "Playa de Las Américas · Arona",
       "status": "Resultados publicados",
-      "text": "Festival finalizado el 8 de diciembre. Las fichas de Junior Cup, Euromaster y Eurokids reúnen las crónicas y resultados de cada prueba.",
+      "text": "Festival finalizado el 8 de diciembre. Las fichas de Junior Cup, Euromaster y Eurokids reúnen las crónicas y resultados de cada prueba. La crónica de cierre de la FCS, publicada el 11 de diciembre, contabiliza más de 300 deportistas de más de 15 nacionalidades y actividades culturales, ambientales y deportivas.",
       "source": "https://www.eurosurfing.org/news/294-stefano-mandozzi-makes-eurokids-history-as-nahia-calderon-claims-the-u14-european-title-at-the-spring-surfest-las-americas-pro",
       "kind": "archive",
-      "reviewed": "2026-12-16",
+      "reviewed": "2026-12-21",
       "coverSources": [
         "https://www.eurosurfing.org/news/276-registrations-open-for-the-euromaster-and-eurokids-at-the-spring-surfest-las-americas-pro",
         "https://surfing.es/abiertas-las-inscripciones-para-el-euromaster-y-eurokids-del-spring-surfest-las-americas-pro/"
       ],
       "editorialPriority": 5,
       "editorialGuideLocated": true,
-      "editorialNote": "Festival finalizado el 8 de diciembre. Las fichas de Junior Cup, Euromaster y Eurokids reúnen las crónicas y resultados de cada prueba."
+      "editorialNote": "Festival finalizado el 8 de diciembre. Las fichas de Junior Cup, Euromaster y Eurokids reúnen las crónicas y resultados de cada prueba. La crónica de cierre de la FCS, publicada el 11 de diciembre, contabiliza más de 300 deportistas de más de 15 nacionalidades y actividades culturales, ambientales y deportivas.",
+      "resultSources": [
+        "https://fcsurf.es/noticias/resultados-campeonatos/el-spring-surfest-las-americas-pro-cierra-su-novena-edicion/"
+      ]
     },
     {
       "id": "quemao-class",
@@ -2412,6 +2415,70 @@
       "text": "Angie Ringleb y Tehillah McGuinness anuncian un programa intensivo con grupo de hasta cuatro surfistas, sesiones de técnica y práctica supervisada, vídeo y teoría. Dirigido a principiantes con experiencia y nivel intermedio; idiomas inglés y alemán. Precio de programa publicado: 1.980 €. Reservas anunciadas abiertas, sin plazo publicado; consultar disponibilidad.",
       "source": "https://nombsurf.com/surftrips/intense-surf-camp-fuerteventura/",
       "kind": "dated",
+      "reviewed": "2026-12-21"
+    },
+    {
+      "id": "haria-escuela-surf-bodyboard-2026",
+      "name": "Escuela de Surf y Bodyboard Juventud Haría 2026",
+      "island": "lanzarote",
+      "place": "La Garita · Arrieta, Haría",
+      "sport": "surf",
+      "category": "Surf / Bodyboard · cantera",
+      "dateLabel": "Febrero–diciembre 2026 · programa inicial",
+      "kind": "watch",
+      "status": "Convocatoria de enero · últimas sesiones no verificadas",
+      "text": "El Ayuntamiento y Club Octopus anunciaron clases de domingo para jóvenes nacidos entre 2008 y 2018, con tres grupos de 75 minutos. El portal de Juventud detalla horario desde las 8:45 y necesidad de saber nadar; la actividad es gratuita, con ficha federativa anual de 50 €. El programa abarcaba febrero a diciembre, sin confirmación específica de las últimas sesiones ni de edición de 2027. Consultar https://juventudharia.es/escuela-surf-bodyboard-juventud-haria-2026/.",
+      "source": "https://www.ayuntamientodeharia.com/haria/el-ayuntamiento-pone-en-marcha-la-escuela-de-surf-y-bodyboard-juventud-haria-2026/",
+      "start": null,
+      "end": null,
+      "reviewed": "2026-12-21"
+    },
+    {
+      "id": "calima-junior-day-camp-2027",
+      "name": "Junior Day Camp · Calima Surf",
+      "island": "lanzarote",
+      "place": "Playa de Famara · Teguise",
+      "sport": "surf",
+      "category": "Surf / Cantera · 7–14 años",
+      "dateLabel": "Julio–agosto 2027 · sin turnos concretos",
+      "kind": "provisional",
+      "status": "Periodo anunciado · consultar turnos y plazas",
+      "text": "Campamento de día para menores de 7 a 14 años, organizado en grupos de 7–11 y 12–14. Incluye clases con monitores, material, comida, merienda y transporte a la playa. Horario orientativo 10:00–16:00; reserva por día o cinco días, sin fechas de turnos ni plazo publicado. Se requiere adulto responsable en la isla.",
+      "source": "https://calimasurf.com/es/camp-menores/campamentos-de-verano",
+      "start": null,
+      "end": null,
+      "reviewed": "2026-12-21"
+    },
+    {
+      "id": "sup-fit-yoga-arguineguin-abril-2027",
+      "name": "Retiro SUP Fit Yoga · Abril",
+      "island": "gran-canaria",
+      "place": "Arguineguín · Mogán",
+      "sport": "sup",
+      "category": "SUP / Formación y comunidad",
+      "dateLabel": "5–9 abril 2027",
+      "kind": "dated",
+      "status": "Fecha anunciada · consultar disponibilidad",
+      "text": "Programa de cinco días en español con cuatro sesiones de paddle surf y SUP yoga adaptadas a diferentes niveles y grupo de hasta seis participantes. No consta cierre de inscripciones; la organizadora ofrece solicitud de plazas y reserva. La disponibilidad real debe consultarse en la fuente.",
+      "source": "https://supfityoga.com/retiro-paddle-surf-yoga/",
+      "start": "2027-04-05",
+      "end": "2027-04-09",
+      "reviewed": "2026-12-21"
+    },
+    {
+      "id": "sup-fit-yoga-arguineguin-mayo-2027",
+      "name": "Retiro SUP Fit Yoga · Mayo",
+      "island": "gran-canaria",
+      "place": "Arguineguín · Mogán",
+      "sport": "sup",
+      "category": "SUP / Formación y comunidad",
+      "dateLabel": "10–14 mayo 2027",
+      "kind": "dated",
+      "status": "Fecha anunciada · consultar disponibilidad",
+      "text": "Programa de cinco días en español con cuatro sesiones de paddle surf y SUP yoga adaptadas a diferentes niveles y grupo de hasta seis participantes. No consta cierre de inscripciones; la organizadora ofrece solicitud de plazas y reserva. La disponibilidad real debe consultarse en la fuente.",
+      "source": "https://supfityoga.com/retiro-paddle-surf-yoga/",
+      "start": "2027-05-10",
+      "end": "2027-05-14",
       "reviewed": "2026-12-21"
     }
   ],

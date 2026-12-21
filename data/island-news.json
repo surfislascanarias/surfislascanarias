@@ -1068,5 +1068,89 @@
     "eventDateLabel": "19–27 junio 2027",
     "reviewed": "2026-12-21",
     "verification": "official"
+  },
+  {
+    "island": "tenerife",
+    "date": "2026-12-17",
+    "title": "La FCS anuncia un servicio de protección de menores para el surfing canario",
+    "text": "La federación anuncia un protocolo de prevención y respuesta ante situaciones de violencia, una persona delegada de protección y dos vías de comunicación, incluida una opción anónima en línea. El servicio está dirigido a deportistas menores, familias, clubes, escuelas y personal técnico de todo el archipiélago; Tenerife identifica la sede fiscal federativa, no una jornada local.",
+    "url": "https://fcsurf.es/noticias/actualidad/la-federacion-canaria-de-surf-impulsa-un-servicio-de-proteccion-integral-para-menores-en-el-ambito-deportivo/",
+    "publisher": "Federación Canaria de Surfing",
+    "type": "Noticia / cantera",
+    "sports": [
+      "surf",
+      "bodyboard",
+      "longboard",
+      "sup",
+      "parasurfing"
+    ],
+    "eventDateLabel": "Servicio de ámbito autonómico anunciado el 17 de diciembre; sin fecha de jornada.",
+    "reviewed": "2026-12-21",
+    "verification": "official"
+  },
+  {
+    "island": "tenerife",
+    "date": "2026-12-11",
+    "title": "La FCS cifra en más de 300 deportistas la participación del Spring Surfest",
+    "text": "La crónica de cierre del festival de Arona contabiliza más de 300 deportistas de más de 15 nacionalidades entre el 25 de noviembre y el 8 de diciembre. Reúne el balance de la ESF Junior Cup, Euromaster y Eurokids, junto con actividades culturales, ambientales y deportivas. Es un balance del festival, no un nuevo resultado de competición.",
+    "url": "https://fcsurf.es/noticias/resultados-campeonatos/el-spring-surfest-las-americas-pro-cierra-su-novena-edicion/",
+    "publisher": "Federación Canaria de Surfing",
+    "type": "Jornada / comunidad",
+    "sports": [
+      "surf"
+    ],
+    "eventDateLabel": "25 noviembre–8 diciembre 2026",
+    "reviewed": "2026-12-21",
+    "verification": "official",
+    "eventId": "las-americas-pro"
+  },
+  {
+    "island": "lanzarote",
+    "date": "2026-01-19",
+    "title": "Archivo de cantera: Escuela de Surf y Bodyboard Juventud Haría 2026",
+    "text": "El Ayuntamiento y el Club Octopus programaron formación dominical de febrero a diciembre en La Garita (Arrieta), para jóvenes nacidos entre 2008 y 2018. El anuncio indica actividad gratuita y ficha federativa anual de 50 €. La convocatoria es de enero: no consta confirmación específica de las últimas sesiones de diciembre ni de la edición 2027.",
+    "url": "https://www.ayuntamientodeharia.com/haria/el-ayuntamiento-pone-en-marcha-la-escuela-de-surf-y-bodyboard-juventud-haria-2026/",
+    "publisher": "Ayuntamiento de Haría",
+    "type": "Archivo de convocatoria",
+    "sports": [
+      "surf",
+      "bodyboard"
+    ],
+    "eventDateLabel": "Febrero–diciembre 2026 · últimas sesiones por verificar",
+    "reviewed": "2026-12-21",
+    "verification": "official",
+    "eventId": "haria-escuela-surf-bodyboard-2026"
+  },
+  {
+    "island": "lanzarote",
+    "date": null,
+    "title": "Calima Surf anuncia un campamento diurno de cantera en Famara para el verano 2027",
+    "text": "El Junior Day Camp se anuncia para julio y agosto de 2027, con surf, actividades de playa y grupos de 7–11 y 12–14 años. La escuela ofrece reserva por día o semana de cinco días; no publica turnos concretos ni plazo de inscripción. Los menores deben tener un adulto responsable en la isla.",
+    "url": "https://calimasurf.com/es/camp-menores/campamentos-de-verano",
+    "publisher": "Calima Surf School",
+    "type": "Clínica / formación",
+    "sports": [
+      "surf"
+    ],
+    "eventDateLabel": "Julio–agosto 2027 · turnos concretos pendientes",
+    "reviewed": "2026-12-21",
+    "verification": "official",
+    "eventId": "calima-junior-day-camp-2027"
+  },
+  {
+    "island": "gran-canaria",
+    "date": null,
+    "title": "SUP Fit Yoga anuncia dos retiros de paddle surf en Arguineguín para primavera de 2027",
+    "text": "El calendario 2027 del organizador publica dos programas de cinco días, del 5 al 9 de abril y del 10 al 14 de mayo, en grupos de hasta seis personas, en español, con sesiones de SUP y SUP yoga adaptadas al nivel. Consultar plazas. La misma página conserva fechas sin año para otros meses, que no se incorporan como confirmadas.",
+    "url": "https://supfityoga.com/retiro-paddle-surf-yoga/",
+    "publisher": "SUP Fit Yoga",
+    "type": "Clínica / formación",
+    "sports": [
+      "sup"
+    ],
+    "eventDateLabel": "5–9 abril y 10–14 mayo 2027",
+    "reviewed": "2026-12-21",
+    "verification": "official",
+    "eventId": "sup-fit-yoga-arguineguin-abril-2027"
   }
 ]
