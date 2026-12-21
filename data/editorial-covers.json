@@ -621,6 +621,46 @@
       "fallback": "editorial/lanzarote-international-regatta-windsurfer-2027.svg",
       "preview": null,
       "own": null
+    },
+    "lpa-tag-team-2026": {
+      "fallback": "editorial/lpa-tag-team-2026.svg",
+      "preview": null,
+      "own": null
+    },
+    "gc-surf-fest-cierre-2026": {
+      "fallback": "editorial/gc-surf-fest-cierre-2026.svg",
+      "preview": null,
+      "own": null
+    },
+    "windsurf-boost-camp-gran-canaria-2027": {
+      "fallback": "editorial/windsurf-boost-camp-gran-canaria-2027.svg",
+      "preview": null,
+      "own": null
+    },
+    "daniele-next-step-fuerteventura-2027": {
+      "fallback": "editorial/daniele-next-step-fuerteventura-2027.svg",
+      "preview": null,
+      "own": null
+    },
+    "daniele-roots-fuerteventura-2027": {
+      "fallback": "editorial/daniele-roots-fuerteventura-2027.svg",
+      "preview": null,
+      "own": null
+    },
+    "daniele-first-step-fuerteventura-2027": {
+      "fallback": "editorial/daniele-first-step-fuerteventura-2027.svg",
+      "preview": null,
+      "own": null
+    },
+    "glissexperience-lanzarote-2027": {
+      "fallback": "editorial/glissexperience-lanzarote-2027.svg",
+      "preview": null,
+      "own": null
+    },
+    "nomb-intensive-surf-fuerteventura-2027": {
+      "fallback": "editorial/nomb-intensive-surf-fuerteventura-2027.svg",
+      "preview": null,
+      "own": null
     }
   },
   "news": {
@@ -1148,6 +1188,46 @@
     },
     "aaae59d270bb4044": {
       "fallback": "editorial/news-aaae59d270bb4044.svg",
+      "preview": null,
+      "own": null
+    },
+    "6808593178b7c06d": {
+      "fallback": "editorial/news-6808593178b7c06d.svg",
+      "preview": null,
+      "own": null
+    },
+    "fcf0fe6c3abab6ed": {
+      "fallback": "editorial/news-fcf0fe6c3abab6ed.svg",
+      "preview": null,
+      "own": null
+    },
+    "9f0a1867a7e0cc71": {
+      "fallback": "editorial/news-9f0a1867a7e0cc71.svg",
+      "preview": null,
+      "own": null
+    },
+    "b96a026e14e3b522": {
+      "fallback": "editorial/news-b96a026e14e3b522.svg",
+      "preview": null,
+      "own": null
+    },
+    "7882fa81d1a45a8f": {
+      "fallback": "editorial/news-7882fa81d1a45a8f.svg",
+      "preview": null,
+      "own": null
+    },
+    "4adf57d7e83f4747": {
+      "fallback": "editorial/news-4adf57d7e83f4747.svg",
+      "preview": null,
+      "own": null
+    },
+    "646401d2e34a13f7": {
+      "fallback": "editorial/news-646401d2e34a13f7.svg",
+      "preview": null,
+      "own": null
+    },
+    "5e020c9f5c2bfc03": {
+      "fallback": "editorial/news-5e020c9f5c2bfc03.svg",
       "preview": null,
       "own": null
     }

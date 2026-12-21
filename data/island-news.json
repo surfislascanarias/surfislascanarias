@@ -937,5 +937,136 @@
     "eventDateLabel": "30–31 enero 2027 · Windsurfer; iQFOiL pendiente de confirmación",
     "reviewed": "2026-12-21",
     "verification": "official"
+  },
+  {
+    "island": "gran-canaria",
+    "date": "2026-12-15",
+    "title": "Potencia gana el Open LPA Tag Team y Deraeve e Hidalgo reciben los premios Promises",
+    "text": "Potencia, con Conor Donegan, Cristian Portelli y Julieta Rodríguez, se impuso el 12 de diciembre en los relevos mixtos. Los Personajes (Néstor García, Lian Dunkerberg y Kenia López) fueron segundos. Kamiele Deraeve y Adriana Hidalgo recibieron los premios Open LPA Promises a los mejores sub-18. La crónica oficial solo publica los dos primeros equipos.",
+    "url": "https://surfing.es/el-mejor-surf-de-espana-por-equipos-deslumbra-en-la-cicer/",
+    "publisher": "Surfing.es (FESurfing) / MPG Comunicación",
+    "type": "Resultado",
+    "eventId": "lpa-tag-team-2026",
+    "sports": [
+      "surf"
+    ],
+    "eventDateLabel": "12 diciembre 2026",
+    "reviewed": "2026-12-21",
+    "verification": "official"
+  },
+  {
+    "island": "gran-canaria",
+    "date": "2026-12-16",
+    "title": "Longboard y limpieza de playa en el cierre del Gran Canaria Surf Fest",
+    "text": "El 13 de diciembre, el festival cerró con una exhibición de longboard en la que participaron Joel Rodríguez, Tony Araya, Julieta Rodríguez y Kenia López. Oceans4Life y GC Surf Map organizaron una limpieza de La Cícer y se celebró una sesión de yoga de Isyoga. La crónica confirma estas actividades; no fue una prueba de longboard con clasificación.",
+    "url": "https://surfing.es/el-gran-canaria-surf-fest-cierra-2026-con-la-esencia-del-mejor-surf/",
+    "publisher": "Surfing.es (FESurfing) / MPG Comunicación",
+    "type": "Jornada / comunidad",
+    "eventId": "gc-surf-fest-cierre-2026",
+    "sports": [
+      "longboard",
+      "surf"
+    ],
+    "eventDateLabel": "13 diciembre 2026",
+    "reviewed": "2026-12-21",
+    "verification": "official"
+  },
+  {
+    "island": "gran-canaria",
+    "date": null,
+    "title": "Archivo: convocatoria de limpieza de playa con Oceans4Life en La Cícer",
+    "text": "Oceans4Life anunció la limpieza del 13 de diciembre de 11:00 a 12:00 junto a GC SurfMap y Luwak. El encuentro ya ha pasado; la crónica del cierre confirma que se realizó.",
+    "url": "https://es.oceans4life.com/event-details-registration/beach-clean-up-with-gc-surfmap-and-luwak-restaurante-at-lpa-surf-city",
+    "publisher": "Oceans4Life Gran Canaria",
+    "type": "Archivo de convocatoria",
+    "eventId": "gc-surf-fest-cierre-2026",
+    "sports": [
+      "surf",
+      "longboard"
+    ],
+    "eventDateLabel": "13 diciembre 2026 · 11:00–12:00",
+    "reviewed": "2026-12-21",
+    "verification": "official",
+    "superseded": "https://surfing.es/el-gran-canaria-surf-fest-cierra-2026-con-la-esencia-del-mejor-surf/"
+  },
+  {
+    "island": "gran-canaria",
+    "date": "2026-12-21",
+    "title": "Surfing.es TV reúne las finales de las Ligas PRO de Tenerife y Gran Canaria",
+    "text": "El capítulo 46 de la novena temporada, publicado el 21 de diciembre, presenta los cierres de las Ligas PRO en Punta Blanca y La Cícer. Es material audiovisual para recuperar las competiciones ya celebradas, no una nueva prueba.",
+    "url": "https://surfing.es/surfinges-cap-46-t9/",
+    "publisher": "Surfing.es TV / FESurfing",
+    "type": "Noticia",
+    "eventId": "lpa-surf-city-2026",
+    "sports": [
+      "surf"
+    ],
+    "eventDateLabel": "6–7 diciembre (Punta Blanca) y 11 diciembre 2026 (La Cícer)",
+    "reviewed": "2026-12-21",
+    "verification": "official"
+  },
+  {
+    "island": "gran-canaria",
+    "date": null,
+    "title": "Windsurf Boost Camp prepara su regreso a Gran Canaria en 2027",
+    "text": "Justyna Sniady y Jorge Vera García sitúan sus próximas clínicas en la isla entre mayo y septiembre, sin fechas definitivas. Se admite interés previo, no una inscripción a una fecha cerrada.",
+    "url": "https://www.justynasniady.com/clinics",
+    "publisher": "Justyna Sniady / Dr Windsurf",
+    "type": "Clínica / formación",
+    "eventId": "windsurf-boost-camp-gran-canaria-2027",
+    "sports": [
+      "windsurf"
+    ],
+    "eventDateLabel": "Mayo–septiembre 2027 · TBC",
+    "reviewed": "2026-12-21",
+    "verification": "official"
+  },
+  {
+    "island": "fuerteventura",
+    "date": null,
+    "title": "Daniele Moscardini anuncia tres programas de formación de surf en Fuerteventura",
+    "text": "Next Step (5–12 marzo) está dirigido a surfistas de nivel intermedio y cuenta con oferta hasta el 24 de diciembre. First Step (1–8 mayo) anuncia fechas, sin programa completo. Roots 01 figura el 10–14 febrero de 2027 en el calendario y detalles, pero 2026 en su cabecera: año pendiente de aclaración.",
+    "url": "https://danielemoscardini.com/surf-retreats/",
+    "publisher": "Daniele Moscardini · Surf Coach",
+    "type": "Clínica / formación",
+    "eventId": "daniele-next-step-fuerteventura-2027",
+    "sports": [
+      "surf"
+    ],
+    "eventDateLabel": "10–14 febrero (año pendiente); 5–12 marzo y 1–8 mayo 2027",
+    "reviewed": "2026-12-21",
+    "verification": "official"
+  },
+  {
+    "island": "lanzarote",
+    "date": null,
+    "title": "Gliss’eXperience programa una semana de formación de surf para adultos en Lanzarote",
+    "text": "La convocatoria oficial sitúa el campamento del 6 al 13 de febrero de 2027, con diez sesiones por niveles y análisis técnico en vídeo. El plazo indicado para inscribirse cierra el 5 de enero; consultar condiciones y plazas.",
+    "url": "https://www.glissexperience.com/surfcamp-au-canaries-lanzarote/",
+    "publisher": "Gliss’eXperience",
+    "type": "Clínica / formación",
+    "eventId": "glissexperience-lanzarote-2027",
+    "sports": [
+      "surf"
+    ],
+    "eventDateLabel": "6–13 febrero 2027 · plazo 5 enero",
+    "reviewed": "2026-12-21",
+    "verification": "official"
+  },
+  {
+    "island": "fuerteventura",
+    "date": null,
+    "title": "NOMB Surf anuncia un programa intensivo de técnica de surf para junio",
+    "text": "Del 19 al 27 de junio de 2027, Angie Ringleb y Tehillah McGuinness anuncian formación para un máximo de cuatro surfistas de iniciación con experiencia a nivel intermedio. Incluye práctica y revisión técnica con vídeo. Reservas publicadas abiertas, sin fecha límite indicada.",
+    "url": "https://nombsurf.com/surftrips/intense-surf-camp-fuerteventura/",
+    "publisher": "NOMB Surf",
+    "type": "Clínica / formación",
+    "eventId": "nomb-intensive-surf-fuerteventura-2027",
+    "sports": [
+      "surf"
+    ],
+    "eventDateLabel": "19–27 junio 2027",
+    "reviewed": "2026-12-21",
+    "verification": "official"
   }
 ]
