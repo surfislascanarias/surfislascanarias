@@ -1499,5 +1499,21 @@
       "surf"
     ],
     "eventDateLabel": "12–16 febrero 2027"
+  },
+  {
+    "island": "la-graciosa",
+    "date": null,
+    "title": "La XXXI Travesía El Río tiene fecha oficial para octubre de 2027",
+    "text": "El Servicio Insular de Deportes del Cabildo de Lanzarote anuncia la 31.ª edición de la travesía a nado entre Bajo El Risco y Caleta de Sebo para el sábado 9 de octubre de 2027, a las 12:30 aproximadamente. El recorrido anunciado es de 2.600 metros. El reglamento de 2027 está pendiente; la página muestra inscripciones de adultos y menores cerradas, sin una nueva convocatoria ni plazos publicados. La fecha también figura en el calendario insular del 10 de noviembre de 2026: https://lanzarotedeportes.com/eventos-deportivos-lanzarote-y-la-graciosa-2027/. La ficha específica no indica fecha de publicación.",
+    "url": "https://lanzarotedeportes.com/tnelrio/",
+    "publisher": "Cabildo de Lanzarote · Servicio Insular de Deportes",
+    "type": "Calendario / aguas abiertas",
+    "eventId": "travesia-rio-2027",
+    "reviewed": "2026-12-21",
+    "verification": "official",
+    "sports": [
+      "aguas-abiertas"
+    ],
+    "eventDateLabel": "9 octubre 2027 · 12:30 h aprox."
   }
 ]

@@ -766,6 +766,11 @@
       "fallback": "editorial/lets-surf-together-fuerteventura-2027-02.svg",
       "preview": null,
       "own": null
+    },
+    "travesia-rio-2027": {
+      "fallback": "editorial/travesia-rio-2027.svg",
+      "preview": null,
+      "own": null
     }
   },
   "news": {
@@ -1463,6 +1468,11 @@
     },
     "38d1a743fbbb62d6": {
       "fallback": "editorial/news-38d1a743fbbb62d6.svg",
+      "preview": null,
+      "own": null
+    },
+    "0c0f70f94396db5c": {
+      "fallback": "editorial/news-0c0f70f94396db5c.svg",
       "preview": null,
       "own": null
     }

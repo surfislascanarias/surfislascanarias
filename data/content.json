@@ -2753,6 +2753,22 @@
       "sport": "surf",
       "kind": "dated",
       "reviewed": "2026-12-21"
+    },
+    {
+      "id": "travesia-rio-2027",
+      "name": "XXXI Travesía a Nado El Río",
+      "island": "la-graciosa",
+      "sport": "aguas-abiertas",
+      "category": "Natación en aguas abiertas",
+      "start": "2027-10-09",
+      "end": "2027-10-09",
+      "dateLabel": "9 octubre 2027 · 12:30 h aprox.",
+      "place": "Bajo El Risco (Lanzarote) – Caleta de Sebo (La Graciosa)",
+      "status": "Fecha anunciada · reglamento e inscripciones pendientes",
+      "text": "El Cabildo de Lanzarote anuncia esta travesía de 2.600 metros el 9 de octubre a las 12:30 aproximadamente, con actividad de participantes en Caleta de Sebo y salida en Bajo El Risco. La ficha oficial muestra inscripciones cerradas para adultos y menores; reglamento, categorías, condiciones y plazo específico de 2027 pendientes. Fecha también recogida en el calendario insular del 10 de noviembre de 2026: https://lanzarotedeportes.com/eventos-deportivos-lanzarote-y-la-graciosa-2027/.",
+      "source": "https://lanzarotedeportes.com/tnelrio/",
+      "kind": "dated",
+      "reviewed": "2026-12-21"
     }
   ],
   "forecastLocations": [
