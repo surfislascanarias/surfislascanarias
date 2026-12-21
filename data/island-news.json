@@ -3,7 +3,7 @@
     "island": "fuerteventura",
     "date": "2026-12-18",
     "title": "La PWA prevé el regreso del Grand Slam de Fuerteventura en 2027",
-    "text": "La PWA incluye el regreso del Fuerteventura PWA Grand Slam en su calendario 2027, con Slalom X y Freestyle. El organismo advierte que el programa es tentativo y que el calendario final se confirmará a comienzos de enero; la publicación no detalla fechas, sede ni apertura de inscripciones.",
+    "text": "El gráfico del calendario PWA 2027 sitúa el Grand Slam de Fuerteventura del 16 al 25 de julio, con Slalom X y Freestyle. Es una previsión sujeta a cambios: la PWA espera confirmar su programa a comienzos de enero. No consta playa concreta ni apertura de inscripciones. Gráfico oficial: https://www.pwaworldtour.com/fileadmin/user/main_editors/images/News/2020/WT_2027_Updated.png.",
     "url": "https://www.pwaworldtour.com/news/detail/2027-pwa-world-tour-calendar/",
     "publisher": "PWA World Tour",
     "type": "Calendario provisional",
@@ -12,8 +12,8 @@
       "windsurf",
       "foil"
     ],
-    "eventDateLabel": "Fuerteventura · 2027; fechas, sede e inscripciones pendientes de confirmación oficial.",
-    "reviewed": "2026-12-19",
+    "eventDateLabel": "16–25 julio 2027 · Fuerteventura (fechas tentativas)",
+    "reviewed": "2026-12-21",
     "verification": "official"
   },
   {
@@ -1152,5 +1152,70 @@
     "reviewed": "2026-12-21",
     "verification": "official",
     "eventId": "sup-fit-yoga-arguineguin-abril-2027"
+  },
+  {
+    "island": "gran-canaria",
+    "date": "2026-12-17",
+    "title": "El Frontón, protagonista del documental oficial IBC 2026",
+    "text": "El circuito IBC presenta Beyond Competition: No Holding Back, con imágenes de Chile, México, Brasil y Canarias. El capítulo de El Frontón recoge las experiencias de Armide Soliveres, Amaury Lavernhe, Ethan Capdeville y otros riders; Tristan Roberts repasa su evolución en la ola de Gáldar. La publicación incluye el vídeo completo y anuncia que el calendario 2027 se comunicará próximamente.",
+    "url": "https://ibcworldtour.com/news/no-holding-back-the-official-documentary-of-the-2026-season",
+    "publisher": "IBC World Tour",
+    "type": "Noticia / audiovisual",
+    "eventId": "fronton-king-2026",
+    "sports": [
+      "bodyboard"
+    ],
+    "eventDateLabel": "17 diciembre 2026 · estreno del documental; temporada 2026",
+    "reviewed": "2026-12-21",
+    "verification": "official"
+  },
+  {
+    "island": "gran-canaria",
+    "date": "2026-11-12",
+    "title": "Archivo: Alberto Pérez revalida el Grom King Pro 2026",
+    "text": "El balance oficial del IBC confirma que Alberto Pérez volvió a ganar el Grom King Pro, última clasificatoria para la gran final júnior. La clasificación de la prueba sitúa a Jorge Morales segundo, Mael Martinez tercero y Frederico Castelo cuarto. Resultados: https://ibcworldtour.com/events/6a3e50341f907c57a0591e2a.",
+    "url": "https://ibcworldtour.com/news/2026-ibc-world-tour-season-recap",
+    "publisher": "IBC World Tour",
+    "type": "Resultado / archivo",
+    "eventId": "grom-king-pro-2026",
+    "sports": [
+      "bodyboard"
+    ],
+    "eventDateLabel": "10–13 septiembre 2026 · Arucas, Gran Canaria",
+    "reviewed": "2026-12-21",
+    "verification": "official"
+  },
+  {
+    "island": "gran-canaria",
+    "date": "2026-10-29",
+    "title": "Archivo: Armide Soliveres y Damiano Bonazzi ganan el Frontón King",
+    "text": "La crónica final del IBC del 29 de octubre confirma a Armide Soliveres como ganador absoluto, seguido de Amaury Lavernhe y los terceros ex aequo Tristan Roberts y Pierre-Louis Costes. En júnior masculino se impuso Damiano Bonazzi a Davey Anderson y obtuvo el título mundial. Roberts aseguró su tercer mundial absoluto. La fuente lista únicamente los dos finalistas júnior.",
+    "url": "https://ibcworldtour.com/news/damiano-bonazzi-crowned-junior-world-champion-and-armide-soliveres-rules-the-gran-canaria-fronton-king-on-an-epic-day-of-competition",
+    "publisher": "IBC World Tour",
+    "type": "Resultado / archivo",
+    "eventId": "fronton-king-2026",
+    "sports": [
+      "bodyboard"
+    ],
+    "eventDateLabel": "29 octubre 2026 · finales, El Frontón, Gáldar",
+    "reviewed": "2026-12-21",
+    "verification": "official"
+  },
+  {
+    "island": "lanzarote",
+    "date": "2026-09-28",
+    "title": "Archivo: más de 40 jóvenes practican surf y bodyboard en Famara",
+    "text": "QuemaoHub confirma que la jornada gratuita Lanzarote Hace Surf del 26 de septiembre reunió a más de 40 estudiantes de ESO de centros públicos. JMC Surf School y La Santa Surf School acompañaron la iniciación a ambas modalidades. La inscripción de esta edición terminó el 24 de septiembre; no se anuncia una próxima fecha.",
+    "url": "https://quemaoclass.com/lanzarote-hace-surf-mas-40-jovenes-famara",
+    "publisher": "Lanzarote Quemao Class / QuemaoHub",
+    "type": "Jornada / archivo",
+    "eventId": "lanzarote-hace-surf-2026",
+    "sports": [
+      "surf",
+      "bodyboard"
+    ],
+    "eventDateLabel": "26 septiembre 2026 · playa de Famara, Teguise",
+    "reviewed": "2026-12-21",
+    "verification": "official"
   }
 ]

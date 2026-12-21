@@ -681,6 +681,16 @@
       "fallback": "editorial/sup-fit-yoga-arguineguin-mayo-2027.svg",
       "preview": null,
       "own": null
+    },
+    "grom-king-pro-2026": {
+      "fallback": "editorial/grom-king-pro-2026.svg",
+      "preview": null,
+      "own": null
+    },
+    "lanzarote-hace-surf-2026": {
+      "fallback": "editorial/lanzarote-hace-surf-2026.svg",
+      "preview": null,
+      "own": null
     }
   },
   "news": {
@@ -1273,6 +1283,26 @@
     },
     "86eb4761e7e73d04": {
       "fallback": "editorial/news-86eb4761e7e73d04.svg",
+      "preview": null,
+      "own": null
+    },
+    "bbda04a13526962f": {
+      "fallback": "editorial/news-bbda04a13526962f.svg",
+      "preview": null,
+      "own": null
+    },
+    "793815d748b764f7": {
+      "fallback": "editorial/news-793815d748b764f7.svg",
+      "preview": null,
+      "own": null
+    },
+    "fc5a0721dd0629f6": {
+      "fallback": "editorial/news-fc5a0721dd0629f6.svg",
+      "preview": null,
+      "own": null
+    },
+    "c4804d4c439247e0": {
+      "fallback": "editorial/news-c4804d4c439247e0.svg",
       "preview": null,
       "own": null
     }
