@@ -32,14 +32,18 @@ def set_attr(tag,key,value):
 def del_attr(tag,key):
     return re.sub(r'\s'+re.escape(key)+r'="[^"]*"', '',tag,count=1)
 def optimize(tag,page):
-    a=attrs(tag); src=unescape(a.get('src',''))
+    a=attrs(tag); src=unescape(a.get('data-src') or a.get('src',''))
+    if a.get('data-src'):
+        tag=set_attr(del_attr(tag,'data-src'),'src',src)
+        a=attrs(tag)
+    if '/performance/' in src:return tag
     if not src or urlsplit(src).scheme or src.startswith('//'):return tag
     p=(page.parent/unquote(urlsplit(src).path)).resolve()
     if not p.is_file() or ROOT/'assets/img' not in p.parents or p.suffix.lower() not in ('.jpg','.jpeg','.png','.webp'):return tag
     classes=a.get('class','').split()
     if 'hero-photo' in classes or 'island-hero-slide' in classes: widths=(640,960,1440,1800);sizes='100vw'
     elif p.name=='logo.png':widths=(112,);sizes='56px'
-    elif 'island-slide' in classes:widths=(320,480,640);sizes='(max-width: 600px) 46vw, (max-width: 1000px) 33vw, 25vw'
+    elif 'island-slide' in classes:widths=(320,480,640);sizes='(max-width: 400px) calc(100vw - 40px), (max-width: 1000px) 46vw, 25vw'
     elif 'brand-poster' in classes:widths=(320,480,720);sizes='(max-width: 600px) 280px, 360px'
     else:widths=(320,640,960);sizes='(max-width: 600px) 100vw, (max-width: 1000px) 50vw, 33vw'
     import os
