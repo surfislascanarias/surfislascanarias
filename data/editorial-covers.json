@@ -781,6 +781,36 @@
       "fallback": "editorial/next-on-tour-youth-wave-camp-2027.svg",
       "preview": null,
       "own": null
+    },
+    "wpc-sup-race-enero-2027": {
+      "fallback": "editorial/wpc-sup-race-enero-2027.svg",
+      "preview": null,
+      "own": null
+    },
+    "wpc-watermen-week-2027": {
+      "fallback": "editorial/wpc-watermen-week-2027.svg",
+      "preview": null,
+      "own": null
+    },
+    "wpc-barreras-lier-enero-2027": {
+      "fallback": "editorial/wpc-barreras-lier-enero-2027.svg",
+      "preview": null,
+      "own": null
+    },
+    "wpc-barreras-lier-febrero-2027": {
+      "fallback": "editorial/wpc-barreras-lier-febrero-2027.svg",
+      "preview": null,
+      "own": null
+    },
+    "wpc-downwind-sur-2027": {
+      "fallback": "editorial/wpc-downwind-sur-2027.svg",
+      "preview": null,
+      "own": null
+    },
+    "wpc-downwind-corralejo-2027": {
+      "fallback": "editorial/wpc-downwind-corralejo-2027.svg",
+      "preview": null,
+      "own": null
     }
   },
   "news": {
@@ -1493,6 +1523,11 @@
     },
     "02442491210ec1f0": {
       "fallback": "editorial/news-02442491210ec1f0.svg",
+      "preview": null,
+      "own": null
+    },
+    "b23efc0729fb0129": {
+      "fallback": "editorial/news-b23efc0729fb0129.svg",
       "preview": null,
       "own": null
     }
