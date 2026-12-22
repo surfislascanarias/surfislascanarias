@@ -1,7 +1,6 @@
 'use strict';
 (() => {
-  const data=window.SIC_DATA;
-  if(!data)return;
+  const data=window.SIC_DATA||{spots:[],islands:[],events:[],forecastLocations:[]};
   const root=new URL(document.body.dataset.root||'./',location.href);
   const local=path=>new URL(path,root).href;
   const byId=id=>document.getElementById(id);

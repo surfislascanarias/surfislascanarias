@@ -1,0 +1,126 @@
+#!/usr/bin/env python3
+"""Import only dated, geographically unambiguous headlines from official publishers.
+No generated factual claims, full articles, third-party pictures or guessed dates."""
+import json,re,unicodedata,sys
+from datetime import datetime, timedelta, timezone
+from zoneinfo import ZoneInfo
+from email.utils import parsedate_to_datetime
+from html import unescape
+from pathlib import Path
+from urllib.parse import urlsplit
+from urllib.request import Request, urlopen, HTTPRedirectHandler, build_opener
+from xml.etree import ElementTree as ET
+from concurrent.futures import ThreadPoolExecutor
+
+ROOT=Path(__file__).resolve().parents[1]
+OUT=ROOT/'data/official-news-auto.json'
+SOURCES={
+    'fcsurf.es':'Federación Canaria de Surfing',
+    'www.fesurf.es':'Federación Española de Surfing',
+    'surfing.es':'Federación Española de Surfing',
+    'ibcworldtour.com':'IBC World Tour',
+    'www.wingfoilworldtour.com':'GWA Wingfoil World Tour',
+    'www.gkakiteworldtour.com':'GKA Kite World Tour',
+    'quemaoclass.com':'Lanzarote Quemao Class',
+    'corporativa.turismolanzarote.com':'Turismo Lanzarote',
+    'lanzarotedeportes.com':'Deportes Lanzarote',
+}
+ISLANDS={'gran-canaria':r'gran canaria|las palmas|las canteras|la cicer|el confital|galdar|fronton king|pozo izquierdo',
+'tenerife':r'tenerife|el medano|las conchas|socorro classic',
+'lanzarote':r'lanzarote|famara|quemao|la santa|playa blanca',
+'fuerteventura':r'fuerteventura|corralejo|sotavento|el cotillo',
+'la-palma':r'la palma|tazacorte','la-gomera':r'la gomera','el-hierro':r'el hierro','la-graciosa':r'la graciosa'}
+SPORTS={'bodyboard':r'bodyboard|body board','longboard':r'longboard','windsurf':r'windsurf|iqfoil','kitesurf':r'kitesurf|kiteboard|kiteboarding','wingfoil':r'wingfoil|wing foil','foil':r'hydrofoil|iqfoil|foil','sup':r'sup|stand up paddle|paddle surf','skimboard':r'skimboard','parasurfing':r'parasurf|para surf|surf adaptado','surf':r'surf|surfing'}
+def normalize(v):
+    return ''.join(c for c in unicodedata.normalize('NFKD',v.lower()) if not unicodedata.combining(c))
+def plain(v):
+    return ' '.join(unescape(re.sub(r'<[^>]*>',' ',v or '')).split())
+def matches(pattern,s):return re.search(r'\b(?:'+pattern+r')\b',s,re.I) is not None
+def host(url):return (urlsplit(url).hostname or '').removeprefix('www.')
+def allowed(url,domain):
+    parsed=urlsplit(url)
+    return parsed.scheme=='https' and parsed.username is None and parsed.password is None and parsed.port in (None,443) and host(url)==host('https://'+domain)
+def fetch(url,domain,limit=2_000_000):
+    class Redirect(HTTPRedirectHandler):
+        def redirect_request(self,req,fp,code,msg,headers,newurl):
+            if not allowed(newurl,domain):raise ValueError('redirect outside publisher')
+            return super().redirect_request(req,fp,code,msg,headers,newurl)
+    if not allowed(url,domain):raise ValueError('unapproved URL')
+    req=Request(url,headers={'User-Agent':'SurfIslasCanarias/1.0 (official news links; https://www.surfislascanarias.com/)'})
+    with build_opener(Redirect()).open(req,timeout=12) as res:
+        if not allowed(res.geturl(),domain):raise ValueError('unapproved redirect')
+        raw=res.read(limit+1)
+        if len(raw)>limit:raise ValueError('response too large')
+        return raw,res.geturl(),res.headers.get_content_type()
+def parse_date(s):
+    try:d=parsedate_to_datetime(s)
+    except (ValueError,TypeError):
+        d=datetime.fromisoformat(s.replace('Z','+00:00'))
+    if d.tzinfo is None:d=d.replace(tzinfo=timezone.utc)
+    return d.astimezone(timezone.utc)
+def entries(domain):
+    errors=[]
+    for suffix in ('/feed/','/wp-json/wp/v2/posts?per_page=20&_fields=link,date_gmt,title'):
+        try:
+            raw,_,_=fetch('https://'+domain+suffix,domain)
+            if 'wp-json' in suffix:
+                return [(p['title']['rendered'],p['link'],p['date_gmt']) for p in json.loads(raw)]
+            if b'<!DOCTYPE' in raw.upper() or b'<!ENTITY' in raw.upper():raise ValueError('unexpected XML declaration')
+            tree=ET.fromstring(raw)
+            if tree.tag!='rss':raise ValueError('not RSS')
+            return [(i.findtext('title',''),i.findtext('link',''),i.findtext('pubDate','')) for i in tree.findall('./channel/item')]
+        except Exception as e:errors.append(str(e))
+    raise RuntimeError('; '.join(errors))
+def classify(title):
+    t=normalize(title)
+    islands=[k for k,p in ISLANDS.items() if matches(p,t)]
+    sports=[k for k,p in SPORTS.items() if matches(p,t)]
+    if len(islands)!=1 or not sports:return None
+    return islands[0],sports
+def scan(domain,publisher,known,now):
+    found=[]
+    try:items=entries(domain)
+    except Exception as e:
+        print(f'::warning::{domain}: feed/API unavailable: {e}',flush=True)
+        return False,found
+    for raw_title,url,published in items[:50]:
+        try:
+            title=plain(raw_title)
+            if not 8<=len(title)<=250 or not allowed(url,domain):continue
+            if url.rstrip('/') in known:continue
+            classification=classify(title)
+            if not classification:continue
+            d=parse_date(published)
+            if d>now+timedelta(minutes=10) or d<now-timedelta(days=30):continue
+            # Verify a real article response, not merely a homepage or a feed item.
+            if urlsplit(url).path in ('','/','/feed/'):continue
+            raw,final,typ=fetch(url,domain)
+            if typ!='text/html' or urlsplit(final).path in ('','/'):continue
+            if not all(matches(re.escape(word),normalize(plain(raw.decode('utf-8','replace')))) for word in normalize(title).split()[:2] if len(word)>3):continue
+            island,sports=classification
+            found.append(dict(island=island,date=d.astimezone(ZoneInfo('Atlantic/Canary')).date().isoformat(),title=title,text='',
+                url=final,publisher=publisher,type='Titular oficial',sports=sports,
+                eventDateLabel='Consultar la publicación original',reviewed=now.astimezone(ZoneInfo('Atlantic/Canary')).date().isoformat(),
+                verification='official',automatic=True))
+        except Exception as e:print(f'::warning::{domain}: skipped candidate: {e}',flush=True)
+    return True,found
+def main():
+    current=json.loads(OUT.read_text()) if OUT.exists() else []
+    manual=json.loads((ROOT/'data/island-news.json').read_text())
+    known={n['url'].rstrip('/') for n in current+manual}
+    now=datetime.now(timezone.utc)
+    with ThreadPoolExecutor(max_workers=5) as pool:
+        results=list(pool.map(lambda p:scan(*p,known,now),SOURCES.items()))
+    if not any(ok for ok,_ in results):
+        print('::error::All official sources unavailable; existing news preserved.')
+        return 1
+    added=[]
+    for _,items in results:
+        for n in items:
+            key=n['url'].rstrip('/')
+            if key not in known:added.append(n);known.add(key)
+    if added:
+        OUT.write_text(json.dumps(sorted(current+added,key=lambda n:(n['date'],n['url']),reverse=True),ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+    print(f'{sum(ok for ok,_ in results)}/{len(results)} official feeds available; {len(added)} new links.')
+    return 0
+if __name__=='__main__':sys.exit(main())

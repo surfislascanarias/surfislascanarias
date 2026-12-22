@@ -67,5 +67,11 @@ for page in ROOT.rglob('*.html'):
     if set(page.relative_to(ROOT).parts).intersection({'legacy','assets','scripts'}):continue
     html=page.read_text(encoding='utf-8')
     html=re.sub(r'<img\b[^>]*>',lambda m:optimize(m[0],page),html)
+    # Use the existing event-specific guide on phones, retain publisher previews on desktop.
+    def mobile_guide(m):
+        tag=m[0]; a=attrs(tag); fallback=a.get('data-cover-fallback')
+        if not fallback:return tag
+        return '<picture><source media="(max-width: 767px)" srcset="'+fallback+'">'+tag+'</picture>'
+    html=re.sub(r'<img\b[^>]*data-cover-fallback="[^"]+"[^>]*>',mobile_guide,html)
     page.write_text(html,encoding='utf-8')
 print(f'Optimized {len(cache)} image variants; original assets preserved.')

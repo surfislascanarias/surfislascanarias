@@ -78,16 +78,20 @@ for e in data['events']:
     if e['start'] and (not e['end'] or e['end']<e['start']):errors.append(f'{e["id"]}: fechas inválidas')
 covers=json.loads((ROOT/'data/editorial-covers.json').read_text())
 news=json.loads((ROOT/'data/island-news.json').read_text())
+auto_path=ROOT/'data/official-news-auto.json'
+auto=json.loads(auto_path.read_text()) if auto_path.exists() else []
+manual_urls={n['url'].rstrip('/') for n in news}
+news += [n for n in auto if n['url'].rstrip('/') not in manual_urls]
 from hashlib import sha256
 if set(covers['events'])!={x['id'] for x in data['events']}:errors.append('Faltan portadas de eventos')
-if set(covers['news'])!={sha256((n['url']+'\n'+n['title']).encode()).hexdigest()[:16] for n in news}:errors.append('Faltan portadas de noticias')
+if set(covers['news'])!={sha256((n['url']+'\n'+n['title']).encode()).hexdigest()[:16] for n in news if not n.get('automatic')}:errors.append('Faltan portadas de noticias')
 for group in covers.values():
     for item in group.values():
         if not (ROOT/'assets/img'/item['fallback']).is_file():errors.append('Falta guía local')
         if item.get('preview') and not item['preview']['image'].startswith('https://'):errors.append('Vista previa no segura')
 for n in news:
     if n.get('eventId') and n['eventId'] not in {e['id'] for e in data['events']}:errors.append('Noticia con evento inexistente')
-    if n.get('verification')=='official':
+    if n.get('verification')=='official' or n.get('automatic'):
         from datetime import date
         try:
             reviewed=date.fromisoformat(n['reviewed'])

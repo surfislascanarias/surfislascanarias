@@ -1,36 +1,59 @@
-# Simple workflow for deploying static content to GitHub Pages
 name: Deploy static content to Pages
-
 on:
-  # Runs on pushes targeting the default branch
   push:
-    branches: ["main"]
-
-  # Allows you to run this workflow manually from the Actions tab
+    branches: [main]
+  schedule:
+    - cron: '17 * * * *'
   workflow_dispatch:
-
-# Sets permissions of the GITHUB_TOKEN to allow deployment to GitHub Pages
 permissions:
   contents: read
-  pages: write
-  id-token: write
-
-# Allow only one concurrent deployment, skipping runs queued between the run in-progress and latest queued.
-# However, do NOT cancel in-progress runs as we want to allow these production deployments to complete.
 concurrency:
-  group: "pages"
+  group: pages
   cancel-in-progress: false
-
 jobs:
-  # Single deploy job since we're just deploying
+  news:
+    if: github.event_name != 'push'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    outputs:
+      changed: ${{ steps.sync.outputs.changed }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Review official source feeds
+        id: sync
+        run: |
+          python scripts/sync-official-news.py
+          if git diff --quiet -- data/official-news-auto.json; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          else
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add data/official-news-auto.json
+            git commit -m "Actualiza titulares de fuentes oficiales"
+            git push origin HEAD:main
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
   deploy:
+    needs: news
+    if: always() && (github.event_name == 'push' || github.event_name == 'workflow_dispatch' || (needs.news.result == 'success' && needs.news.outputs.changed == 'true'))
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout
-        uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: main
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
@@ -39,6 +62,8 @@ jobs:
           node-version: '22'
       - name: Generate and validate production HTML
         run: |
+          export SIC_RELEASE="$(git rev-parse HEAD)"
+          echo "SIC_RELEASE=$SIC_RELEASE" >> "$GITHUB_ENV"
           python scripts/build.py
           python scripts/validate.py
           node --check assets/js/app.js
@@ -48,13 +73,31 @@ jobs:
           python -m pip install Pillow==11.3.0
           python scripts/optimize-production.py
           node --check assets/js/island-hero-slider-v1.js
-      - name: Setup Pages
-        uses: actions/configure-pages@v5
-      - name: Upload artifact
-        uses: actions/upload-pages-artifact@v3
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
         with:
-          # Upload entire repository
           path: '.'
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
+      - name: Purge public HTML using Cloudflare API
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ZONE_ID: ${{ secrets.CLOUDFLARE_ZONE_ID }}
+        run: python scripts/cloudflare-purge.py
+      - name: Verify the actual public domain
+        run: |
+          for i in 1 2 3 4 5; do
+            if curl -fsSL --max-time 25 "https://www.surfislascanarias.com/?sic-check=$SIC_RELEASE" -o /tmp/sic-index.html &&
+               grep -Fq "name=\"sic-release\" content=\"$SIC_RELEASE\"" /tmp/sic-index.html; then
+              echo "Public domain serves $SIC_RELEASE" >> "$GITHUB_STEP_SUMMARY"
+              exit 0
+            fi
+            sleep 15
+          done
+          echo "::error::Public domain does not serve the deployed release. Check Cloudflare origin and Pages custom domain."
+          exit 1
+      - name: Mobile PageSpeed and SEO audit
+        env:
+          PAGESPEED_API_KEY: ${{ secrets.PAGESPEED_API_KEY }}
+        run: python scripts/pagespeed-audit.py
