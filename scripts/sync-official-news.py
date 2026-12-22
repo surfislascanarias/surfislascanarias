@@ -7,7 +7,7 @@ from zoneinfo import ZoneInfo
 from email.utils import parsedate_to_datetime
 from html import unescape
 from pathlib import Path
-from urllib.parse import urlsplit
+from urllib.parse import urlsplit, parse_qsl, urlencode, urlunsplit
 from urllib.request import Request, urlopen, HTTPRedirectHandler, build_opener
 from xml.etree import ElementTree as ET
 from concurrent.futures import ThreadPoolExecutor
@@ -37,6 +37,16 @@ def plain(v):
     return ' '.join(unescape(re.sub(r'<[^>]*>',' ',v or '')).split())
 def matches(pattern,s):return re.search(r'\b(?:'+pattern+r')\b',s,re.I) is not None
 def host(url):return (urlsplit(url).hostname or '').removeprefix('www.')
+def clean_url(url):
+    p=urlsplit(url)
+    query=urlencode([(k,v) for k,v in parse_qsl(p.query,keep_blank_values=True)
+                     if not k.lower().startswith('utm_') and k.lower() not in ('fbclid','gclid','mc_cid','mc_eid')])
+    return urlunsplit((p.scheme,p.netloc,p.path,query,''))
+def url_key(url):
+    p=urlsplit(clean_url(url))
+    return (host(url),p.path.rstrip('/'),tuple(sorted(parse_qsl(p.query,keep_blank_values=True))))
+def title_key(title):
+    return ' '.join(re.findall(r'\w+',normalize(plain(title))))
 def allowed(url,domain):
     parsed=urlsplit(url)
     return parsed.scheme=='https' and parsed.username is None and parsed.password is None and parsed.port in (None,443) and host(url)==host('https://'+domain)
@@ -87,7 +97,7 @@ def scan(domain,publisher,known,now):
         try:
             title=plain(raw_title)
             if not 8<=len(title)<=250 or not allowed(url,domain):continue
-            if url.rstrip('/') in known:continue
+            if url_key(url) in known:continue
             classification=classify(title)
             if not classification:continue
             d=parse_date(published)
@@ -99,7 +109,7 @@ def scan(domain,publisher,known,now):
             if not all(matches(re.escape(word),normalize(plain(raw.decode('utf-8','replace')))) for word in normalize(title).split()[:2] if len(word)>3):continue
             island,sports=classification
             found.append(dict(island=island,date=d.astimezone(ZoneInfo('Atlantic/Canary')).date().isoformat(),title=title,text='',
-                url=final,publisher=publisher,type='Titular oficial',sports=sports,
+                url=clean_url(final),publisher=publisher,type='Titular oficial',sports=sports,
                 eventDateLabel='Consultar la publicación original',reviewed=now.astimezone(ZoneInfo('Atlantic/Canary')).date().isoformat(),
                 verification='official',automatic=True))
         except Exception as e:print(f'::warning::{domain}: skipped candidate: {e}',flush=True)
@@ -107,7 +117,15 @@ def scan(domain,publisher,known,now):
 def main():
     current=json.loads(OUT.read_text()) if OUT.exists() else []
     manual=json.loads((ROOT/'data/island-news.json').read_text())
-    known={n['url'].rstrip('/') for n in current+manual}
+    known={url_key(n['url']) for n in manual}
+    titles={title_key(n['title']) for n in manual}
+    retained=[]
+    # Prefer editorial entries and keep one link for identical automatic headlines.
+    for n in current:
+        key,title=url_key(n['url']),title_key(n['title'])
+        if key in known or title in titles:continue
+        n=dict(n,url=clean_url(n['url']))
+        retained.append(n);known.add(key);titles.add(title)
     now=datetime.now(timezone.utc)
     with ThreadPoolExecutor(max_workers=5) as pool:
         results=list(pool.map(lambda p:scan(*p,known,now),SOURCES.items()))
@@ -117,10 +135,12 @@ def main():
     added=[]
     for _,items in results:
         for n in items:
-            key=n['url'].rstrip('/')
-            if key not in known:added.append(n);known.add(key)
-    if added:
-        OUT.write_text(json.dumps(sorted(current+added,key=lambda n:(n['date'],n['url']),reverse=True),ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+            key,title=url_key(n['url']),title_key(n['title'])
+            if key not in known and title not in titles:
+                added.append(n);known.add(key);titles.add(title)
+    updated=sorted(retained+added,key=lambda n:(n['date'],n['url']),reverse=True)
+    if updated!=current or not OUT.exists():
+        OUT.write_text(json.dumps(updated,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
     print(f'{sum(ok for ok,_ in results)}/{len(results)} official feeds available; {len(added)} new links.')
     return 0
 if __name__=='__main__':sys.exit(main())

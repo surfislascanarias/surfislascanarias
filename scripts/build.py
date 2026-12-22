@@ -239,6 +239,12 @@ def select_options(items):
 def beach_map_block():
     return "<section id=\"mapa-playas\" class=\"map-section beach-map-section\" aria-labelledby=\"beach-map-title\"><div class=\"map-heading beach-map-heading\"><div><p class=\"eyebrow\">EXPLORA EL LITORAL · OCHO ISLAS</p><h2 id=\"beach-map-title\">Mapa de playas de Canarias.</h2><p>Descubre las playas de las islas a través de este mapa interactivo. Desplázate, acerca el mapa y selecciona sus marcadores para consultar la información disponible.</p></div><a class=\"button outline\" href=\"https://www.google.com/maps/d/viewer?mid=1CzK9hGZ8UoMrjaT1syi_Wbpm0ESUG_A&amp;hl=es\" target=\"_blank\" rel=\"noopener noreferrer\">Abrir mapa completo ↗</a></div><div class=\"beach-map-frame\"><iframe src=\"https://www.google.com/maps/d/embed?mid=1CzK9hGZ8UoMrjaT1syi_Wbpm0ESUG_A&amp;hl=es&amp;ehbc=2E312F\" title=\"Mapa interactivo de playas de las Islas Canarias\" width=\"640\" height=\"480\" loading=\"lazy\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen></iframe></div><div class=\"beach-map-caption\"><span>Cartografía: Google My Maps · Mapa facilitado a Surf Islas Canarias.</span><a class=\"underlink\" href=\"https://www.google.com/maps/d/viewer?mid=1CzK9hGZ8UoMrjaT1syi_Wbpm0ESUG_A&amp;hl=es\" target=\"_blank\" rel=\"noopener noreferrer\">Consultar en Google Maps</a></div><p class=\"micro beach-map-note\">La presencia de una playa en el mapa no implica que esté vigilada, sea accesible o resulte apta para practicar deportes acuáticos. Consulta las condiciones del mar, la señalización y las restricciones locales.</p></section>"
 
+def public_path(path):
+    # Cloudflare Pages redirects HTML routes to their extensionless form.
+    if path == 'index.html':return ''
+    if path.endswith('/index.html'):return path[:-len('index.html')]
+    return path.removesuffix('.html')
+
 def page(path,title,body,description,active=None,map_enabled=False):
     p=ROOT/path;p.parent.mkdir(parents=True,exist_ok=True)
     prefix='../'*len(Path(path).parts[:-1])
@@ -260,7 +266,7 @@ def page(path,title,body,description,active=None,map_enabled=False):
     for filename in ['creditos-fotograficos','index','islas','spots','modalidades','prevision','eventos','campeonatos','blog','multimedia','about','contact','proyectos','fuentes','privacidad']:
         body=body.replace(f'href="{filename}.html',f'href="{prefix}{filename}.html')
     canonical_path=next((f'islas/{i["id"]}.html' for i in D['islands'] if path==f'islas/{i["legacy"]}.html'),path)
-    absolute='https://'+B['domain']+'/'+('' if canonical_path=='index.html' else canonical_path)
+    absolute='https://'+B['domain']+'/'+public_path(canonical_path)
     structured={'@context':'https://schema.org','@type':'WebPage','name':title+' · Surf Islas Canarias','url':absolute,'description':description,'inLanguage':'es'}
     # SEO editorial: metadatos específicos y jerarquía de navegación.
     title_map={'index.html':'Surf, campeonatos, spots y previsión en Canarias','islas.html':'Surf en las ocho Islas Canarias','spots.html':'Spots y playas de surf en Canarias','eventos.html':'Calendario de surf y deportes de viento en Canarias','campeonatos.html':'Campeonatos de surf y bodyboard en Canarias','blog.html':'Noticias de surf y deportes de viento en Canarias'}
@@ -294,7 +300,7 @@ def page(path,title,body,description,active=None,map_enabled=False):
     graph=[organization,website,structured]
     if trail:
         links=[('index.html','Inicio')]+trail
-        crumbs=[{'@type':'ListItem','position':n+1,'name':label,'item':base+'/'+('' if url=='index.html' else url)} for n,(url,label) in enumerate(links)]
+        crumbs=[{'@type':'ListItem','position':n+1,'name':label,'item':base+'/'+public_path(url)} for n,(url,label) in enumerate(links)]
         crumbs.append({'@type':'ListItem','position':len(crumbs)+1,'name':title,'item':absolute})
         graph.append({'@type':'BreadcrumbList','itemListElement':crumbs})
         body='<nav class="container" aria-label="Ruta de navegación"><p class="micro">'+' / '.join(f'<a href="{prefix}{esc(url)}">{esc(label)}</a>' for url,label in links)+' / '+esc(title)+'</p></nav>'+body
@@ -463,10 +469,15 @@ search_body=intro('EXPLORA CANARIAS','Buscar en Surf Islas Canarias','Encuentra 
 page('buscar.html','Buscador de surf en Canarias',search_body,'Busca islas, spots, eventos y guías de Surf Islas Canarias.')
 page('404.html','Página no encontrada',intro('404','Esta ola no está aquí.','Vuelve al inicio para explorar la web.')+'<div class="container section">'+button('index.html','Volver al inicio')+'</div>','Página no encontrada en Surf Islas Canarias.')
 not_found=ROOT/'404.html'
-not_found.write_text(not_found.read_text().replace('<head>',f'<head><base href="https://{B["domain"]}/"><meta name="robots" content="noindex">'),encoding='utf-8')
+not_found_html=not_found.read_text(encoding='utf-8')
+if '<base href=' not in not_found_html:
+    not_found_html=not_found_html.replace('<head>',f'<head><base href="https://{B["domain"]}/">',1)
+if 'name="robots"' not in not_found_html:
+    not_found_html=not_found_html.replace('<head>','<head><meta name="robots" content="noindex">',1)
+not_found.write_text(not_found_html,encoding='utf-8')
 aliases={f'islas/{i["legacy"]}.html' for i in D['islands'] if i['legacy']!=i['id']}
 urls=[p.relative_to(ROOT).as_posix() for p in ROOT.rglob('*.html') if not set(p.relative_to(ROOT).parts).intersection({'legacy','assets','scripts'}) and p.name not in ('404.html','buscar.html') and p.stat().st_size>1 and p.relative_to(ROOT).as_posix() not in aliases]
-urls=['' if u=='index.html' else u for u in urls]
+urls=sorted(set(public_path(u) for u in urls))
 (ROOT/'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+''.join(f'<url><loc>https://{B["domain"]}/{u}</loc></url>' for u in sorted(urls))+'</urlset>')
 (ROOT/'robots.txt').write_text('User-agent: *\nAllow: /\nDisallow: /legacy/\nSitemap: https://'+B['domain']+'/sitemap.xml\n')
 (ROOT/'.nojekyll').touch()

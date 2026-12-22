@@ -33,10 +33,11 @@ def del_attr(tag,key):
     return re.sub(r'\s'+re.escape(key)+r'="[^"]*"', '',tag,count=1)
 def optimize(tag,page):
     a=attrs(tag); src=unescape(a.get('data-src') or a.get('src',''))
+    if '/optimized/' in src or '/performance/' in src:return tag
     if a.get('data-src'):
         tag=set_attr(del_attr(tag,'data-src'),'src',src)
         a=attrs(tag)
-    if '/performance/' in src:return tag
+    if '/performance/' in src or '/optimized/' in src:return tag
     if not src or urlsplit(src).scheme or src.startswith('//'):return tag
     p=(page.parent/unquote(urlsplit(src).path)).resolve()
     if not p.is_file() or ROOT/'assets/img' not in p.parents or p.suffix.lower() not in ('.jpg','.jpeg','.png','.webp'):return tag
@@ -76,6 +77,6 @@ for page in ROOT.rglob('*.html'):
         tag=m[0]; a=attrs(tag); fallback=a.get('data-cover-fallback')
         if not fallback:return tag
         return '<picture><source media="(max-width: 767px)" srcset="'+fallback+'">'+tag+'</picture>'
-    html=re.sub(r'<img\b[^>]*data-cover-fallback="[^"]+"[^>]*>',mobile_guide,html)
+    html=re.sub(r'<picture\b[^>]*>.*?</picture>|<img\b[^>]*data-cover-fallback="[^"]+"[^>]*>',lambda m:m[0] if m[0].startswith('<picture') else mobile_guide(m),html,flags=re.S)
     page.write_text(html,encoding='utf-8')
 print(f'Optimized {len(cache)} image variants; original assets preserved.')

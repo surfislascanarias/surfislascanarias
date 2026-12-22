@@ -11,6 +11,7 @@ if not token or not zone:
 if not re.fullmatch(r'[a-fA-F0-9]{32}',zone):raise SystemExit('Invalid Cloudflare zone ID')
 root=Path(__file__).resolve().parents[1]
 paths=['','index.html','sitemap.xml','robots.txt']+[p.relative_to(root).as_posix() for p in root.rglob('*.html') if p.stat().st_size>1 and not set(p.relative_to(root).parts).intersection({'legacy','assets','scripts'})]
+paths += [p.removesuffix('.html') for p in paths if p.endswith('.html')]
 urls=list(dict.fromkeys('https://www.surfislascanarias.com/'+p for p in paths))
 endpoint='https://api.cloudflare.com/client/v4/zones/'+zone+'/purge_cache'
 for i in range(0,len(urls),25):
