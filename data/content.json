@@ -647,6 +647,82 @@
       "source": "https://www.holaislascanarias.com/bodyboard/la-graciosa/el-ganado/",
       "image": "la-graciosa.webp",
       "reviewed": "2026-12-06"
+    },
+    {
+      "id": "el-burrero",
+      "name": "Playa de El Burrero",
+      "island": "gran-canaria",
+      "sports": [
+        "surf",
+        "bodyboard",
+        "windsurf"
+      ],
+      "level": "Intermedio · según condiciones",
+      "group": "intermedio",
+      "bottom": "Arena y callaos",
+      "lat": 27.91096,
+      "lon": -15.38676,
+      "image": "logo.png",
+      "text": "Playa de Ingenio reconocida por Turismo de Canarias para surf, bodyboard y windsurf. Consulta el oleaje, las banderas y las indicaciones del servicio de salvamento.",
+      "source": "https://www.holaislascanarias.com/playas/gran-canaria/playa-de-el-burrero/",
+      "coordinateSource": "https://nayadeciudadano.sanidad.gob.es/Splayas/ciudadano/ciudadanoVerZonaAction.do?codZona=1443",
+      "reviewed": "2026-12-22"
+    },
+    {
+      "id": "playa-del-hombre",
+      "name": "Playa del Hombre",
+      "island": "gran-canaria",
+      "sports": [
+        "surf"
+      ],
+      "level": "Intermedio / avanzado · según oleaje",
+      "group": "intermedio",
+      "bottom": "Arena volcánica",
+      "lat": 27.99723,
+      "lon": -15.37484,
+      "image": "places/gran-canaria-playa-del-hombre.webp",
+      "text": "Playa de Telde con fuerte oleaje y una derecha conocida en el sector del Búnker, según el Ayuntamiento. Respeta las zonas de baño y las indicaciones de seguridad.",
+      "source": "https://www.telde.es/areas/playas-y-medioambiente/playas/playas-ubicacion-y-servicios/playa-del-hombre/",
+      "coordinateSource": "https://nayadeciudadano.sanidad.gob.es/Splayas/ciudadano/ciudadanoVerZonaAction.do?codZona=1503",
+      "reviewed": "2026-12-22"
+    },
+    {
+      "id": "playa-blanca-puerto-del-rosario",
+      "name": "Playa Blanca · Puerto del Rosario",
+      "island": "fuerteventura",
+      "sports": [
+        "surf",
+        "windsurf",
+        "kitesurf"
+      ],
+      "level": "Según modalidad y condiciones · con escuela si te inicias",
+      "group": "iniciacion",
+      "bottom": "Arena",
+      "lat": 28.47634,
+      "lon": -13.86655,
+      "image": "logo.png",
+      "text": "Playa de la costa oriental de Fuerteventura, reconocida por el portal turístico municipal para deportes de tabla. No confundir con Playa Blanca de Lanzarote.",
+      "source": "https://discoverpuerto.es/lugar/playa-blanca/",
+      "coordinateSource": "https://nayadeciudadano.sanidad.gob.es/Splayas/ciudadano/ciudadanoVerZonaAction.do?codZona=1479",
+      "reviewed": "2026-12-22"
+    },
+    {
+      "id": "la-pared",
+      "name": "La Pared · Playa del Viejo Rey",
+      "island": "fuerteventura",
+      "sports": [
+        "surf"
+      ],
+      "level": "Intermedio / avanzado · según condiciones",
+      "group": "intermedio",
+      "bottom": "Arena",
+      "lat": 28.2124,
+      "lon": -14.2254,
+      "image": "logo.png",
+      "text": "Playa de la costa suroeste de Fuerteventura reconocida por Turismo de Fuerteventura como lugar de surf. Expuesta al oleaje y al viento; consulta a profesionales locales y no entres si las condiciones no son apropiadas.",
+      "source": "https://fuerteventuraturismo.es/playa/la-pared/",
+      "coordinateSource": "https://places.offday.io/es/spain/pajara/playa-del-viejo-rey",
+      "reviewed": "2026-12-22"
     }
   ],
   "events": [
@@ -3002,14 +3078,6 @@
       "island": "lanzarote",
       "lat": 28.863,
       "lon": -13.827,
-      "kind": "coast"
-    },
-    {
-      "id": "la-pared",
-      "name": "La Pared · Viejo Rey",
-      "island": "fuerteventura",
-      "lat": 28.211,
-      "lon": -14.226,
       "kind": "coast"
     },
     {

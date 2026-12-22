@@ -113,7 +113,8 @@ PLACE_SPOTS={
     "Pozo Izquierdo": "pozo-izquierdo",
     "Playa de La Laja": "la-laja",
     "Playa de Vargas": "vargas",
-    "Playa de Jinámar": "jinamar"
+    "Playa de Jinámar": "jinamar",
+    "Playa del Hombre": "playa-del-hombre"
   },
   "tenerife": {
     "El Médano": "el-medano",
@@ -298,6 +299,13 @@ def page(path,title,body,description,active=None,map_enabled=False):
     structured['name']=title+' · Surf Islas Canarias'
     structured['isPartOf']={'@id':website['@id']}
     graph=[organization,website,structured]
+    if folder=='spots' and spot:
+        place_id=absolute+'#place'
+        structured['mainEntity']={'@id':place_id}
+        graph.append({'@type':'Place','@id':place_id,'name':spot['name'],
+                      'description':spot['text'],'url':absolute,
+                      'geo':{'@type':'GeoCoordinates','latitude':spot['lat'],'longitude':spot['lon']},
+                      'address':{'@type':'PostalAddress','addressRegion':ISLANDS[spot['island']]['name'],'addressCountry':'ES'}})
     if trail:
         links=[('index.html','Inicio')]+trail
         crumbs=[{'@type':'ListItem','position':n+1,'name':label,'item':base+'/'+public_path(url)} for n,(url,label) in enumerate(links)]
@@ -349,7 +357,7 @@ filters=f'''<form id="spot-filters" class="filter-bar" aria-label="Filtrar spots
 body=intro('DIRECTORIO DE SPOTS','Encuentra tu próximo entorno.','Busca por isla, modalidad y nivel. La selección del spot también depende de las condiciones del día.')+f'<section class="section container"><nav class="beach-map-shortcuts" aria-label="Accesos a los mapas"><a class="button primary" href="#mapa-playas">Mapa de playas de Canarias</a></nav>{filters}<p id="spot-count" class="result-count" aria-live="polite">{len(D["spots"])} spots en la guía</p><div class="spot-grid" id="spot-results">{"".join(spot_card(s) for s in D["spots"])}</div><div id="spot-empty" class="info-panel" hidden><h2>No hay fichas con esos filtros.</h2><p>Prueba otra isla o modalidad. La guía irá creciendo con información contrastada.</p></div>{beach_map_block()}<p class="editorial-note">Los niveles son orientativos y no garantizan condiciones aptas. Si empiezas, aprende con una escuela y sigue las indicaciones locales.</p></section>'
 page('spots.html','Spots y mapa',body,'Busca spots de surf, bodyboard y deportes de viento en Canarias. Directorio con filtros, fichas y mapa interactivo.','spots.html')
 for s in D['spots']:
-    body=intro(ISLANDS[s['island']]['name'].upper(),s['name'],s['text'],True)+f'<section class="section container spot-detail"><div><p class="eyebrow">FICHA DEL SPOT</p><dl class="facts"><div><dt>Isla</dt><dd>{ISLANDS[s["island"]]["name"]}</dd></div><div><dt>Modalidades</dt><dd>{", ".join(SPORTS[k]["name"] for k in s["sports"])}</dd></div><div><dt>Nivel orientativo</dt><dd>{s["level"]}</dd></div><div><dt>Entorno</dt><dd>{s["bottom"]}</dd></div></dl><p>Comprueba el oleaje, el viento, el acceso y las indicaciones locales antes de entrar. El nivel indicado depende de las condiciones y de tu experiencia.</p><div class="actions">{button("prevision.html?spot="+s["id"],"Consultar previsión")}{button("spots.html?spot="+s["id"],"Ver en el mapa","outline")}</div></div><aside class="info-panel"><h2>Conoce el entorno.</h2><p>Información contrastada con fuentes turísticas o de la organización correspondiente. Coordenadas orientativas de la zona, no un punto de entrada al agua.</p>{source(s["source"])}<p class="micro">Ficha revisada: {esc(s.get("reviewed","2026-10-08"))}</p></aside></section>'
+    body=intro(ISLANDS[s['island']]['name'].upper(),s['name'],s['text'],True)+f'<section class="section container spot-detail"><div><p class="eyebrow">FICHA DEL SPOT</p><dl class="facts"><div><dt>Isla</dt><dd>{ISLANDS[s["island"]]["name"]}</dd></div><div><dt>Modalidades</dt><dd>{", ".join(SPORTS[k]["name"] for k in s["sports"])}</dd></div><div><dt>Nivel orientativo</dt><dd>{s["level"]}</dd></div><div><dt>Entorno</dt><dd>{s["bottom"]}</dd></div></dl><p>Comprueba el oleaje, el viento, el acceso y las indicaciones locales antes de entrar. El nivel indicado depende de las condiciones y de tu experiencia.</p><div class="actions">{button("prevision.html?spot="+s["id"],"Consultar previsión")}{button("spots.html?spot="+s["id"],"Ver en el mapa","outline")}</div></div><aside class="info-panel"><h2>Conoce el entorno.</h2><p>Información contrastada con fuentes turísticas o de la organización correspondiente. Coordenadas orientativas de la zona, no un punto de entrada al agua.</p>{source(s["source"])}{f'<p class="micro"><a href="{esc(s["coordinateSource"])}" target="_blank" rel="noopener noreferrer">Fuente de las coordenadas orientativas</a></p>' if s.get("coordinateSource") else ''}<p class="micro">Ficha revisada: {esc(s.get("reviewed","2026-10-08"))}</p></aside></section>'
     page(f'spots/{s["id"]}.html',s['name'],body,s['text'],'spots.html')
 
 sporthtml=''.join(f'<article class="sport-detail" id="{s["id"]}"><div class="sport-number">{str(n+1).zfill(2)}</div><div><p class="eyebrow">{s["tag"]}</p><h2>{s["name"]}</h2><p class="lead">{s["text"]}</p><p>{s["detail"]}</p><a class="underlink" href="spots.html?modalidad={s["id"]}">Explorar el directorio</a></div></article>' for n,s in enumerate(D['sports']))
