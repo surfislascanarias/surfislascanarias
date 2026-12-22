@@ -1,1 +1,82 @@
-[]
+[
+  {
+    "island": "tenerife",
+    "date": "2026-12-14",
+    "title": "Airam David Martín Rodríguez, campeón de España SUB14 de Bodyboard en Las Conchas",
+    "text": "",
+    "url": "https://fcsurf.es/noticias/resultados-campeonatos/airam-david-martin-rodriguez-campeon-de-espana-sub14-de-bodyboard-en-las-conchas/",
+    "publisher": "Federación Canaria de Surfing",
+    "type": "Titular oficial",
+    "sports": [
+      "bodyboard"
+    ],
+    "eventDateLabel": "Consultar la publicación original",
+    "reviewed": "2026-12-22",
+    "verification": "official",
+    "automatic": true
+  },
+  {
+    "island": "tenerife",
+    "date": "2026-12-13",
+    "title": "AIRAM DAVID MARTÍN RODRÍGUEZ, CAMPEÓN DE ESPAÑA SUB14 DE BODYBOARD EN LAS CONCHAS",
+    "text": "",
+    "url": "https://www.fesurf.es/2026/12/13/airam-david-martin-rodriguez-campeon-de-espana-sub14-de-bodyboard-en-las-conchas/?utm_source=rss&utm_medium=rss&utm_campaign=airam-david-martin-rodriguez-campeon-de-espana-sub14-de-bodyboard-en-las-conchas",
+    "publisher": "Federación Española de Surfing",
+    "type": "Titular oficial",
+    "sports": [
+      "bodyboard"
+    ],
+    "eventDateLabel": "Consultar la publicación original",
+    "reviewed": "2026-12-22",
+    "verification": "official",
+    "automatic": true
+  },
+  {
+    "island": "gran-canaria",
+    "date": "2026-12-11",
+    "title": "Gran Canaria acoge la última prueba de Las Ligas Pro surfing.es e Iberdrola 2026",
+    "text": "",
+    "url": "https://fcsurf.es/noticias/campeonatos/gran-canaria-acoge-las-ligas-pro-e-iberdrola-2026/",
+    "publisher": "Federación Canaria de Surfing",
+    "type": "Titular oficial",
+    "sports": [
+      "surf"
+    ],
+    "eventDateLabel": "Consultar la publicación original",
+    "reviewed": "2026-12-22",
+    "verification": "official",
+    "automatic": true
+  },
+  {
+    "island": "lanzarote",
+    "date": "2026-11-27",
+    "title": "EL LANZAROTE QUEMAO CLASS LANZA EL TEASER DE BODYBOARD DE SU 10ª EDICIÓN",
+    "text": "",
+    "url": "https://quemaoclass.com/el-lanzarote-quemao-class-lanza-el-teaser-de-bodyboard-de-su-10a-edicion",
+    "publisher": "Lanzarote Quemao Class",
+    "type": "Titular oficial",
+    "sports": [
+      "bodyboard"
+    ],
+    "eventDateLabel": "Consultar la publicación original",
+    "reviewed": "2026-12-22",
+    "verification": "official",
+    "automatic": true
+  },
+  {
+    "island": "lanzarote",
+    "date": "2026-11-25",
+    "title": "EL LANZAROTE QUEMAO CLASS LANZA EL TEASER DE SURF DE SU 10ª EDICIÓN",
+    "text": "",
+    "url": "https://quemaoclass.com/el-lanzarote-quemao-class-lanza-el-teaser-de-surf-de-su-10a-edicion",
+    "publisher": "Lanzarote Quemao Class",
+    "type": "Titular oficial",
+    "sports": [
+      "surf"
+    ],
+    "eventDateLabel": "Consultar la publicación original",
+    "reviewed": "2026-12-22",
+    "verification": "official",
+    "automatic": true
+  }
+]
