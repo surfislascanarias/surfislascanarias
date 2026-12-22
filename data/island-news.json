@@ -1564,5 +1564,21 @@
     "eventDateLabel": "9 enero–20 marzo 2027 · seis programas",
     "reviewed": "2026-12-22",
     "verification": "official"
+  },
+  {
+    "island": "fuerteventura",
+    "date": null,
+    "title": "Surf Kite Camp programa tres semanas de formación en Fuerteventura para 2027",
+    "text": "Surf Kite Camp anuncia tres semanas de formación de surf: del 11 al 18 de febrero, del 4 al 11 de marzo y del 8 al 15 de abril de 2027. Combina cinco días de clases en grupos pequeños, preparación en seco y análisis de vídeo para perfeccionamiento. El paquete de 1.145 € incluye alojamiento, manutención, material y transporte. Se ofrecen solicitudes de reserva; no consta plazo de cierre ni fecha de publicación de la convocatoria. Las playas dependen de las condiciones. No es competición.",
+    "url": "https://www.surfkitecamp.cz/es/kurzy",
+    "publisher": "Surf Kite Camp Fuerteventura",
+    "type": "Formación e inscripciones",
+    "eventId": "surfkitecamp-fuerteventura-febrero-2027",
+    "sports": [
+      "surf"
+    ],
+    "eventDateLabel": "11–18 febrero · 4–11 marzo · 8–15 abril 2027",
+    "reviewed": "2026-12-22",
+    "verification": "official"
   }
 ]

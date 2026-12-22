@@ -811,6 +811,21 @@
       "fallback": "editorial/wpc-downwind-corralejo-2027.svg",
       "preview": null,
       "own": null
+    },
+    "surfkitecamp-fuerteventura-febrero-2027": {
+      "fallback": "editorial/surfkitecamp-fuerteventura-febrero-2027.svg",
+      "preview": null,
+      "own": null
+    },
+    "surfkitecamp-fuerteventura-marzo-2027": {
+      "fallback": "editorial/surfkitecamp-fuerteventura-marzo-2027.svg",
+      "preview": null,
+      "own": null
+    },
+    "surfkitecamp-fuerteventura-abril-2027": {
+      "fallback": "editorial/surfkitecamp-fuerteventura-abril-2027.svg",
+      "preview": null,
+      "own": null
     }
   },
   "news": {
@@ -1528,6 +1543,11 @@
     },
     "b23efc0729fb0129": {
       "fallback": "editorial/news-b23efc0729fb0129.svg",
+      "preview": null,
+      "own": null
+    },
+    "bf8612371bb85c06": {
+      "fallback": "editorial/news-bf8612371bb85c06.svg",
       "preview": null,
       "own": null
     }
