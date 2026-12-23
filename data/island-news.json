@@ -1888,5 +1888,21 @@
     "eventDateLabel": "1 enero 2027 · desde las 11:00",
     "reviewed": "2026-12-23",
     "verification": "official"
+  },
+  {
+    "island": "la-gomera",
+    "date": null,
+    "title": "Travesía a nado navideña en San Sebastián de La Gomera",
+    "text": "El programa navideño del Ayuntamiento fija la travesía a nado para el sábado 26 de diciembre a las 11:00 en la bahía de San Sebastián. Turismo de Canarias indica 1.000 m, salida y llegada en la playa principal y participación gratuita. El programa municipal la llama XXI edición y Turismo de Canarias XXII: numeración pendiente de aclarar. No se ha podido confirmar por fuente oficial el plazo de inscripción, plazas ni categorías detalladas. Fuente complementaria: https://www.holaislascanarias.com/eventos/la-gomera/travesia-a-nado-de-navidad/. No es una competición de surf ni SUP.",
+    "url": "https://sansebastiangomera.org/wp-content/uploads/2026/11/NAVIDAD26B.pdf",
+    "publisher": "Ayuntamiento de San Sebastián de La Gomera",
+    "type": "Convocatoria / aguas abiertas",
+    "eventId": "travesia-navidad-san-sebastian-2026",
+    "sports": [
+      "aguas-abiertas"
+    ],
+    "eventDateLabel": "26 diciembre 2026 · 11:00",
+    "reviewed": "2026-12-23",
+    "verification": "official"
   }
 ]

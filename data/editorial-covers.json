@@ -951,6 +951,11 @@
       "fallback": "editorial/san-salitre-tenerife-2027.svg",
       "preview": null,
       "own": null
+    },
+    "travesia-navidad-san-sebastian-2026": {
+      "fallback": "editorial/travesia-navidad-san-sebastian-2026.svg",
+      "preview": null,
+      "own": null
     }
   },
   "news": {
@@ -1768,6 +1773,11 @@
     },
     "4cebfe98f001eca1": {
       "fallback": "editorial/news-4cebfe98f001eca1.svg",
+      "preview": null,
+      "own": null
+    },
+    "5b5e614f3535f34d": {
+      "fallback": "editorial/news-5b5e614f3535f34d.svg",
       "preview": null,
       "own": null
     }
