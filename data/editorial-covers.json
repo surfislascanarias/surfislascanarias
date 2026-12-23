@@ -956,6 +956,11 @@
       "fallback": "editorial/travesia-navidad-san-sebastian-2026.svg",
       "preview": null,
       "own": null
+    },
+    "swimsilvestre-bajamar-2026": {
+      "fallback": "editorial/swimsilvestre-bajamar-2026.svg",
+      "preview": null,
+      "own": null
     }
   },
   "news": {
@@ -1778,6 +1783,11 @@
     },
     "5b5e614f3535f34d": {
       "fallback": "editorial/news-5b5e614f3535f34d.svg",
+      "preview": null,
+      "own": null
+    },
+    "85f7b6c17c6c0c65": {
+      "fallback": "editorial/news-85f7b6c17c6c0c65.svg",
       "preview": null,
       "own": null
     }

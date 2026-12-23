@@ -1904,5 +1904,21 @@
     "eventDateLabel": "26 diciembre 2026 · 11:00",
     "reviewed": "2026-12-23",
     "verification": "official"
+  },
+  {
+    "island": "la-palma",
+    "date": null,
+    "title": "Swim-Silvestre de Bajamar: travesía de fin de año en La Palma",
+    "text": "Fitters La Palma publica el reglamento de la travesía de 1.500 m en la playa de Bajamar (Breña Alta), con salida anunciada el 31 de diciembre a las 10:00. El documento indica 60 plazas, cuota de 15 € y plazo hasta el 26 de diciembre a las 23:30, sin disponibilidad verificada. Categorías femenina y masculina: junior, sénior, máster 35 y máster 45. El reglamento admite desde 12 años, mientras Turismo de La Palma indica solo adultos; edad y horario de recogida de dorsales pendientes de aclaración. El reglamento contiene un día de semana contradictorio, pero el programa y Turismo coinciden en la fecha numérica. Fuente complementaria: https://visitlapalma.es/eventos/la-palma/swim-silvestre-bajamar-brena-alta/. No es una prueba de surf ni SUP.",
+    "url": "https://fitters.es/wp-content/uploads/2025/10/REGLAMENTO-SWIMSILVESTRE-BAJAMAR-BRENA-ALTA-2026.pdf",
+    "publisher": "Fitters La Palma Eventos Deportivos",
+    "type": "Convocatoria / aguas abiertas",
+    "eventId": "swimsilvestre-bajamar-2026",
+    "sports": [
+      "aguas-abiertas"
+    ],
+    "eventDateLabel": "31 diciembre 2026 · 10:00",
+    "reviewed": "2026-12-23",
+    "verification": "official"
   }
 ]
