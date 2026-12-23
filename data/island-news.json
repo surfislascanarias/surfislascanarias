@@ -1680,5 +1680,85 @@
     "eventDateLabel": "18–25 marzo 2027 · sujeto a mínimo de inscritos",
     "reviewed": "2026-12-23",
     "verification": "official"
+  },
+  {
+    "island": "tenerife",
+    "date": null,
+    "title": "Girls on Tour abre una clínica de iniciación a olas en El Médano",
+    "text": "Girls on Tour convoca una clínica femenina de iniciación a olas para windsurfistas de nivel intermedio. Incluye cuatro jornadas de entrenamiento (495 €); exige autonomía con arnés y footstraps, waterstart y virada o trasluchada. El formulario de registro indica que la plaza se confirma con el pago. No publica cupo ni fecha límite. Registro: https://www.girlsontourwind.com/camps/tenerife-first-step-2027/register/.",
+    "url": "https://www.girlsontourwind.com/camps/tenerife-first-step-2027/",
+    "publisher": "Girls on Tour",
+    "type": "Clínica / formación",
+    "eventId": "got-tenerife-first-wave-2027",
+    "sports": [
+      "windsurf"
+    ],
+    "eventDateLabel": "25 abril–1 mayo 2027 · El Médano, Tenerife",
+    "reviewed": "2026-12-23",
+    "verification": "official"
+  },
+  {
+    "island": "gran-canaria",
+    "date": null,
+    "title": "Girls on Tour programa una clínica de windsurf avanzado en Pozo Izquierdo",
+    "text": "Girls on Tour anuncia cuatro jornadas de entrenamiento femenino (495 €) en Pozo Izquierdo. Dirigido a windsurfistas avanzadas que ya navegan en olas y viento fuerte; incluye trabajo técnico de giros y saltos. Registro por formulario, confirmación mediante pago; no se publica número de plazas ni cierre. Registro: https://www.girlsontourwind.com/camps/gc-perform-2027/register/.",
+    "url": "https://www.girlsontourwind.com/camps/gc-perform-2027/",
+    "publisher": "Girls on Tour",
+    "type": "Clínica / formación",
+    "eventId": "got-gc-perform-wave-2027",
+    "sports": [
+      "windsurf"
+    ],
+    "eventDateLabel": "7–11 junio 2027 · Pozo Izquierdo, Santa Lucía de Tirajana",
+    "reviewed": "2026-12-23",
+    "verification": "official"
+  },
+  {
+    "island": "fuerteventura",
+    "date": null,
+    "title": "Girls on Tour anuncia un encuentro de freestyle y slalom en Sotavento",
+    "text": "Girls on Tour programa en Sotavento un encuentro con windsurfistas profesionales, talleres en playa y media jornada de entrenamiento (50 €) centrada en freestyle y slalom. Nivel intermedio-avanzado en el agua; principiantes pueden acudir a talleres de playa. Registro por formulario, confirmación mediante pago; no consta día asignado a cada participante, cupo ni cierre. La clínica es independiente del calendario competitivo provisional. Registro: https://www.girlsontourwind.com/camps/fuerte-sail-pros-2027/register/.",
+    "url": "https://www.girlsontourwind.com/camps/fuerte-sail-pros-2027/",
+    "publisher": "Girls on Tour",
+    "type": "Clínica / formación",
+    "eventId": "got-fuerte-sail-pros-2027",
+    "sports": [
+      "windsurf"
+    ],
+    "eventDateLabel": "21–22 julio 2027 · Sotavento, Fuerteventura",
+    "reviewed": "2026-12-23",
+    "verification": "official"
+  },
+  {
+    "island": "tenerife",
+    "date": null,
+    "title": "Girls on Tour anuncia una jornada con profesionales del windsurf en El Médano",
+    "text": "Girls on Tour ofrece talleres en la playa y media jornada de entrenamiento de windsurf de olas con deportistas profesionales (50 €). Nivel intermedio-avanzado para las sesiones en agua; los principiantes pueden participar en los talleres de playa. Registro por formulario, confirmación mediante pago; no consta cupo ni cierre. Registro: https://www.girlsontourwind.com/camps/tenerife-sail-pros-wave-2027/register/.",
+    "url": "https://www.girlsontourwind.com/camps/tenerife-sail-pros-wave-2027/",
+    "publisher": "Girls on Tour",
+    "type": "Clínica / formación",
+    "eventId": "got-tenerife-sail-pros-wave-2027",
+    "sports": [
+      "windsurf"
+    ],
+    "eventDateLabel": "9 agosto 2027 · El Médano, Tenerife",
+    "reviewed": "2026-12-23",
+    "verification": "official"
+  },
+  {
+    "island": "tenerife",
+    "date": null,
+    "title": "Girls on Tour anuncia una clínica de progresión en olas en El Médano",
+    "text": "Girls on Tour anuncia cuatro jornadas de entrenamiento (495 €) para mujeres con experiencia previa en olas, para mejorar navegación, maniobras y saltos. La base será TWS Center; las sesiones podrán variar según condiciones. Registro por formulario, confirmación mediante pago; sin cupo ni plazo de cierre publicados. Registro: https://www.girlsontourwind.com/camps/tenerife-next-step-2027/register/.",
+    "url": "https://www.girlsontourwind.com/camps/tenerife-next-step-2027/",
+    "publisher": "Girls on Tour",
+    "type": "Clínica / formación",
+    "eventId": "got-tenerife-next-wave-2027",
+    "sports": [
+      "windsurf"
+    ],
+    "eventDateLabel": "9–13 agosto 2027 · TWS Center · El Médano, Tenerife",
+    "reviewed": "2026-12-23",
+    "verification": "official"
   }
 ]

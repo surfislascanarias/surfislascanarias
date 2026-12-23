@@ -856,6 +856,31 @@
       "fallback": "editorial/jack-surf-camp-corralejo-marzo-2027.svg",
       "preview": null,
       "own": null
+    },
+    "got-tenerife-first-wave-2027": {
+      "fallback": "editorial/got-tenerife-first-wave-2027.svg",
+      "preview": null,
+      "own": null
+    },
+    "got-gc-perform-wave-2027": {
+      "fallback": "editorial/got-gc-perform-wave-2027.svg",
+      "preview": null,
+      "own": null
+    },
+    "got-fuerte-sail-pros-2027": {
+      "fallback": "editorial/got-fuerte-sail-pros-2027.svg",
+      "preview": null,
+      "own": null
+    },
+    "got-tenerife-sail-pros-wave-2027": {
+      "fallback": "editorial/got-tenerife-sail-pros-wave-2027.svg",
+      "preview": null,
+      "own": null
+    },
+    "got-tenerife-next-wave-2027": {
+      "fallback": "editorial/got-tenerife-next-wave-2027.svg",
+      "preview": null,
+      "own": null
     }
   },
   "news": {
@@ -1608,6 +1633,31 @@
     },
     "c2bd56e979039850": {
       "fallback": "editorial/news-c2bd56e979039850.svg",
+      "preview": null,
+      "own": null
+    },
+    "993dda7fe63f0560": {
+      "fallback": "editorial/news-993dda7fe63f0560.svg",
+      "preview": null,
+      "own": null
+    },
+    "0d9409dacf8acb2b": {
+      "fallback": "editorial/news-0d9409dacf8acb2b.svg",
+      "preview": null,
+      "own": null
+    },
+    "fa46c8caef178625": {
+      "fallback": "editorial/news-fa46c8caef178625.svg",
+      "preview": null,
+      "own": null
+    },
+    "404fd319161365ae": {
+      "fallback": "editorial/news-404fd319161365ae.svg",
+      "preview": null,
+      "own": null
+    },
+    "a95b1b37c155276f": {
+      "fallback": "editorial/news-a95b1b37c155276f.svg",
       "preview": null,
       "own": null
     }
