@@ -941,6 +941,16 @@
       "fallback": "editorial/graciowsa-2027.svg",
       "preview": null,
       "own": null
+    },
+    "swimsilvestre-galdar-2026": {
+      "fallback": "editorial/swimsilvestre-galdar-2026.svg",
+      "preview": null,
+      "own": null
+    },
+    "san-salitre-tenerife-2027": {
+      "fallback": "editorial/san-salitre-tenerife-2027.svg",
+      "preview": null,
+      "own": null
     }
   },
   "news": {
@@ -1748,6 +1758,16 @@
     },
     "e3fd3ffddab3ac35": {
       "fallback": "editorial/news-e3fd3ffddab3ac35.svg",
+      "preview": null,
+      "own": null
+    },
+    "aca471a73d6fce33": {
+      "fallback": "editorial/news-aca471a73d6fce33.svg",
+      "preview": null,
+      "own": null
+    },
+    "4cebfe98f001eca1": {
+      "fallback": "editorial/news-4cebfe98f001eca1.svg",
       "preview": null,
       "own": null
     }

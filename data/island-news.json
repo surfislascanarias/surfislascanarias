@@ -1856,5 +1856,37 @@
     "eventDateLabel": "Sin fechas fijas · sesiones con reserva previa",
     "reviewed": "2026-12-23",
     "verification": "official"
+  },
+  {
+    "island": "gran-canaria",
+    "date": "2026-12-21",
+    "title": "Gáldar amplía las plazas de la XI SwimSilvestre",
+    "text": "El Ayuntamiento anuncia 30 plazas adicionales tras agotarse las 300 mencionadas en su comunicado del 21 de diciembre. Las nuevas plazas se habilitan el 22 de diciembre a las 12:00. La travesía es de 1.300 m, con salida a las 11:00 en la Bahía de Sardina. TrackingSport publica un precio de 15 € y cierre el 27 de diciembre a las 23:59; no consta cuántas plazas siguen disponibles. Inscripción: https://swsilvestregaldar.trackingsport.com/events/modalidades.xhtml. No es una prueba de surf ni SUP.",
+    "url": "https://www.galdar.es/ampliadas-las-plazas-para-inscribirse-en-la-xi-swimsilvestre-de-galdar-tras-el-exito-de-participacion/",
+    "publisher": "Ayuntamiento de Gáldar",
+    "type": "Convocatoria / aguas abiertas",
+    "eventId": "swimsilvestre-galdar-2026",
+    "sports": [
+      "aguas-abiertas"
+    ],
+    "eventDateLabel": "31 diciembre 2026 · 11:00",
+    "reviewed": "2026-12-23",
+    "verification": "official"
+  },
+  {
+    "island": "tenerife",
+    "date": null,
+    "title": "San Salitre 2027: travesía de Año Nuevo en Valleseco",
+    "text": "Santa Cruz Entrena convoca la VI Travesía San Salitre en El Bloque, Valleseco. Habrá carreras de 1.000 y 2.000 m desde 13 años, prueba infantil de 7 a 12 y baño participativo desde 7 años con acompañamiento. Las categorías competitivas incluyen una especial para personas con diversidad funcional. Cupo máximo de 525; inscripción hasta el 28 de diciembre a las 21:59 (Canarias). Tarifas bonificadas publicadas: 20 € para travesías, 10 € para el baño y 5 € infantil. Disponibilidad no verificada; formulario y reglamento en la fuente. No es una competición de surf ni SUP.",
+    "url": "https://santacruzentrena.es/travesia-a-nado-san-salitre-2027/",
+    "publisher": "Santa Cruz Entrena",
+    "type": "Convocatoria / aguas abiertas",
+    "eventId": "san-salitre-tenerife-2027",
+    "sports": [
+      "aguas-abiertas"
+    ],
+    "eventDateLabel": "1 enero 2027 · desde las 11:00",
+    "reviewed": "2026-12-23",
+    "verification": "official"
   }
 ]
