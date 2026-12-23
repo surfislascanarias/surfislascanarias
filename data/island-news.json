@@ -1616,5 +1616,69 @@
     "eventDateLabel": "3 octubre 2026–22 junio 2027 · calendario de uso sujeto a cambios",
     "reviewed": "2026-12-23",
     "verification": "official"
+  },
+  {
+    "island": "fuerteventura",
+    "date": null,
+    "title": "Academic Surf Club y Kyuka anuncian dos semanas de surf en Lajares",
+    "text": "Academic Surf Club y Kyuka Surfclub programan dos semanas de surf en Lajares para estudiantes y antiguos alumnos, aunque no pertenezcan al club. Se ofrecen cinco días de surf guiado por semana, con tres niveles de clases y una opción de tecnificación con videoanálisis. Precio anunciado: 840 € por semana. El turno del 6 al 13 de febrero anuncia plazas; el del 13 al 20 figura completo. No consta plazo de cierre ni fecha de publicación de la convocatoria.",
+    "url": "https://academicsurfclub.clubdesk.com/camps/KyukaxASC_Fuerte_27",
+    "publisher": "Academic Surf Club",
+    "type": "Convocatoria / formación",
+    "eventId": "asc-kyuka-fuerteventura-febrero-1-2027",
+    "sports": [
+      "surf"
+    ],
+    "eventDateLabel": "6–13 y 13–20 febrero 2027",
+    "reviewed": "2026-12-23",
+    "verification": "official"
+  },
+  {
+    "island": "lanzarote",
+    "date": null,
+    "title": "Wave Rituals programa una semana de surf en Famara en febrero",
+    "text": "Wave Rituals anuncia una semana de surf y yoga en Famara del 6 al 13 de febrero de 2027. El programa incluye cinco clases grupales de surf, sesiones de yoga y un máximo de ocho participantes. La web remite a su canal de reserva; la disponibilidad no está indicada. El saldo se abona 30 días antes del inicio, sin que se especifique un cierre de inscripciones. No consta fecha de publicación.",
+    "url": "https://www.waverituals.com/surf-retreats/",
+    "publisher": "Wave Rituals",
+    "type": "Convocatoria / formación",
+    "eventId": "wave-rituals-famara-febrero-2027",
+    "sports": [
+      "surf"
+    ],
+    "eventDateLabel": "6–13 febrero 2027",
+    "reviewed": "2026-12-23",
+    "verification": "official"
+  },
+  {
+    "island": "fuerteventura",
+    "date": null,
+    "title": "WE RIDE concreta su campamento de surf en Fuerteventura para febrero",
+    "text": "La escuela WE RIDE concreta su campamento en Fuerteventura del 13 al 20 de febrero de 2027. Ofrece un paquete con seis clases de surf, una modalidad de alquiler de material y otra de surf libre. La sede exacta de la villa no se indica. La página facilita consultas para reservar, pero no confirma plazas ni plazo de inscripción. No consta fecha de publicación.",
+    "url": "https://weridesurfschool.com/en/surf-camp/surf-camp-fuerteventura-2027-coming-soon/",
+    "publisher": "WE RIDE Surf School",
+    "type": "Convocatoria / formación",
+    "eventId": "we-ride-surf-fuerteventura-2027",
+    "sports": [
+      "surf"
+    ],
+    "eventDateLabel": "13–20 febrero 2027",
+    "reviewed": "2026-12-23",
+    "verification": "official"
+  },
+  {
+    "island": "fuerteventura",
+    "date": null,
+    "title": "Jack Surf Camp anuncia formación de surf en Corralejo en marzo",
+    "text": "Jack Surf Camp programa una semana de surf en Corralejo del 18 al 25 de marzo de 2027, con Smooth Surf como escuela colaboradora. Ofrece cuatro clases grupales de cuatro horas o una modalidad de surf autónomo. Anuncia plazas, pero la salida depende de reunir al menos seis participantes. Reserva con señal de 200 € y saldo 45 días antes de la salida; no consta plazo de cierre. No consta fecha de publicación.",
+    "url": "https://jacksurfcamp.it/en/jsc_viaggi_di_gruppo/fuerteventura-surf-camp/",
+    "publisher": "Jack Surf Camp",
+    "type": "Convocatoria / formación",
+    "eventId": "jack-surf-camp-corralejo-marzo-2027",
+    "sports": [
+      "surf"
+    ],
+    "eventDateLabel": "18–25 marzo 2027 · sujeto a mínimo de inscritos",
+    "reviewed": "2026-12-23",
+    "verification": "official"
   }
 ]

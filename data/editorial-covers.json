@@ -831,6 +831,31 @@
       "fallback": "editorial/flywave-downwind-foil-tenerife-2027.svg",
       "preview": null,
       "own": null
+    },
+    "asc-kyuka-fuerteventura-febrero-1-2027": {
+      "fallback": "editorial/asc-kyuka-fuerteventura-febrero-1-2027.svg",
+      "preview": null,
+      "own": null
+    },
+    "asc-kyuka-fuerteventura-febrero-2-2027": {
+      "fallback": "editorial/asc-kyuka-fuerteventura-febrero-2-2027.svg",
+      "preview": null,
+      "own": null
+    },
+    "wave-rituals-famara-febrero-2027": {
+      "fallback": "editorial/wave-rituals-famara-febrero-2027.svg",
+      "preview": null,
+      "own": null
+    },
+    "we-ride-surf-fuerteventura-2027": {
+      "fallback": "editorial/we-ride-surf-fuerteventura-2027.svg",
+      "preview": null,
+      "own": null
+    },
+    "jack-surf-camp-corralejo-marzo-2027": {
+      "fallback": "editorial/jack-surf-camp-corralejo-marzo-2027.svg",
+      "preview": null,
+      "own": null
     }
   },
   "news": {
@@ -1563,6 +1588,26 @@
     },
     "9287beed651a6494": {
       "fallback": "editorial/news-9287beed651a6494.svg",
+      "preview": null,
+      "own": null
+    },
+    "f51d0e309903f0c5": {
+      "fallback": "editorial/news-f51d0e309903f0c5.svg",
+      "preview": null,
+      "own": null
+    },
+    "b5bff08d60abb563": {
+      "fallback": "editorial/news-b5bff08d60abb563.svg",
+      "preview": null,
+      "own": null
+    },
+    "00c5ae6365fa1ca4": {
+      "fallback": "editorial/news-00c5ae6365fa1ca4.svg",
+      "preview": null,
+      "own": null
+    },
+    "c2bd56e979039850": {
+      "fallback": "editorial/news-c2bd56e979039850.svg",
       "preview": null,
       "own": null
     }
