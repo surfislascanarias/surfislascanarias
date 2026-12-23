@@ -37,3 +37,30 @@
 .editorial-event-detail{margin:22px 0}.editorial-event-detail h3{margin-bottom:10px}.agenda-editorial-note{margin-top:16px}
 
 .editorial-cover picture{display:block;width:100%;height:100%}
+
+/* The coastal catalogue and linked publisher photographs retain the site's design system. */
+.coast-island-links{margin:24px 0}
+.coast-island-links strong{margin-left:4px}
+.coast-filters{grid-template-columns:1.4fr 1fr 1fr auto}
+.coast-grid{margin:20px 0 34px}
+.coast-card{padding:0!important;overflow:hidden;background:#fff;border:1px solid var(--line);border-radius:5px;min-width:0}
+.coast-card .destination-place-copy{padding:18px}
+.coast-card .destination-place-copy h3{margin:12px 0;font-size:1.35rem}
+.coast-card .destination-place-copy p{margin:10px 0}
+.coast-card .destination-place-copy .underlink{display:block;margin:10px 0}
+.coast-card .coast-photo,.spot-detail-photo{margin:0;width:100%;aspect-ratio:4/3;overflow:hidden;background:var(--mist)}
+.coast-card .coast-photo img,.spot-detail-photo img{width:100%;height:100%;object-fit:cover;display:block}
+.spot-detail-photo{margin-bottom:10px;border-radius:4px;max-width:100%}
+.coast-credit,.spot-photo-caption{font-size:.76rem;line-height:1.5;color:var(--muted);overflow-wrap:anywhere}
+.coast-credit a{color:var(--ocean);text-decoration:underline}
+.spot-card .coast-credit{margin:0 0 12px}
+.news-real-photo{margin:0;width:100%;background:#fff;overflow:hidden}
+.news-real-photo>a{display:block;aspect-ratio:4/3;background:#e8eff3}
+.news-real-photo img{width:100%;height:100%;display:block;object-fit:contain}
+.news-real-photo figcaption{padding:8px 12px;font-size:.75rem;line-height:1.5;color:var(--muted)}
+.news-real-photo figcaption a{text-decoration:underline}
+.photo-unavailable{margin:12px 16px;padding:8px 0;color:var(--muted);font-size:.82rem!important}
+.news-card .photo-unavailable{margin:12px 20px 0}
+.coast-card[hidden],.news-real-photo[hidden],.coast-photo[hidden],.photo-unavailable[hidden],.coast-filters[hidden]{display:none!important}
+@media(max-width:850px){.coast-filters{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:550px){.coast-filters{grid-template-columns:1fr}}

@@ -122,12 +122,28 @@ featured=[a for tag,a in home if tag=='article' and a.get('data-event-priority',
 if not featured:errors.append('Falta selección editorial en portada')
 for e in priorities:
     if 'Seguimiento de Surf Islas Canarias' not in (ROOT/'eventos'/f'{e["id"]}.html').read_text():errors.append(f'{e["id"]}: falta seguimiento editorial')
-# Las guías de eventos reutilizan la portada específica del campeonato.
+# Fotografía vinculada a la publicación original, sin SVG sustitutivo ni imagen de otra noticia.
+news_photos=json.loads((ROOT/'data/news-photographs.json').read_text())
 for path in ('blog.html','islas/gran-canaria/ultimas-noticias.html','articulos/fronton-king-2026.html'):
     nodes=parse(ROOT/path).nodes
     imgs=[a for tag,a in nodes if tag=='img']
-    if not any('fronton-king-2026' in a.get('src','') or 'fronton-king-2026' in a.get('data-cover-fallback','') for a in imgs):errors.append(f'{path}: falta portada específica del Frontón King')
-    if any(a.get('src','').endswith('/gran-canaria.webp') for a in imgs):errors.append(f'{path}: imagen genérica de Gran Canaria en noticias')
+    if not any(a.get('src')==news_photos['fronton']['image'] for a in imgs):errors.append(f'{path}: falta imagen del artículo oficial del Frontón King')
+    if any(a.get('src','').endswith('/gran-canaria.webp') or a.get('data-cover-fallback') for a in imgs):errors.append(f'{path}: imagen genérica o sustitución gráfica en noticias')
+for key,p in news_photos['approved'].items():
+    if key not in covers['news'] or p!=covers['news'][key].get('preview'):errors.append('Fotografía de noticia sin vista previa documentada: '+key)
+coast=json.loads((ROOT/'data/coastal-directory.json').read_text())['entries']
+coast_nodes=parse(ROOT/'litoral.html').nodes
+actual=[a for t,a in coast_nodes if t=='article' and a.get('data-coast-island')]
+if len(actual)!=len(coast) or {a['id'] for a in actual}!={c['id'] for c in coast}:errors.append('Directorio litoral incompleto')
+if len({c['id'] for c in coast})!=len(coast):errors.append('IDs litorales repetidos')
+if {c['island'] for c in coast}!={i['id'] for i in data['islands']}:errors.append('Falta una isla del litoral')
+for c in coast:
+    if not c.get('kind') or not c.get('description'):errors.append('Lugar sin clasificación: '+c['id'])
+    if any(sid not in {s['id'] for s in data['spots'] if s['island']==c['island']} for sid in c['spots']):errors.append('Ficha deportiva de otra isla: '+c['id'])
+    p=photos[c['island']].get(c.get('photoKey')) if c.get('photoKey') else c.get('photo')
+    if not p or not p.get('author') or not p.get('licenseUrl') or not p.get('source','').startswith('https://'):errors.append('Foto sin autor, licencia o fuente: '+c['id'])
+    if p and p.get('remote') and not p['source'].startswith('https://commons.wikimedia.org/wiki/File:'):errors.append('Archivo nuevo sin fuente Commons: '+c['id'])
+if not any(a.get('href')=='litoral.html' for t,a in spot_nodes if t=='a'):errors.append('Falta acceso al litoral desde los spots')
 if errors:
     print('\n'.join(errors));raise SystemExit(1)
 print(f'OK: {len(pages)} páginas; rutas, anclas, recursos e integridad del contenido comprobados.')

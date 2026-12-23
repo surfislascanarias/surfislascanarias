@@ -190,3 +190,40 @@ document.querySelectorAll('img[data-cover-fallback]').forEach(img=>{
   const fallback=()=>{const src=img.dataset.coverFallback;if(!src)return;delete img.dataset.coverFallback;img.width=960;img.height=720;img.alt=img.alt.replace('portada de la publicación enlazada','guía editorial de Surf Islas Canarias');img.src=src;img.closest('figure')?.classList.add('editorial-guide');};
   img.addEventListener('error',fallback,{once:true});if(img.complete&&!img.naturalWidth)fallback();
 });
+
+/* Accessible, optional filters. All coastal cards remain in the static HTML for indexing. */
+(()=>{
+  const form=document.getElementById('coast-filters');
+  if(!form)return;
+  const search=document.getElementById('coast-search'),island=document.getElementById('coast-island'),kind=document.getElementById('coast-kind');
+  const cards=[...document.querySelectorAll('#coast-results [data-coast-island]')];
+  const count=document.getElementById('coast-count'),empty=document.getElementById('coast-empty');
+  const norm=s=>(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().trim();
+  const url=new URLSearchParams(location.search);
+  if([...island.options].some(o=>o.value===url.get('isla')))island.value=url.get('isla');
+  function filter(){
+    let shown=0;const q=norm(search.value);
+    for(const c of cards){
+      const visible=(!island.value||c.dataset.coastIsland===island.value)&&(!kind.value||c.dataset.coastKind===kind.value)&&(!q||norm(c.textContent).includes(q));
+      c.hidden=!visible;if(visible)shown++;
+    }
+    count.textContent=shown+' lugar'+(shown===1?'':'es')+' costero'+(shown===1?'':'s')+' documentado'+(shown===1?'':'s');
+    empty.hidden=shown!==0;
+  }
+  form.hidden=false;form.addEventListener('input',filter);form.addEventListener('change',filter);
+  form.addEventListener('submit',e=>{e.preventDefault();filter();});
+  form.addEventListener('reset',()=>setTimeout(filter,0));
+  filter();
+})();
+
+// Never replace a failed location or news photograph with an unrelated illustration.
+document.querySelectorAll('img[data-exact-photo]').forEach(img=>{
+  const unavailable=()=>{
+    const figure=img.closest('figure');if(!figure)return;
+    const message=figure.nextElementSibling;
+    if(message?.hasAttribute('data-photo-error'))message.hidden=false;
+    figure.hidden=true;
+  };
+  img.addEventListener('error',unavailable,{once:true});
+  if(img.complete&&!img.naturalWidth)unavailable();
+});
