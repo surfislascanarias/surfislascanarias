@@ -1760,5 +1760,21 @@
     "eventDateLabel": "9–13 agosto 2027 · TWS Center · El Médano, Tenerife",
     "reviewed": "2026-12-23",
     "verification": "official"
+  },
+  {
+    "island": "lanzarote",
+    "date": null,
+    "title": "WaveSiblings anuncia cinco semanas de surf inclusivo en Famara",
+    "text": "WaveSiblings programa cinco campamentos semanales de surf y yoga entre el 9 de enero y el 13 de febrero de 2027, dirigidos a personas queer FLINTA* de todos los niveles. Las jornadas incluyen clases grupales, teoría, análisis de vídeo y limpieza de playa. El formulario anuncia una última plaza compartida (795 €) en cada semana del 9–16 de enero y del 30 de enero–6 de febrero; las otras tres están completas. Reserva sujeta a confirmación; no consta fecha límite. Formulario: https://wavesiblings.com/en/buchung/.",
+    "url": "https://wavesiblings.com/en/queer-surfcamp-lanzarote/",
+    "publisher": "WaveSiblings",
+    "type": "Convocatoria / formación",
+    "eventId": "wavesiblings-famara-2027-01-09",
+    "sports": [
+      "surf"
+    ],
+    "eventDateLabel": "9 enero–13 febrero 2027 · cinco semanas en Famara",
+    "reviewed": "2026-12-23",
+    "verification": "official"
   }
 ]

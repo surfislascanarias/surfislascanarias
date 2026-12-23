@@ -881,6 +881,31 @@
       "fallback": "editorial/got-tenerife-next-wave-2027.svg",
       "preview": null,
       "own": null
+    },
+    "wavesiblings-famara-2027-01-09": {
+      "fallback": "editorial/wavesiblings-famara-2027-01-09.svg",
+      "preview": null,
+      "own": null
+    },
+    "wavesiblings-famara-2027-01-16": {
+      "fallback": "editorial/wavesiblings-famara-2027-01-16.svg",
+      "preview": null,
+      "own": null
+    },
+    "wavesiblings-famara-2027-01-23": {
+      "fallback": "editorial/wavesiblings-famara-2027-01-23.svg",
+      "preview": null,
+      "own": null
+    },
+    "wavesiblings-famara-2027-01-30": {
+      "fallback": "editorial/wavesiblings-famara-2027-01-30.svg",
+      "preview": null,
+      "own": null
+    },
+    "wavesiblings-famara-2027-02-06": {
+      "fallback": "editorial/wavesiblings-famara-2027-02-06.svg",
+      "preview": null,
+      "own": null
     }
   },
   "news": {
@@ -1658,6 +1683,11 @@
     },
     "a95b1b37c155276f": {
       "fallback": "editorial/news-a95b1b37c155276f.svg",
+      "preview": null,
+      "own": null
+    },
+    "0d041b2691dd17e2": {
+      "fallback": "editorial/news-0d041b2691dd17e2.svg",
       "preview": null,
       "own": null
     }
