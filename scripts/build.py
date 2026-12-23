@@ -80,7 +80,7 @@ def island_nav(i,current=None):
     return f'<div class="container island-sub-navigation"><a class="island-back" href="{island_url(i)}">← {esc(i["name"])}</a><nav aria-label="Explorar {esc(i["name"])}">{links}</nav></div>'
 
 def footer_photo_credits(body,path,prefix):
-    return ''
+    return f'<div class="container footer-credits"><a href="{prefix}creditos-fotograficos.html">Todos los créditos fotográficos</a></div>'
 
 
 def island_cover(i,slug):
