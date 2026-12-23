@@ -63,7 +63,7 @@ def island_hero_slideshow(i):
 
 def photo_credit(p):
     if not p.get('source'):return 'Archivo fotográfico insular · procedencia pendiente de revisión'
-    return f'{esc(p["place"])} · {esc(p["author"])} · <a href="{esc(p["licenseUrl"])}" target="_blank" rel="noopener noreferrer">{esc(p["license"])}</a> · <a href="{esc(p["source"])}" target="_blank" rel="noopener noreferrer">Original</a> · {esc(p["changes"])}'
+    return f'{esc(p["place"])} · {esc(p["author"])} · <a href="{esc(p["licenseUrl"])}" target="_blank" rel="noopener noreferrer">{esc(p["license"])}</a> · <a href="{esc(p["source"])}" target="_blank" rel="noopener noreferrer">Original</a> · Imagen adaptada para la web'
 
 ISLAND_SECTIONS=[
     ('visitar-la-isla','Visitar la isla','Pueblos, lugares imprescindibles y gastronomía.'),
@@ -80,14 +80,8 @@ def island_nav(i,current=None):
     return f'<div class="container island-sub-navigation"><a class="island-back" href="{island_url(i)}">← {esc(i["name"])}</a><nav aria-label="Explorar {esc(i["name"])}">{links}</nav></div>'
 
 def footer_photo_credits(body,path,prefix):
-    assets={p['path']:p for photos in PHOTOS.values() for p in photos if p.get('source')}
-    assets.update({p['path']:p for photos in PLACE_PHOTOS.values() for p in photos.values() if p.get('source')})
-    used={p['source']:p for file,p in assets.items() if 'assets/img/'+file in body}
-    items=''.join(f'<li>{photo_credit(p)}</li>' for p in used.values())
-    cover_sources={p['preview']['source']:p['preview'] for group in EDITORIAL_COVERS.values() for p in group.values() if p.get('preview') and esc(p['preview']['image']) in body}
-    items+=''.join(f'<li>Vista previa de publicación externa: {esc(p["title"])} · <a href="{esc(url)}" target="_blank" rel="noopener noreferrer">Fuente original y atribución</a>. Imagen servida por su editor; derechos de terceros.</li>' for url,p in cover_sources.items())
-    details=f'<details class="footer-photo-credits"><summary>Créditos fotográficos de esta página</summary><ul>{items}</ul></details>' if items else ''
-    return f'<div class="container footer-credits">{details}<a href="{prefix}creditos-fotograficos.html">Todos los créditos fotográficos</a></div>'
+    return ''
+
 
 def island_cover(i,slug):
     places=GUIDES[i['id']]['places']
@@ -163,8 +157,8 @@ def coast_image(c,cls='destination-place-photo'):
     return f'<figure class="{cls} coast-photo"><img src="{esc(src)}" alt="{esc(p["place"])}" width="{p["width"]}" height="{p["height"]}" loading="lazy" decoding="async" data-exact-photo="true"></figure><p class="photo-unavailable micro" data-photo-error hidden>Fotografía no disponible; consulta el original.</p>'
 
 def coast_credit(c):
-    p=coast_photo(c)
-    return f'<p class="coast-credit micro">Foto: {esc(p["author"])} · <a href="{esc(p["licenseUrl"])}" target="_blank" rel="noopener noreferrer">{esc(p["license"])}</a> · <a href="{esc(p["source"])}" target="_blank" rel="noopener noreferrer">Original</a> · {esc(p["changes"])}</p>'
+    return ''
+
 
 def coast_cards(island=None,extra_only=False):
     cards=[]
@@ -516,7 +510,7 @@ body=intro('IMÁGENES Y CULTURA DEL MAR','Nuestra mirada, en imágenes.','Materi
 page('multimedia.html','Multimedia',body,'Fotografías, mapas gráficos y canales sociales de Surf Islas Canarias.','multimedia.html')
 
 body=intro('SURF ISLAS CANARIAS','Una comunidad con el mar en común.','Spots, reports, cultura y proyectos. Tono canario, cercano y con respeto por el territorio.')+f'<section class="section container about-layout"><div>{image("instagram-brand.png","Logotipo original de Surf Islas Canarias","brand-poster")}</div><div><h2>Desde las islas.<br>Para quienes las viven.</h2><p>Surf Islas Canarias es una comunidad y un proyecto de comunicación alrededor del surf y los deportes náuticos del archipiélago. Compartimos información, imágenes y eventos para acercar su actividad a las personas que disfrutan del mar.</p><h3>Lo que encontrarás aquí</h3><p>Un directorio de spots, las ocho islas, modalidades, previsión, eventos, guías y nuestros canales de comunidad. Trabajamos con fuentes identificadas y distinguimos los anuncios de los proyectos todavía en preparación.</p><h3>La conexión con ANSA</h3><p>La marca acompaña los proyectos de la Asociación para la Innovación y el Desarrollo Social, con una mirada hacia el deporte inclusivo, la educación ambiental y la colaboración.</p><div class="actions">{button("proyectos.html","Conocer los proyectos","outline")}{button("contact.html","Colaborar","text-button")}</div></div></section>'
-page('about.html','Sobre Surf Islas Canarias',body,'Conoce la comunidad Surf Islas Canarias y su conexión con ANSA, el deporte inclusivo y los proyectos náuticos.','index.html')
+page('about.html','Sobre Surf Islas Canarias',body+'<section class="section container"><h2>Créditos fotográficos</h2><p>Consulta la autoría, las licencias y las fuentes de nuestras imágenes.</p><a class="button outline" href="creditos-fotograficos.html">Ver créditos fotográficos</a></section>','Conoce la comunidad Surf Islas Canarias y su conexión con ANSA, el deporte inclusivo y los proyectos náuticos.','index.html')
 
 body=intro('ANSA · SURF ISLAS CANARIAS','Ideas que conectan deporte y territorio.','Comunicación, inclusión y sostenibilidad para desarrollar iniciativas en Canarias.')+f'''<section class="section container"><div class="project-intro"><div><p class="eyebrow">ASOCIACIÓN PARA LA INNOVACIÓN Y EL DESARROLLO SOCIAL</p><h2>ANSA.</h2></div><div><p>ANSA impulsa proyectos relacionados con innovación social, deporte inclusivo, educación, cultura y tecnología con impacto social. Surf Islas Canarias es la marca vinculada a la comunicación del proyecto LWF2027.</p><p>Atteneri Noelia Santana Armas, presidenta de ANSA, impulsa la preparación y las conexiones necesarias para desarrollar estas iniciativas.</p></div></div><div class="lwf-project" id="lwf2027"><div><p class="eyebrow">LANZAROTE WIND FESTIVAL</p><h2>LWF<br>2027<span>.</span></h2><span class="tag">Proyecto en desarrollo</span></div><div><h3>Deporte náutico, inclusión y sostenibilidad.</h3><p>Una propuesta de festival en Lanzarote que busca conectar deportes de viento, educación ambiental y participación social.</p><dl class="facts"><div><dt>Promotor</dt><dd>ANSA</dd></div><div><dt>Marca vinculada</dt><dd>Surf Islas Canarias</dd></div><div><dt>Territorio previsto</dt><dd>Arrecife · Lanzarote</dd></div><div><dt>Horizonte</dt><dd>2027</dd></div></dl><p>La sede, las fechas, el programa, las autorizaciones y los apoyos se comunicarán cuando estén confirmados. El proyecto se encuentra en fase de desarrollo.</p>{button("contact.html?tema=LWF2027","Explorar una colaboración","orange")}</div></div><div class="collaboration-cards"><article><h3>Entidades y clubes</h3><p>Experiencia deportiva, participación comunitaria y posibles actividades conjuntas.</p></article><article><h3>Marcas y profesionales</h3><p>Comunicación, logística y apoyos para estudiar cómo desarrollar la propuesta.</p></article><article><h3>Educación e inclusión</h3><p>Conocimiento y acciones que conecten el deporte con el entorno y las personas.</p></article></div></section>'''
 page('proyectos.html','ANSA y LWF2027',body,'Proyectos vinculados a ANSA y Surf Islas Canarias. Lanzarote Wind Festival 2027, una propuesta deportiva en desarrollo.')
