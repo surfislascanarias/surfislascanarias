@@ -1776,5 +1776,53 @@
     "eventDateLabel": "9 enero–13 febrero 2027 · cinco semanas en Famara",
     "reviewed": "2026-12-23",
     "verification": "official"
+  },
+  {
+    "island": "fuerteventura",
+    "date": null,
+    "title": "Kite City anuncia tres semanas de kitesurf en Sotavento",
+    "text": "Kite City, Sun & Fun y el centro René Egli anuncian tres campamentos en Sotavento: 6–13, 13–20 y 20–27 de marzo de 2027. Cada semana comprende seis jornadas de entrenamiento con material y rescate (730 €), para todos los niveles, en alemán y con un máximo de 11 personas. El organizador ofrece reserva directa por semana; no consta plazo de cierre ni disponibilidad exacta. Reservas: https://www.kitecity.de/events/d/fuerteventura-kitecamp/.",
+    "url": "https://www.rene-egli.com/kiteboarding/events/kite-city-camp",
+    "publisher": "René Egli · Kite City",
+    "type": "Convocatoria / formación",
+    "eventId": "kite-city-sotavento-2027-03-06",
+    "sports": [
+      "kitesurf"
+    ],
+    "eventDateLabel": "6–27 marzo 2027 · tres semanas en Sotavento",
+    "reviewed": "2026-12-23",
+    "verification": "official"
+  },
+  {
+    "island": "fuerteventura",
+    "date": null,
+    "title": "Wing City presenta dos campamentos de wingfoil en Sotavento",
+    "text": "Wing City, Sun & Fun y René Egli programan dos semanas de formación, del 27 de marzo al 3 de abril y del 3 al 10 de abril de 2027. Cada turno incluye seis jornadas de hasta cinco horas con material y rescate (875 €). Para todos los niveles, desde 15 años, en alemán y con máximo cuatro participantes. No constan plazas restantes ni fecha límite; consultar la organización.",
+    "url": "https://www.rene-egli.com/es/windsurfing/eventos-1/wing-city-camp",
+    "publisher": "René Egli · Wing City",
+    "type": "Convocatoria / formación",
+    "eventId": "wing-city-sotavento-2027-03-27",
+    "sports": [
+      "wingfoil"
+    ],
+    "eventDateLabel": "27 marzo–10 abril 2027 · dos semanas en Sotavento",
+    "reviewed": "2026-12-23",
+    "verification": "official"
+  },
+  {
+    "island": "gran-canaria",
+    "date": null,
+    "title": "CanCanaria Adventure Week convoca una jornada de surf en grupo",
+    "text": "El programa comunitario CanCanaria Adventure Week (25–31 de enero) incluye el 26 de enero una actividad con Pro Surf Gran Canaria para distintos niveles. Recogida en el Yumbo; la playa y la hora efectiva dependen de las condiciones del mar. Precio: 75 €, con 20 € de señal en la reserva. No consta cierre ni número de plazas restantes. Programa general: https://cancanaria.com/adventure-week/.",
+    "url": "https://www.tickettailor.com/events/cancanaria/2231176",
+    "publisher": "CanCanaria · Pro Surf Gran Canaria",
+    "type": "Jornada / comunidad",
+    "eventId": "cancanaria-adventure-week-surf-2027",
+    "sports": [
+      "surf"
+    ],
+    "eventDateLabel": "26 enero 2027 · Gran Canaria",
+    "reviewed": "2026-12-23",
+    "verification": "official"
   }
 ]

@@ -906,6 +906,36 @@
       "fallback": "editorial/wavesiblings-famara-2027-02-06.svg",
       "preview": null,
       "own": null
+    },
+    "kite-city-sotavento-2027-03-06": {
+      "fallback": "editorial/kite-city-sotavento-2027-03-06.svg",
+      "preview": null,
+      "own": null
+    },
+    "kite-city-sotavento-2027-03-13": {
+      "fallback": "editorial/kite-city-sotavento-2027-03-13.svg",
+      "preview": null,
+      "own": null
+    },
+    "kite-city-sotavento-2027-03-20": {
+      "fallback": "editorial/kite-city-sotavento-2027-03-20.svg",
+      "preview": null,
+      "own": null
+    },
+    "wing-city-sotavento-2027-03-27": {
+      "fallback": "editorial/wing-city-sotavento-2027-03-27.svg",
+      "preview": null,
+      "own": null
+    },
+    "wing-city-sotavento-2027-04-03": {
+      "fallback": "editorial/wing-city-sotavento-2027-04-03.svg",
+      "preview": null,
+      "own": null
+    },
+    "cancanaria-adventure-week-surf-2027": {
+      "fallback": "editorial/cancanaria-adventure-week-surf-2027.svg",
+      "preview": null,
+      "own": null
     }
   },
   "news": {
@@ -1688,6 +1718,21 @@
     },
     "0d041b2691dd17e2": {
       "fallback": "editorial/news-0d041b2691dd17e2.svg",
+      "preview": null,
+      "own": null
+    },
+    "bebde43879ce96dc": {
+      "fallback": "editorial/news-bebde43879ce96dc.svg",
+      "preview": null,
+      "own": null
+    },
+    "75e4a6f37d99b33f": {
+      "fallback": "editorial/news-75e4a6f37d99b33f.svg",
+      "preview": null,
+      "own": null
+    },
+    "886aa069ac998a90": {
+      "fallback": "editorial/news-886aa069ac998a90.svg",
       "preview": null,
       "own": null
     }
