@@ -1840,5 +1840,21 @@
     "eventDateLabel": "2–4 abril 2027 · rutas de nado el 3 y 4",
     "reviewed": "2026-12-23",
     "verification": "official"
+  },
+  {
+    "island": "tenerife",
+    "date": null,
+    "title": "Surf adaptado gratuito en El Médano",
+    "text": "Ori Surf ofrece sesiones individuales gratuitas para personas con discapacidad, movilidad reducida o necesidades especiales, también a través de familias y asociaciones. Incluye monitor local y material adaptado. La reserva se gestiona de antemano y cada sesión se acuerda según las necesidades y el estado del mar. Punto de encuentro junto a la playa de La Jaquita. La fuente no indica cuándo comenzó el programa ni fechas fijas.",
+    "url": "https://orisurf.com/es/blog/surf-adaptado-gratuito/",
+    "publisher": "Ori Surf",
+    "type": "Programa / comunidad",
+    "sports": [
+      "parasurfing",
+      "surf"
+    ],
+    "eventDateLabel": "Sin fechas fijas · sesiones con reserva previa",
+    "reviewed": "2026-12-23",
+    "verification": "official"
   }
 ]
