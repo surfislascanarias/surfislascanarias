@@ -3,12 +3,13 @@
 import json
 import os
 import statistics
+import re
 import subprocess
 import tempfile
 from datetime import datetime, timezone
 from pathlib import Path
 from urllib.error import HTTPError
-from urllib.parse import urlencode
+from urllib.parse import urlencode, urlsplit
 from urllib.request import urlopen
 
 URL = 'https://www.surfislascanarias.com/'
@@ -16,6 +17,28 @@ CATEGORIES = ('performance', 'accessibility', 'best-practices', 'seo')
 METRICS = ('largest-contentful-paint', 'cumulative-layout-shift',
            'total-blocking-time', 'first-contentful-paint', 'speed-index')
 LIGHTHOUSE = '13.9.0'
+
+
+
+def deprecation_details(result):
+    """Expose the browser's specific deprecation and source, not a full trace."""
+    rows = []
+    items = result.get('audits', {}).get('deprecations', {}).get('details', {}).get('items', [])
+    for item in items[:10]:
+        message = re.sub(r'https?://\S+', '[URL]', str(item.get('value', '')))
+        message = ' '.join(message.split())[:300]
+        source = item.get('source') or {}
+        parsed = urlsplit(source.get('url', '') if isinstance(source, dict) else '')
+        host = parsed.hostname or 'unknown'
+        # Known public script paths are actionable; never keep query/fragment,
+        # full third-party paths, source-map contents, or inline script text.
+        if host in ('surfislascanarias.com', 'www.surfislascanarias.com'):
+            if parsed.path.startswith('/cdn-cgi/'):
+                host += '/cdn-cgi/…'
+            elif re.fullmatch(r'/assets/js/[a-zA-Z0-9._-]+', parsed.path):
+                host += parsed.path
+        rows.append({'message': message, 'source': host})
+    return rows
 
 
 def summarize(result, engine):
@@ -42,7 +65,8 @@ def summarize(result, engine):
                               'weight': ref['weight']})
         failures[category] = sorted(items, key=lambda a: a['score'])[:12]
     return {'engine': engine, 'lighthouse_version': result.get('lighthouseVersion'),
-            'scores': scores, 'metrics': measured, 'failing_audits': failures}
+            'scores': scores, 'metrics': measured, 'failing_audits': failures,
+            'deprecations': deprecation_details(result)}
 
 
 def laboratory(strategy):
@@ -153,6 +177,8 @@ def main():
                 if audits:
                     lines.append(f'- Auditorías a revisar ({cat}): ' + ', '.join(
                         f'{a["id"]} ({a["score"]}/100)' for a in audits))
+            for item in lab['representative'].get('deprecations', []):
+                lines.append(f'- API obsoleta: {item["message"]} · origen: {item["source"]}')
             if errors:
                 lines.append('- Aviso: muestra incompleta; no se deben comparar medianas sin cautela.')
         else:
