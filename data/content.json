@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "brand": {
     "name": "Surf Islas Canarias",
     "instagram": "https://www.instagram.com/surfislascanarias/",
@@ -834,20 +834,23 @@
       "dateLabel": "11 diciembre 2026 · ventana prevista del 11 al 13",
       "place": "La Cícer · Las Palmas de Gran Canaria",
       "status": "Resultados publicados",
-      "text": "Luis Díaz y Lucía Machado ganaron el Open LPA Surf City PRO. La competición se resolvió el 11 de diciembre en La Cícer, según la crónica de FESURF. El 12 se disputó el Tag Team (ganador: Potencia) y el 13 tuvo lugar la jornada de longboard y comunidad. El podio del Open masculino fue Luis Díaz, Conor Donegan y Néstor García; el femenino, Lucía Machado, Melania Suárez y Enara Palacios.",
+      "text": "Luis Díaz y Lucía Machado ganaron el Open LPA Surf City PRO. La competición se resolvió el 11 de diciembre en La Cícer, según la crónica de FESURF. El 12 se disputó el Tag Team (ganador: Potencia) y el 13 tuvo lugar la jornada de longboard y comunidad. El podio del Open masculino fue Luis Díaz, Conor Donegan y Néstor García; el femenino, Lucía Machado, Melania Suárez y Enara Palacios. Las crónicas federativas del 22 de diciembre confirman el podio de temporada de ambas Ligas PRO, con el ranking final aún provisional: Luis Díaz, Conor Donegan y Néstor García; Julieta Rodríguez-Villamil, Lucía Machado y Melania Suárez.",
       "source": "https://www.fesurf.es/2026/12/13/luis-diaz-y-lucia-machado-conquistan-el-open-lpa-surf-city-pro-2026/",
       "coverSources": [
         "https://surfing.es/gran-canaria-decide-las-ligas-pro-de-surf-2026/"
       ],
       "editorialPriority": 3,
       "editorialGuideLocated": true,
-      "editorialNote": "Luis Díaz y Lucía Machado ganaron el Open LPA Surf City PRO. La competición se resolvió el 11 de diciembre en La Cícer, según la crónica de FESURF. El 12 se disputó el Tag Team (ganador: Potencia) y el 13 tuvo lugar la jornada de longboard y comunidad. El podio del Open masculino fue Luis Díaz, Conor Donegan y Néstor García; el femenino, Lucía Machado, Melania Suárez y Enara Palacios.",
-      "reviewed": "2026-12-21",
+      "editorialNote": "Luis Díaz y Lucía Machado ganaron el Open LPA Surf City PRO. La competición se resolvió el 11 de diciembre en La Cícer, según la crónica de FESURF. El 12 se disputó el Tag Team (ganador: Potencia) y el 13 tuvo lugar la jornada de longboard y comunidad. El podio del Open masculino fue Luis Díaz, Conor Donegan y Néstor García; el femenino, Lucía Machado, Melania Suárez y Enara Palacios. Las crónicas federativas del 22 de diciembre confirman el podio de temporada de ambas Ligas PRO, con el ranking final aún provisional: Luis Díaz, Conor Donegan y Néstor García; Julieta Rodríguez-Villamil, Lucía Machado y Melania Suárez.",
+      "reviewed": "2026-12-23",
       "kind": "archive",
       "resultSources": [
         "https://surfing.es/el-mejor-surf-de-espana-por-equipos-deslumbra-en-la-cicer/",
         "https://surfing.es/el-gran-canaria-surf-fest-cierra-2026-con-la-esencia-del-mejor-surf/",
-        "https://surfing.es/surfinges-cap-46-t9/"
+        "https://surfing.es/surfinges-cap-46-t9/",
+        "https://surfing.es/luis-diaz-campeon-liga-pro-surfing-es-2026/",
+        "https://surfing.es/julieta-rodriguez-villamil-campeona-liga-pro-iberdrola-2026/",
+        "https://www.fesurf.es/wp-content/uploads/2026/12/RANKING2026_LIGAPRO_FINAL_PROVISIONAL.pdf"
       ]
     },
     {
@@ -3021,6 +3024,22 @@
       "sport": "surf",
       "kind": "dated",
       "reviewed": "2026-12-22"
+    },
+    {
+      "id": "flywave-downwind-foil-tenerife-2027",
+      "name": "Downwind Foiling Experience · Flywave",
+      "island": "tenerife",
+      "sport": "foil",
+      "category": "Foil / Wingfoil / SUP foil · formación",
+      "start": "2027-03-25",
+      "end": "2027-03-30",
+      "dateLabel": "25–30 marzo 2027 · 4 jornadas del 25 al 29",
+      "place": "Kite Hub · El Médano, Tenerife",
+      "status": "Fecha anunciada · formulario de reserva",
+      "text": "Campus de nivel intermedio y avanzado con Matteo Guazzoni. Se requiere autonomía con wingfoil en viento moderado o fuerte. Cuatro días de entrenamiento entre el 25 y el 29 de marzo, con análisis de vídeo y recorridos downwind de 5–7 km; se admiten wing, parawing o remo. Llegada prevista el 24 y salida el 30. Tarifas anunciadas desde 1.360 € con habitación compartida; habitación privada desde 1.810 €, alquiler de equipo adicional 310 €. No constan plazo ni plazas disponibles. No es competición federada.",
+      "source": "https://www.flywavewatersports.com/downwind-experience-tenerife-canary-islands-25-march-30-march-2027/",
+      "kind": "dated",
+      "reviewed": "2026-12-23"
     }
   ],
   "forecastLocations": [

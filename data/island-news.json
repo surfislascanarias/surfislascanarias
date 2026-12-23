@@ -103,7 +103,7 @@
     "island": "gran-canaria",
     "date": "2026-12-13",
     "title": "Luis Díaz y Julieta Rodríguez-Villamil, campeones de las Ligas PRO 2026",
-    "text": "FESURF publica las clasificaciones finales tras el cierre de La Cícer. Luis Díaz conquista la Liga PRO Surfing.es y Julieta Rodríguez-Villamil la Liga PRO Iberdrola; Lucía Machado y Melania Suárez completan el podio femenino de la temporada.",
+    "text": "FESURF anunció los campeones el 13 de diciembre tras el cierre de La Cícer. Las crónicas del 22 de diciembre mantienen el podio de la temporada: Liga PRO Surfing.es, Luis Díaz (2.590 puntos), Conor Donegan (2.360) y Néstor García (2.285); Liga PRO Iberdrola, Julieta Rodríguez-Villamil (2.610), Lucía Machado (2.415) y Melania Suárez (2.320). Las crónicas enlazan el ranking de cierre, que sigue identificado como provisional. No es una nueva competición.",
     "url": "https://www.fesurf.es/2026/12/13/luis-diaz-y-julieta-rodriguez-villamil-campeones-de-las-ligas-pro-surfing-es-e-iberdrola-2026/",
     "publisher": "FESURF",
     "type": "Resultado",
@@ -112,7 +112,7 @@
       "surf"
     ],
     "eventDateLabel": "Temporada 2026; cierre en La Cícer el 11 diciembre",
-    "reviewed": "2026-12-16",
+    "reviewed": "2026-12-23",
     "verification": "official"
   },
   {
@@ -1579,6 +1579,24 @@
     ],
     "eventDateLabel": "11–18 febrero · 4–11 marzo · 8–15 abril 2027",
     "reviewed": "2026-12-22",
+    "verification": "official"
+  },
+  {
+    "island": "tenerife",
+    "date": null,
+    "title": "Flywave anuncia un campus de downwind foil en El Médano para marzo de 2027",
+    "text": "Flywave Watersports programa un campus de downwind foil en El Médano con el entrenador Matteo Guazzoni. Incluye cuatro jornadas de entrenamiento elegidas entre el 25 y el 29 de marzo, trabajo de pumping, análisis de vídeo y recorridos de 5–7 km con traslados. Está dirigido a participantes intermedios o avanzados que dominan el wingfoil con viento moderado o fuerte; se puede entrenar con wing, parawing o remo. El paquete anunciado parte de 1.360 € con alojamiento compartido; hay formulario de reserva, sin plazo ni disponibilidad publicados. La llegada del programa es el 24 y la salida el 30 de marzo. No es competición.",
+    "url": "https://www.flywavewatersports.com/downwind-experience-tenerife-canary-islands-25-march-30-march-2027/",
+    "publisher": "Flywave Watersports",
+    "type": "Formación e inscripciones",
+    "eventId": "flywave-downwind-foil-tenerife-2027",
+    "sports": [
+      "foil",
+      "wingfoil",
+      "sup"
+    ],
+    "eventDateLabel": "25–30 marzo 2027 · cuatro jornadas entre el 25 y el 29",
+    "reviewed": "2026-12-23",
     "verification": "official"
   }
 ]

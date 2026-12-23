@@ -826,6 +826,11 @@
       "fallback": "editorial/surfkitecamp-fuerteventura-abril-2027.svg",
       "preview": null,
       "own": null
+    },
+    "flywave-downwind-foil-tenerife-2027": {
+      "fallback": "editorial/flywave-downwind-foil-tenerife-2027.svg",
+      "preview": null,
+      "own": null
     }
   },
   "news": {
@@ -1548,6 +1553,11 @@
     },
     "bf8612371bb85c06": {
       "fallback": "editorial/news-bf8612371bb85c06.svg",
+      "preview": null,
+      "own": null
+    },
+    "efc3e64b9eea7764": {
+      "fallback": "editorial/news-efc3e64b9eea7764.svg",
       "preview": null,
       "own": null
     }
