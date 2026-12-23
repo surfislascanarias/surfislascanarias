@@ -95,6 +95,115 @@
       "spots": []
     },
     {
+      "id": "gran-canaria-playa-de-sardina-del-norte",
+      "island": "gran-canaria",
+      "name": "Playa de Sardina del Norte",
+      "kind": "Playa",
+      "description": "Playa de Sardina, en el municipio de Gáldar.",
+      "spots": [],
+      "photo": {
+        "file": "Sardina_del_Norte_2.jpg",
+        "remote": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Sardina_del_Norte_2.jpg/960px-Sardina_del_Norte_2.jpg",
+        "remoteConfirmed": true,
+        "source": "https://commons.wikimedia.org/wiki/File:Sardina_del_Norte_2.jpg",
+        "author": "Wolfgang Sauber",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "width": 960,
+        "height": 720,
+        "place": "Playa de Sardina del Norte",
+        "changes": "Vista previa redimensionada; si se almacena localmente, conversión a WebP."
+      }
+    },
+    {
+      "id": "gran-canaria-playa-de-guigui",
+      "island": "gran-canaria",
+      "name": "Playa de Güigüi",
+      "kind": "Playa",
+      "description": "Playa del litoral de La Aldea de San Nicolás.",
+      "spots": [],
+      "photo": {
+        "file": "Playa_de_Güigüi.jpg",
+        "remote": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/Playa_de_G%C3%BCig%C3%BCi.jpg/960px-Playa_de_G%C3%BCig%C3%BCi.jpg",
+        "remoteConfirmed": true,
+        "source": "https://commons.wikimedia.org/wiki/File:Playa_de_G%C3%BCig%C3%BCi.jpg",
+        "author": "Federica Zane",
+        "license": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "width": 960,
+        "height": 720,
+        "place": "Playa de Güigüi",
+        "changes": "Vista previa redimensionada; si se almacena localmente, conversión a WebP."
+      }
+    },
+    {
+      "id": "gran-canaria-playa-del-ingles",
+      "island": "gran-canaria",
+      "name": "Playa del Inglés",
+      "kind": "Playa",
+      "description": "Vista general del litoral de Playa del Inglés, en Gran Canaria.",
+      "spots": [
+        "playa-del-ingles"
+      ],
+      "photo": {
+        "file": "Playa_del_ingles_gran_canaria.jpg",
+        "remote": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Playa_del_ingles_gran_canaria.jpg/960px-Playa_del_ingles_gran_canaria.jpg",
+        "remoteConfirmed": true,
+        "source": "https://commons.wikimedia.org/wiki/File:Playa_del_ingles_gran_canaria.jpg",
+        "author": "chris.swiss",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "width": 960,
+        "height": 720,
+        "place": "Playa del Inglés",
+        "changes": "Vista previa redimensionada; si se almacena localmente, conversión a WebP."
+      }
+    },
+    {
+      "id": "gran-canaria-playa-de-el-burrero",
+      "island": "gran-canaria",
+      "name": "Playa de El Burrero",
+      "kind": "Playa",
+      "description": "Vista general de la playa de El Burrero, en Ingenio.",
+      "spots": [
+        "el-burrero"
+      ],
+      "photo": {
+        "file": "El_Burrero_-_Visto_desde_la_montaña.jpg",
+        "remote": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/El_Burrero_-_Visto_desde_la_monta%C3%B1a.jpg/960px-El_Burrero_-_Visto_desde_la_monta%C3%B1a.jpg",
+        "remoteConfirmed": true,
+        "source": "https://commons.wikimedia.org/wiki/File:El_Burrero_-_Visto_desde_la_monta%C3%B1a.jpg",
+        "author": "Mololo",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "width": 960,
+        "height": 720,
+        "place": "Playa de El Burrero",
+        "changes": "Vista previa redimensionada; si se almacena localmente, conversión a WebP."
+      }
+    },
+    {
+      "id": "gran-canaria-playa-de-san-agustin-el-burrero",
+      "island": "gran-canaria",
+      "name": "Playa de San Agustín · El Burrero",
+      "kind": "Playa",
+      "description": "Playa del entorno de El Burrero, en Ingenio; distinta de San Agustín en San Bartolomé de Tirajana.",
+      "spots": [],
+      "photo": {
+        "file": "Playa_de_San_Agustín_-_El_Burrero.jpg",
+        "remote": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Playa_de_San_Agust%C3%ADn_-_El_Burrero.jpg/960px-Playa_de_San_Agust%C3%ADn_-_El_Burrero.jpg",
+        "remoteConfirmed": false,
+        "source": "https://commons.wikimedia.org/wiki/File:Playa_de_San_Agust%C3%ADn_-_El_Burrero.jpg",
+        "author": "Mololo",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "width": 960,
+        "height": 720,
+        "place": "Playa de San Agustín · El Burrero",
+        "changes": "Vista previa redimensionada; si se almacena localmente, conversión a WebP."
+      }
+    },
+    {
       "id": "tenerife-el-medano",
       "island": "tenerife",
       "name": "El Médano",
@@ -202,6 +311,71 @@
       "description": "Palmerales y acantilados del norte.",
       "photoKey": "Rambla de Castro",
       "spots": []
+    },
+    {
+      "id": "tenerife-playa-de-la-arena-santiago-del-teide",
+      "island": "tenerife",
+      "name": "Playa de la Arena · Santiago del Teide",
+      "kind": "Playa",
+      "description": "Playa de Puerto de Santiago, en Santiago del Teide.",
+      "spots": [],
+      "photo": {
+        "file": "Puerto_de_Santiago,_Tenerife,_España,_2012-12-16,_DD_01.jpg",
+        "remote": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Puerto_de_Santiago%2C_Tenerife%2C_Espa%C3%B1a%2C_2012-12-16%2C_DD_01.jpg/960px-Puerto_de_Santiago%2C_Tenerife%2C_Espa%C3%B1a%2C_2012-12-16%2C_DD_01.jpg",
+        "remoteConfirmed": true,
+        "source": "https://commons.wikimedia.org/wiki/File:Puerto_de_Santiago%2C_Tenerife%2C_Espa%C3%B1a%2C_2012-12-16%2C_DD_01.jpg",
+        "author": "Diego Delso",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "width": 960,
+        "height": 526,
+        "place": "Playa de la Arena · Santiago del Teide",
+        "changes": "Vista previa redimensionada; si se almacena localmente, conversión a WebP."
+      }
+    },
+    {
+      "id": "tenerife-playa-jardin",
+      "island": "tenerife",
+      "name": "Playa Jardín",
+      "kind": "Playa",
+      "description": "Litoral de Puerto de la Cruz.",
+      "spots": [
+        "playa-jardin"
+      ],
+      "photo": {
+        "file": "PlayaJardín2024.jpg",
+        "remote": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/PlayaJard%C3%ADn2024.jpg/960px-PlayaJard%C3%ADn2024.jpg",
+        "remoteConfirmed": true,
+        "source": "https://commons.wikimedia.org/wiki/File:PlayaJard%C3%ADn2024.jpg",
+        "author": "Clemenspool",
+        "license": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "width": 960,
+        "height": 720,
+        "place": "Playa Jardín",
+        "changes": "Vista previa redimensionada; si se almacena localmente, conversión a WebP."
+      }
+    },
+    {
+      "id": "tenerife-playa-del-poris-de-abona-zona-de-bano",
+      "island": "tenerife",
+      "name": "Playa del Porís de Abona · zona de baño",
+      "kind": "Playa",
+      "description": "Zona de baño de Porís de Abona; no se identifica como la rompiente de Playa Grande.",
+      "spots": [],
+      "photo": {
+        "file": "Playa_de_Porís_de_Abona_-_Zona_de_Baño_(Tenerife).jpg",
+        "remote": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Playa_de_Por%C3%ADs_de_Abona_-_Zona_de_Ba%C3%B1o_%28Tenerife%29.jpg/800px-Playa_de_Por%C3%ADs_de_Abona_-_Zona_de_Ba%C3%B1o_%28Tenerife%29.jpg",
+        "remoteConfirmed": false,
+        "source": "https://commons.wikimedia.org/wiki/File:Playa_de_Por%C3%ADs_de_Abona_-_Zona_de_Ba%C3%B1o_(Tenerife).jpg",
+        "author": "Axel Cotón Gutiérrez",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "width": 800,
+        "height": 480,
+        "place": "Playa del Porís de Abona · zona de baño",
+        "changes": "Vista previa redimensionada; si se almacena localmente, conversión a WebP."
+      }
     },
     {
       "id": "lanzarote-playa-de-famara",
@@ -321,6 +495,188 @@
       "spots": []
     },
     {
+      "id": "lanzarote-playa-de-la-canteria",
+      "island": "lanzarote",
+      "name": "Playa de La Cantería",
+      "kind": "Playa",
+      "description": "Playa próxima a Órzola, en el norte de Lanzarote.",
+      "spots": [
+        "la-canteria"
+      ],
+      "photo": {
+        "file": "Playa_La_Cantería.jpg",
+        "remote": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Playa_La_Canter%C3%ADa.jpg/960px-Playa_La_Canter%C3%ADa.jpg",
+        "remoteConfirmed": true,
+        "source": "https://commons.wikimedia.org/wiki/File:Playa_La_Canter%C3%ADa.jpg",
+        "author": "Jtavleo",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "width": 960,
+        "height": 720,
+        "place": "Playa de La Cantería",
+        "changes": "Vista previa redimensionada; si se almacena localmente, conversión a WebP."
+      }
+    },
+    {
+      "id": "lanzarote-playa-de-los-pocillos",
+      "island": "lanzarote",
+      "name": "Playa de Los Pocillos",
+      "kind": "Playa",
+      "description": "Playa de Puerto del Carmen, en el municipio de Tías.",
+      "spots": [
+        "los-pocillos"
+      ],
+      "photo": {
+        "file": "Playa_Pocillos.jpg",
+        "remote": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Playa_Pocillos.jpg/960px-Playa_Pocillos.jpg",
+        "remoteConfirmed": true,
+        "source": "https://commons.wikimedia.org/wiki/File:Playa_Pocillos.jpg",
+        "author": "Joseywales1961",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "width": 960,
+        "height": 720,
+        "place": "Playa de Los Pocillos",
+        "changes": "Vista previa redimensionada; si se almacena localmente, conversión a WebP."
+      }
+    },
+    {
+      "id": "lanzarote-playa-honda",
+      "island": "lanzarote",
+      "name": "Playa Honda",
+      "kind": "Litoral",
+      "description": "Frente marítimo de Playa Honda, San Bartolomé.",
+      "spots": [
+        "playa-honda"
+      ],
+      "photo": {
+        "file": "Playa_Honda,_the_waterfront.JPG",
+        "remote": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Playa_Honda%2C_the_waterfront.JPG/960px-Playa_Honda%2C_the_waterfront.JPG",
+        "remoteConfirmed": true,
+        "source": "https://commons.wikimedia.org/wiki/File:Playa_Honda%2C_the_waterfront.JPG",
+        "author": "Dguendel",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "width": 960,
+        "height": 619,
+        "place": "Playa Honda",
+        "changes": "Vista previa redimensionada; si se almacena localmente, conversión a WebP."
+      }
+    },
+    {
+      "id": "lanzarote-playa-de-matagorda",
+      "island": "lanzarote",
+      "name": "Playa de Matagorda",
+      "kind": "Playa",
+      "description": "Playa de Matagorda, en Puerto del Carmen, Tías.",
+      "spots": [
+        "matagorda"
+      ],
+      "photo": {
+        "file": "Praia_de_Matagorda_-_Puerto_del_Carmen_-_Tías_-_Lanzarote_-_España.PC14.jpg",
+        "remote": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Praia_de_Matagorda_-_Puerto_del_Carmen_-_T%C3%ADas_-_Lanzarote_-_Espa%C3%B1a.PC14.jpg/800px-Praia_de_Matagorda_-_Puerto_del_Carmen_-_T%C3%ADas_-_Lanzarote_-_Espa%C3%B1a.PC14.jpg",
+        "remoteConfirmed": false,
+        "source": "https://commons.wikimedia.org/wiki/File:Praia_de_Matagorda_-_Puerto_del_Carmen_-_T%C3%ADas_-_Lanzarote_-_Espa%C3%B1a.PC14.jpg",
+        "author": "Luis Miguel Bugallo Sánchez (Lmbuga)",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "width": 800,
+        "height": 533,
+        "place": "Playa de Matagorda",
+        "changes": "Vista previa redimensionada; si se almacena localmente, conversión a WebP."
+      }
+    },
+    {
+      "id": "lanzarote-playa-de-la-concha",
+      "island": "lanzarote",
+      "name": "Playa de La Concha",
+      "kind": "Playa",
+      "description": "Playa del entorno de Playa Honda, continuación del litoral de Guacimeta.",
+      "spots": [],
+      "photo": {
+        "file": "La_Concha_beach.JPG",
+        "remote": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/La_Concha_beach.JPG/960px-La_Concha_beach.JPG",
+        "remoteConfirmed": true,
+        "source": "https://commons.wikimedia.org/wiki/File:La_Concha_beach.JPG",
+        "author": "MoveinBlue",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "width": 960,
+        "height": 720,
+        "place": "Playa de La Concha",
+        "changes": "Vista previa redimensionada; si se almacena localmente, conversión a WebP."
+      }
+    },
+    {
+      "id": "lanzarote-playa-de-los-charcos",
+      "island": "lanzarote",
+      "name": "Playa de Los Charcos",
+      "kind": "Playa",
+      "description": "Vista de la playa de Los Charcos, en Costa Teguise.",
+      "spots": [
+        "los-charcos"
+      ],
+      "photo": {
+        "file": "Teguise_Costa_Teguise_-_Calle_del_Mástil_-_Playa_de_los_Charcos_03_ies.jpg",
+        "remote": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Teguise_Costa_Teguise_-_Calle_del_M%C3%A1stil_-_Playa_de_los_Charcos_03_ies.jpg/960px-Teguise_Costa_Teguise_-_Calle_del_M%C3%A1stil_-_Playa_de_los_Charcos_03_ies.jpg",
+        "remoteConfirmed": true,
+        "source": "https://commons.wikimedia.org/wiki/File:Teguise_Costa_Teguise_-_Calle_del_M%C3%A1stil_-_Playa_de_los_Charcos_03_ies.jpg",
+        "author": "Frank Vincentz",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "width": 960,
+        "height": 640,
+        "place": "Playa de Los Charcos",
+        "changes": "Vista previa redimensionada; si se almacena localmente, conversión a WebP."
+      }
+    },
+    {
+      "id": "lanzarote-playa-de-san-juan-y-caleta-de-famara",
+      "island": "lanzarote",
+      "name": "Playa de San Juan y Caleta de Famara",
+      "kind": "Playa",
+      "description": "Vista panorámica de la Caleta de Famara, la playa de San Juan y Montaña Cavera. La imagen muestra el entorno, no la ola concreta.",
+      "spots": [
+        "san-juan"
+      ],
+      "photo": {
+        "file": "Lanzarote_La_Caleta_de_Famara_R01.jpg",
+        "remote": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Lanzarote_La_Caleta_de_Famara_R01.jpg/960px-Lanzarote_La_Caleta_de_Famara_R01.jpg",
+        "remoteConfirmed": true,
+        "source": "https://commons.wikimedia.org/wiki/File:Lanzarote_La_Caleta_de_Famara_R01.jpg",
+        "author": "Marc Ryckaert (MJJR)",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "width": 960,
+        "height": 600,
+        "place": "Playa de San Juan y Caleta de Famara",
+        "changes": "Vista previa redimensionada; si se almacena localmente, conversión a WebP."
+      }
+    },
+    {
+      "id": "lanzarote-lago-de-la-santa-el-rio",
+      "island": "lanzarote",
+      "name": "Lago de La Santa · El Río",
+      "kind": "Laguna litoral",
+      "description": "Antigua zona de evaporación salinera transformada en laguna litoral para actividades deportivas.",
+      "spots": [
+        "lago-la-santa"
+      ],
+      "photo": {
+        "file": "Tinajo_La_Santa_-_Diseminado_la_Sta_Sport_-_El_Rio_02_ies.jpg",
+        "remote": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Tinajo_La_Santa_-_Diseminado_la_Sta_Sport_-_El_Rio_02_ies.jpg/960px-Tinajo_La_Santa_-_Diseminado_la_Sta_Sport_-_El_Rio_02_ies.jpg",
+        "remoteConfirmed": true,
+        "source": "https://commons.wikimedia.org/wiki/File:Tinajo_La_Santa_-_Diseminado_la_Sta_Sport_-_El_Rio_02_ies.jpg",
+        "author": "Frank Vincentz",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "width": 960,
+        "height": 640,
+        "place": "Lago de La Santa · El Río",
+        "changes": "Vista previa redimensionada; si se almacena localmente, conversión a WebP."
+      }
+    },
+    {
       "id": "fuerteventura-playa-de-cofete",
       "island": "fuerteventura",
       "name": "Playa de Cofete",
@@ -432,6 +788,50 @@
       "spots": []
     },
     {
+      "id": "fuerteventura-playa-de-caleta-de-fuste",
+      "island": "fuerteventura",
+      "name": "Playa de Caleta de Fuste",
+      "kind": "Playa",
+      "description": "Playa de Caleta de Fuste, en el municipio de Antigua.",
+      "spots": [],
+      "photo": {
+        "file": "20141218_-_Castillo_Caleta_de_Fuste_-_Beach_-_Air_Photo_by_sebaso.jpg",
+        "remote": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/20141218_-_Castillo_Caleta_de_Fuste_-_Beach_-_Air_Photo_by_sebaso.jpg/1280px-20141218_-_Castillo_Caleta_de_Fuste_-_Beach_-_Air_Photo_by_sebaso.jpg",
+        "remoteConfirmed": true,
+        "source": "https://commons.wikimedia.org/wiki/File:20141218_-_Castillo_Caleta_de_Fuste_-_Beach_-_Air_Photo_by_sebaso.jpg",
+        "author": "Sebaso",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "width": 1280,
+        "height": 853,
+        "place": "Playa de Caleta de Fuste",
+        "changes": "Vista previa redimensionada; si se almacena localmente, conversión a WebP."
+      }
+    },
+    {
+      "id": "fuerteventura-playa-blanca-puerto-del-rosario",
+      "island": "fuerteventura",
+      "name": "Playa Blanca · Puerto del Rosario",
+      "kind": "Playa",
+      "description": "Playa Blanca, al sur del núcleo urbano de Puerto del Rosario.",
+      "spots": [
+        "playa-blanca-puerto-del-rosario"
+      ],
+      "photo": {
+        "file": "Playa_Blanca_en_Puerto_del_Rosario.jpg",
+        "remote": "https://upload.wikimedia.org/wikipedia/commons/d/db/Playa_Blanca_en_Puerto_del_Rosario.jpg",
+        "remoteConfirmed": true,
+        "source": "https://commons.wikimedia.org/wiki/File:Playa_Blanca_en_Puerto_del_Rosario.jpg",
+        "author": "Oscar Benito Fraile",
+        "license": "Dominio público",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "width": 640,
+        "height": 480,
+        "place": "Playa Blanca · Puerto del Rosario",
+        "changes": "Vista previa redimensionada; si se almacena localmente, conversión a WebP."
+      }
+    },
+    {
       "id": "la-palma-salinas-y-faro-de-fuencaliente",
       "island": "la-palma",
       "name": "Salinas y Faro de Fuencaliente",
@@ -499,6 +899,50 @@
       "spots": []
     },
     {
+      "id": "la-palma-playa-de-bajamar",
+      "island": "la-palma",
+      "name": "Playa de Bajamar",
+      "kind": "Playa",
+      "description": "Playa de Bajamar, en Breña Alta.",
+      "spots": [],
+      "photo": {
+        "file": "La_Palma_Playa_de_Bajamar_R01.jpg",
+        "remote": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/La_Palma_Playa_de_Bajamar_R01.jpg/960px-La_Palma_Playa_de_Bajamar_R01.jpg",
+        "remoteConfirmed": true,
+        "source": "https://commons.wikimedia.org/wiki/File:La_Palma_Playa_de_Bajamar_R01.jpg",
+        "author": "Marc Ryckaert",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "width": 960,
+        "height": 363,
+        "place": "Playa de Bajamar",
+        "changes": "Vista previa redimensionada; si se almacena localmente, conversión a WebP."
+      }
+    },
+    {
+      "id": "la-palma-playa-de-santa-cruz-de-la-palma",
+      "island": "la-palma",
+      "name": "Playa de Santa Cruz de La Palma",
+      "kind": "Playa",
+      "description": "Playa urbana de Santa Cruz de La Palma.",
+      "spots": [
+        "santa-cruz-la-palma"
+      ],
+      "photo": {
+        "file": "Santa_Cruz_de_La_Palma_2017-10_01.jpg",
+        "remote": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Santa_Cruz_de_La_Palma_2017-10_01.jpg/960px-Santa_Cruz_de_La_Palma_2017-10_01.jpg",
+        "remoteConfirmed": true,
+        "source": "https://commons.wikimedia.org/wiki/File:Santa_Cruz_de_La_Palma_2017-10_01.jpg",
+        "author": "Hans-Peter Balfanz",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "width": 960,
+        "height": 469,
+        "place": "Playa de Santa Cruz de La Palma",
+        "changes": "Vista previa redimensionada; si se almacena localmente, conversión a WebP."
+      }
+    },
+    {
       "id": "la-gomera-valle-gran-rey",
       "island": "la-gomera",
       "name": "Valle Gran Rey",
@@ -553,6 +997,50 @@
       "description": "Formaciones basálticas del litoral norte, visibles desde el mar.",
       "photoKey": "Los Órganos",
       "spots": []
+    },
+    {
+      "id": "la-gomera-charco-del-conde",
+      "island": "la-gomera",
+      "name": "Charco del Conde",
+      "kind": "Piscina natural",
+      "description": "Charco del Conde, en Valle Gran Rey. No confundir con Charco de la Condesa.",
+      "spots": [],
+      "photo": {
+        "file": "Natural_swimming_pool_in_Charco_del_Conde_on_La_Gomera,_Spain_(48293734501).jpg",
+        "remote": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Natural_swimming_pool_in_Charco_del_Conde_on_La_Gomera%2C_Spain_%2848293734501%29.jpg/960px-Natural_swimming_pool_in_Charco_del_Conde_on_La_Gomera%2C_Spain_%2848293734501%29.jpg",
+        "remoteConfirmed": true,
+        "source": "https://commons.wikimedia.org/wiki/File:Natural_swimming_pool_in_Charco_del_Conde_on_La_Gomera%2C_Spain_(48293734501).jpg",
+        "author": "dronepicr",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "width": 960,
+        "height": 639,
+        "place": "Charco del Conde",
+        "changes": "Vista previa redimensionada; si se almacena localmente, conversión a WebP."
+      }
+    },
+    {
+      "id": "la-gomera-playa-de-san-sebastian",
+      "island": "la-gomera",
+      "name": "Playa de San Sebastián",
+      "kind": "Playa",
+      "description": "Playa urbana de San Sebastián de La Gomera.",
+      "spots": [
+        "san-sebastian-gomera"
+      ],
+      "photo": {
+        "file": "San_Sebastian_EM1B5794_(32684958331).jpg",
+        "remote": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/San_Sebastian_EM1B5794_%2832684958331%29.jpg/960px-San_Sebastian_EM1B5794_%2832684958331%29.jpg",
+        "remoteConfirmed": true,
+        "source": "https://commons.wikimedia.org/wiki/File:San_Sebastian_EM1B5794_(32684958331).jpg",
+        "author": "Bengt Nyman",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "width": 960,
+        "height": 784,
+        "place": "Playa de San Sebastián",
+        "changes": "Vista previa redimensionada; si se almacena localmente, conversión a WebP."
+      }
     },
     {
       "id": "el-hierro-faro-de-orchilla",
@@ -622,6 +1110,48 @@
       "spots": []
     },
     {
+      "id": "el-hierro-charco-manso",
+      "island": "el-hierro",
+      "name": "Charco Manso",
+      "kind": "Piscina natural",
+      "description": "Piscina natural del litoral de El Hierro.",
+      "spots": [],
+      "photo": {
+        "file": "Charco_Manso,_El_Hierro_3.jpg",
+        "remote": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Charco_Manso%2C_El_Hierro_3.jpg/960px-Charco_Manso%2C_El_Hierro_3.jpg",
+        "remoteConfirmed": true,
+        "source": "https://commons.wikimedia.org/wiki/File:Charco_Manso%2C_El_Hierro_3.jpg",
+        "author": "Tanrod",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "width": 960,
+        "height": 720,
+        "place": "Charco Manso",
+        "changes": "Vista previa redimensionada; si se almacena localmente, conversión a WebP."
+      }
+    },
+    {
+      "id": "el-hierro-playa-de-timijiraque",
+      "island": "el-hierro",
+      "name": "Playa de Timijiraque",
+      "kind": "Playa",
+      "description": "Playa de Timijiraque, cerca del Puerto de la Estaca.",
+      "spots": [],
+      "photo": {
+        "file": "Timijiraque,_Playa_y_túnel,_El_Hierro.jpg",
+        "remote": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Timijiraque%2C_Playa_y_t%C3%BAnel%2C_El_Hierro.jpg/800px-Timijiraque%2C_Playa_y_t%C3%BAnel%2C_El_Hierro.jpg",
+        "remoteConfirmed": false,
+        "source": "https://commons.wikimedia.org/wiki/File:Timijiraque%2C_Playa_y_t%C3%BAnel%2C_El_Hierro.jpg",
+        "author": "Mataparda",
+        "license": "Dominio público",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "width": 800,
+        "height": 443,
+        "place": "Playa de Timijiraque",
+        "changes": "Vista previa redimensionada; si se almacena localmente, conversión a WebP."
+      }
+    },
+    {
       "id": "la-graciosa-caleta-de-sebo",
       "island": "la-graciosa",
       "name": "Caleta de Sebo",
@@ -678,358 +1208,6 @@
       "spots": []
     },
     {
-      "id": "gran-canaria-playa-de-sardina-del-norte",
-      "island": "gran-canaria",
-      "name": "Playa de Sardina del Norte",
-      "kind": "Playa",
-      "description": "Playa de Sardina, en el municipio de Gáldar.",
-      "spots": [],
-      "photo": {
-        "file": "Sardina_del_Norte_2.jpg",
-        "remote": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Sardina_del_Norte_2.jpg/960px-Sardina_del_Norte_2.jpg",
-        "remoteConfirmed": true,
-        "source": "https://commons.wikimedia.org/wiki/File:Sardina_del_Norte_2.jpg",
-        "author": "Wolfgang Sauber",
-        "license": "CC BY-SA 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "width": 960,
-        "height": 720,
-        "place": "Playa de Sardina del Norte",
-        "changes": "Vista previa redimensionada; si se almacena localmente, conversión a WebP."
-      }
-    },
-    {
-      "id": "gran-canaria-playa-de-guigui",
-      "island": "gran-canaria",
-      "name": "Playa de Güigüi",
-      "kind": "Playa",
-      "description": "Playa del litoral de La Aldea de San Nicolás.",
-      "spots": [],
-      "photo": {
-        "file": "Playa_de_Güigüi.jpg",
-        "remote": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/Playa_de_G%C3%BCig%C3%BCi.jpg/960px-Playa_de_G%C3%BCig%C3%BCi.jpg",
-        "remoteConfirmed": true,
-        "source": "https://commons.wikimedia.org/wiki/File:Playa_de_G%C3%BCig%C3%BCi.jpg",
-        "author": "Federica Zane",
-        "license": "CC0 1.0",
-        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "width": 960,
-        "height": 720,
-        "place": "Playa de Güigüi",
-        "changes": "Vista previa redimensionada; si se almacena localmente, conversión a WebP."
-      }
-    },
-    {
-      "id": "tenerife-playa-de-la-arena-santiago-del-teide",
-      "island": "tenerife",
-      "name": "Playa de la Arena · Santiago del Teide",
-      "kind": "Playa",
-      "description": "Playa de Puerto de Santiago, en Santiago del Teide.",
-      "spots": [],
-      "photo": {
-        "file": "Puerto_de_Santiago,_Tenerife,_España,_2012-12-16,_DD_01.jpg",
-        "remote": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Puerto_de_Santiago%2C_Tenerife%2C_Espa%C3%B1a%2C_2012-12-16%2C_DD_01.jpg/960px-Puerto_de_Santiago%2C_Tenerife%2C_Espa%C3%B1a%2C_2012-12-16%2C_DD_01.jpg",
-        "remoteConfirmed": true,
-        "source": "https://commons.wikimedia.org/wiki/File:Puerto_de_Santiago%2C_Tenerife%2C_Espa%C3%B1a%2C_2012-12-16%2C_DD_01.jpg",
-        "author": "Diego Delso",
-        "license": "CC BY-SA 3.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-        "width": 960,
-        "height": 526,
-        "place": "Playa de la Arena · Santiago del Teide",
-        "changes": "Vista previa redimensionada; si se almacena localmente, conversión a WebP."
-      }
-    },
-    {
-      "id": "tenerife-playa-jardin",
-      "island": "tenerife",
-      "name": "Playa Jardín",
-      "kind": "Playa",
-      "description": "Litoral de Puerto de la Cruz.",
-      "spots": [
-        "playa-jardin"
-      ],
-      "photo": {
-        "file": "PlayaJardín2024.jpg",
-        "remote": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/PlayaJard%C3%ADn2024.jpg/960px-PlayaJard%C3%ADn2024.jpg",
-        "remoteConfirmed": true,
-        "source": "https://commons.wikimedia.org/wiki/File:PlayaJard%C3%ADn2024.jpg",
-        "author": "Clemenspool",
-        "license": "CC0 1.0",
-        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "width": 960,
-        "height": 720,
-        "place": "Playa Jardín",
-        "changes": "Vista previa redimensionada; si se almacena localmente, conversión a WebP."
-      }
-    },
-    {
-      "id": "lanzarote-playa-de-la-canteria",
-      "island": "lanzarote",
-      "name": "Playa de La Cantería",
-      "kind": "Playa",
-      "description": "Playa próxima a Órzola, en el norte de Lanzarote.",
-      "spots": [
-        "la-canteria"
-      ],
-      "photo": {
-        "file": "Playa_La_Cantería.jpg",
-        "remote": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Playa_La_Canter%C3%ADa.jpg/960px-Playa_La_Canter%C3%ADa.jpg",
-        "remoteConfirmed": true,
-        "source": "https://commons.wikimedia.org/wiki/File:Playa_La_Canter%C3%ADa.jpg",
-        "author": "Jtavleo",
-        "license": "CC BY-SA 3.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-        "width": 960,
-        "height": 720,
-        "place": "Playa de La Cantería",
-        "changes": "Vista previa redimensionada; si se almacena localmente, conversión a WebP."
-      }
-    },
-    {
-      "id": "lanzarote-playa-de-los-pocillos",
-      "island": "lanzarote",
-      "name": "Playa de Los Pocillos",
-      "kind": "Playa",
-      "description": "Playa de Puerto del Carmen, en el municipio de Tías.",
-      "spots": [
-        "los-pocillos"
-      ],
-      "photo": {
-        "file": "Playa_Pocillos.jpg",
-        "remote": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Playa_Pocillos.jpg/960px-Playa_Pocillos.jpg",
-        "remoteConfirmed": true,
-        "source": "https://commons.wikimedia.org/wiki/File:Playa_Pocillos.jpg",
-        "author": "Joseywales1961",
-        "license": "CC BY-SA 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "width": 960,
-        "height": 720,
-        "place": "Playa de Los Pocillos",
-        "changes": "Vista previa redimensionada; si se almacena localmente, conversión a WebP."
-      }
-    },
-    {
-      "id": "lanzarote-playa-honda",
-      "island": "lanzarote",
-      "name": "Playa Honda",
-      "kind": "Litoral",
-      "description": "Frente marítimo de Playa Honda, San Bartolomé.",
-      "spots": [
-        "playa-honda"
-      ],
-      "photo": {
-        "file": "Playa_Honda,_the_waterfront.JPG",
-        "remote": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Playa_Honda%2C_the_waterfront.JPG/960px-Playa_Honda%2C_the_waterfront.JPG",
-        "remoteConfirmed": true,
-        "source": "https://commons.wikimedia.org/wiki/File:Playa_Honda%2C_the_waterfront.JPG",
-        "author": "Dguendel",
-        "license": "CC BY 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-        "width": 960,
-        "height": 619,
-        "place": "Playa Honda",
-        "changes": "Vista previa redimensionada; si se almacena localmente, conversión a WebP."
-      }
-    },
-    {
-      "id": "lanzarote-playa-de-matagorda",
-      "island": "lanzarote",
-      "name": "Playa de Matagorda",
-      "kind": "Playa",
-      "description": "Playa de Matagorda, en Puerto del Carmen, Tías.",
-      "spots": [
-        "matagorda"
-      ],
-      "photo": {
-        "file": "Praia_de_Matagorda_-_Puerto_del_Carmen_-_Tías_-_Lanzarote_-_España.PC14.jpg",
-        "remote": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Praia_de_Matagorda_-_Puerto_del_Carmen_-_T%C3%ADas_-_Lanzarote_-_Espa%C3%B1a.PC14.jpg/800px-Praia_de_Matagorda_-_Puerto_del_Carmen_-_T%C3%ADas_-_Lanzarote_-_Espa%C3%B1a.PC14.jpg",
-        "remoteConfirmed": false,
-        "source": "https://commons.wikimedia.org/wiki/File:Praia_de_Matagorda_-_Puerto_del_Carmen_-_T%C3%ADas_-_Lanzarote_-_Espa%C3%B1a.PC14.jpg",
-        "author": "Luis Miguel Bugallo Sánchez (Lmbuga)",
-        "license": "CC BY-SA 3.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-        "width": 800,
-        "height": 533,
-        "place": "Playa de Matagorda",
-        "changes": "Vista previa redimensionada; si se almacena localmente, conversión a WebP."
-      }
-    },
-    {
-      "id": "fuerteventura-playa-de-caleta-de-fuste",
-      "island": "fuerteventura",
-      "name": "Playa de Caleta de Fuste",
-      "kind": "Playa",
-      "description": "Playa de Caleta de Fuste, en el municipio de Antigua.",
-      "spots": [],
-      "photo": {
-        "file": "20141218_-_Castillo_Caleta_de_Fuste_-_Beach_-_Air_Photo_by_sebaso.jpg",
-        "remote": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/20141218_-_Castillo_Caleta_de_Fuste_-_Beach_-_Air_Photo_by_sebaso.jpg/1280px-20141218_-_Castillo_Caleta_de_Fuste_-_Beach_-_Air_Photo_by_sebaso.jpg",
-        "remoteConfirmed": true,
-        "source": "https://commons.wikimedia.org/wiki/File:20141218_-_Castillo_Caleta_de_Fuste_-_Beach_-_Air_Photo_by_sebaso.jpg",
-        "author": "Sebaso",
-        "license": "CC BY-SA 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "width": 1280,
-        "height": 853,
-        "place": "Playa de Caleta de Fuste",
-        "changes": "Vista previa redimensionada; si se almacena localmente, conversión a WebP."
-      }
-    },
-    {
-      "id": "fuerteventura-playa-blanca-puerto-del-rosario",
-      "island": "fuerteventura",
-      "name": "Playa Blanca · Puerto del Rosario",
-      "kind": "Playa",
-      "description": "Playa Blanca, al sur del núcleo urbano de Puerto del Rosario.",
-      "spots": [
-        "playa-blanca-puerto-del-rosario"
-      ],
-      "photo": {
-        "file": "Playa_Blanca_en_Puerto_del_Rosario.jpg",
-        "remote": "https://upload.wikimedia.org/wikipedia/commons/d/db/Playa_Blanca_en_Puerto_del_Rosario.jpg",
-        "remoteConfirmed": true,
-        "source": "https://commons.wikimedia.org/wiki/File:Playa_Blanca_en_Puerto_del_Rosario.jpg",
-        "author": "Oscar Benito Fraile",
-        "license": "Dominio público",
-        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
-        "width": 640,
-        "height": 480,
-        "place": "Playa Blanca · Puerto del Rosario",
-        "changes": "Vista previa redimensionada; si se almacena localmente, conversión a WebP."
-      }
-    },
-    {
-      "id": "la-palma-playa-de-bajamar",
-      "island": "la-palma",
-      "name": "Playa de Bajamar",
-      "kind": "Playa",
-      "description": "Playa de Bajamar, en Breña Alta.",
-      "spots": [],
-      "photo": {
-        "file": "La_Palma_Playa_de_Bajamar_R01.jpg",
-        "remote": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/La_Palma_Playa_de_Bajamar_R01.jpg/960px-La_Palma_Playa_de_Bajamar_R01.jpg",
-        "remoteConfirmed": true,
-        "source": "https://commons.wikimedia.org/wiki/File:La_Palma_Playa_de_Bajamar_R01.jpg",
-        "author": "Marc Ryckaert",
-        "license": "CC BY 3.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
-        "width": 960,
-        "height": 363,
-        "place": "Playa de Bajamar",
-        "changes": "Vista previa redimensionada; si se almacena localmente, conversión a WebP."
-      }
-    },
-    {
-      "id": "la-palma-playa-de-santa-cruz-de-la-palma",
-      "island": "la-palma",
-      "name": "Playa de Santa Cruz de La Palma",
-      "kind": "Playa",
-      "description": "Playa urbana de Santa Cruz de La Palma.",
-      "spots": [
-        "santa-cruz-la-palma"
-      ],
-      "photo": {
-        "file": "Santa_Cruz_de_La_Palma_2017-10_01.jpg",
-        "remote": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Santa_Cruz_de_La_Palma_2017-10_01.jpg/960px-Santa_Cruz_de_La_Palma_2017-10_01.jpg",
-        "remoteConfirmed": true,
-        "source": "https://commons.wikimedia.org/wiki/File:Santa_Cruz_de_La_Palma_2017-10_01.jpg",
-        "author": "Hans-Peter Balfanz",
-        "license": "CC BY-SA 3.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-        "width": 960,
-        "height": 469,
-        "place": "Playa de Santa Cruz de La Palma",
-        "changes": "Vista previa redimensionada; si se almacena localmente, conversión a WebP."
-      }
-    },
-    {
-      "id": "la-gomera-charco-del-conde",
-      "island": "la-gomera",
-      "name": "Charco del Conde",
-      "kind": "Piscina natural",
-      "description": "Charco del Conde, en Valle Gran Rey. No confundir con Charco de la Condesa.",
-      "spots": [],
-      "photo": {
-        "file": "Natural_swimming_pool_in_Charco_del_Conde_on_La_Gomera,_Spain_(48293734501).jpg",
-        "remote": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Natural_swimming_pool_in_Charco_del_Conde_on_La_Gomera%2C_Spain_%2848293734501%29.jpg/960px-Natural_swimming_pool_in_Charco_del_Conde_on_La_Gomera%2C_Spain_%2848293734501%29.jpg",
-        "remoteConfirmed": true,
-        "source": "https://commons.wikimedia.org/wiki/File:Natural_swimming_pool_in_Charco_del_Conde_on_La_Gomera%2C_Spain_(48293734501).jpg",
-        "author": "dronepicr",
-        "license": "CC BY 2.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
-        "width": 960,
-        "height": 639,
-        "place": "Charco del Conde",
-        "changes": "Vista previa redimensionada; si se almacena localmente, conversión a WebP."
-      }
-    },
-    {
-      "id": "la-gomera-playa-de-san-sebastian",
-      "island": "la-gomera",
-      "name": "Playa de San Sebastián",
-      "kind": "Playa",
-      "description": "Playa urbana de San Sebastián de La Gomera.",
-      "spots": [
-        "san-sebastian-gomera"
-      ],
-      "photo": {
-        "file": "San_Sebastian_EM1B5794_(32684958331).jpg",
-        "remote": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/San_Sebastian_EM1B5794_%2832684958331%29.jpg/960px-San_Sebastian_EM1B5794_%2832684958331%29.jpg",
-        "remoteConfirmed": true,
-        "source": "https://commons.wikimedia.org/wiki/File:San_Sebastian_EM1B5794_(32684958331).jpg",
-        "author": "Bengt Nyman",
-        "license": "CC BY 2.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
-        "width": 960,
-        "height": 784,
-        "place": "Playa de San Sebastián",
-        "changes": "Vista previa redimensionada; si se almacena localmente, conversión a WebP."
-      }
-    },
-    {
-      "id": "el-hierro-charco-manso",
-      "island": "el-hierro",
-      "name": "Charco Manso",
-      "kind": "Piscina natural",
-      "description": "Piscina natural del litoral de El Hierro.",
-      "spots": [],
-      "photo": {
-        "file": "Charco_Manso,_El_Hierro_3.jpg",
-        "remote": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Charco_Manso%2C_El_Hierro_3.jpg/960px-Charco_Manso%2C_El_Hierro_3.jpg",
-        "remoteConfirmed": true,
-        "source": "https://commons.wikimedia.org/wiki/File:Charco_Manso%2C_El_Hierro_3.jpg",
-        "author": "Tanrod",
-        "license": "CC BY-SA 4.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "width": 960,
-        "height": 720,
-        "place": "Charco Manso",
-        "changes": "Vista previa redimensionada; si se almacena localmente, conversión a WebP."
-      }
-    },
-    {
-      "id": "el-hierro-playa-de-timijiraque",
-      "island": "el-hierro",
-      "name": "Playa de Timijiraque",
-      "kind": "Playa",
-      "description": "Playa de Timijiraque, cerca del Puerto de la Estaca.",
-      "spots": [],
-      "photo": {
-        "file": "Timijiraque,_Playa_y_túnel,_El_Hierro.jpg",
-        "remote": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Timijiraque%2C_Playa_y_t%C3%BAnel%2C_El_Hierro.jpg/800px-Timijiraque%2C_Playa_y_t%C3%BAnel%2C_El_Hierro.jpg",
-        "remoteConfirmed": false,
-        "source": "https://commons.wikimedia.org/wiki/File:Timijiraque%2C_Playa_y_t%C3%BAnel%2C_El_Hierro.jpg",
-        "author": "Mataparda",
-        "license": "Dominio público",
-        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
-        "width": 800,
-        "height": 443,
-        "place": "Playa de Timijiraque",
-        "changes": "Vista previa redimensionada; si se almacena localmente, conversión a WebP."
-      }
-    },
-    {
       "id": "la-graciosa-playa-de-la-cocina",
       "island": "la-graciosa",
       "name": "Playa de La Cocina",
@@ -1047,50 +1225,6 @@
         "width": 960,
         "height": 640,
         "place": "Playa de La Cocina",
-        "changes": "Vista previa redimensionada; si se almacena localmente, conversión a WebP."
-      }
-    },
-    {
-      "id": "gran-canaria-playa-del-ingles",
-      "island": "gran-canaria",
-      "name": "Playa del Inglés",
-      "kind": "Playa",
-      "description": "Vista general del litoral de Playa del Inglés, en Gran Canaria.",
-      "spots": [
-        "playa-del-ingles"
-      ],
-      "photo": {
-        "file": "Playa_del_ingles_gran_canaria.jpg",
-        "remote": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Playa_del_ingles_gran_canaria.jpg/960px-Playa_del_ingles_gran_canaria.jpg",
-        "remoteConfirmed": true,
-        "source": "https://commons.wikimedia.org/wiki/File:Playa_del_ingles_gran_canaria.jpg",
-        "author": "chris.swiss",
-        "license": "CC BY-SA 2.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
-        "width": 960,
-        "height": 720,
-        "place": "Playa del Inglés",
-        "changes": "Vista previa redimensionada; si se almacena localmente, conversión a WebP."
-      }
-    },
-    {
-      "id": "lanzarote-playa-de-la-concha",
-      "island": "lanzarote",
-      "name": "Playa de La Concha",
-      "kind": "Playa",
-      "description": "Playa del entorno de Playa Honda, continuación del litoral de Guacimeta.",
-      "spots": [],
-      "photo": {
-        "file": "La_Concha_beach.JPG",
-        "remote": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/La_Concha_beach.JPG/960px-La_Concha_beach.JPG",
-        "remoteConfirmed": true,
-        "source": "https://commons.wikimedia.org/wiki/File:La_Concha_beach.JPG",
-        "author": "MoveinBlue",
-        "license": "CC BY-SA 3.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-        "width": 960,
-        "height": 720,
-        "place": "Playa de La Concha",
         "changes": "Vista previa redimensionada; si se almacena localmente, conversión a WebP."
       }
     }
