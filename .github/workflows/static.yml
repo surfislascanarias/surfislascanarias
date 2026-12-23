@@ -126,11 +126,15 @@ jobs:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ZONE_ID: ${{ secrets.CLOUDFLARE_ZONE_ID }}
         run: python scripts/cloudflare-purge.py
-      - name: Mobile and desktop PageSpeed audit
+      - name: Independent Lighthouse audit after publication
+        continue-on-error: true
         env:
-          PAGESPEED_API_KEY: ${{ secrets.PAGESPEED_API_KEY }}
+          SIC_PSI_MODE: 'off'
+          SIC_MOBILE_SAMPLES: '3'
+          SIC_DESKTOP_SAMPLES: '1'
         run: python scripts/pagespeed-audit.py
       - uses: actions/upload-artifact@v4
+        if: always()
         with:
           name: pagespeed-report-${{ github.run_id }}-${{ github.run_attempt }}
           path: pagespeed-report.json

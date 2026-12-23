@@ -1,0 +1,35 @@
+name: Daily public-site performance audit
+on:
+  schedule:
+    - cron: '35 6 * * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: daily-performance-audit
+  cancel-in-progress: false
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Independent mobile and desktop runs plus optional Google API
+        env:
+          SIC_PSI_MODE: 'daily'
+          SIC_MOBILE_SAMPLES: '3'
+          SIC_DESKTOP_SAMPLES: '3'
+          PAGESPEED_API_KEY: ${{ secrets.PAGESPEED_API_KEY }}
+        run: python scripts/pagespeed-audit.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: pagespeed-daily-${{ github.run_id }}-${{ github.run_attempt }}
+          path: pagespeed-report.json
+          retention-days: 30

@@ -723,6 +723,407 @@
       "source": "https://fuerteventuraturismo.es/playa/la-pared/",
       "coordinateSource": "https://places.offday.io/es/spain/pajara/playa-del-viejo-rey",
       "reviewed": "2026-12-22"
+    },
+    {
+      "id": "playa-del-ingles",
+      "name": "Playa del Inglés · sector hacia Punta de Maspalomas",
+      "island": "gran-canaria",
+      "sports": [
+        "surf"
+      ],
+      "level": "Intermedio · según condiciones y modalidad",
+      "group": "intermedio",
+      "bottom": "Arena",
+      "lat": 27.74778,
+      "lon": -15.56167,
+      "image": "logo.png",
+      "text": "Turismo de Canarias documenta zonas de surf en el sector que se prolonga hacia Punta de Maspalomas. El punto corresponde a la referencia de playa de AEMET, no a una rompiente exacta. Respeta las áreas de baño y la reserva natural. Coordenadas orientativas; comprueba el estado del mar, las restricciones y la señalización local.",
+      "source": "https://www.holaislascanarias.com/playas/gran-canaria/playa-del-ingles/",
+      "coordinateSource": "https://www.aemet.es/es/eltiempo/prediccion/playas/el-ingles-3501902",
+      "reviewed": "2026-12-23"
+    },
+    {
+      "id": "poris-playa-grande",
+      "name": "Playa Grande · El Porís",
+      "island": "tenerife",
+      "sports": [
+        "surf"
+      ],
+      "level": "Iniciación con escuela · según condiciones",
+      "group": "iniciacion",
+      "bottom": "Arena",
+      "lat": 28.15258,
+      "lon": -16.43171,
+      "image": "logo.png",
+      "text": "Playa de Arico próxima al núcleo de El Porís, distinta de su pequeña playa urbana. Turismo de Canarias documenta la actividad de escuelas de surf en este arenal. Coordenadas orientativas; comprueba el estado del mar, las restricciones y la señalización local.",
+      "source": "https://www.holaislascanarias.com/surf/tenerife/playa-el-poris/",
+      "coordinateSource": "https://mapcarta.com/es/W84024120",
+      "reviewed": "2026-12-23"
+    },
+    {
+      "id": "playa-jardin",
+      "name": "Playa Jardín · Puerto de la Cruz",
+      "island": "tenerife",
+      "sports": [
+        "surf"
+      ],
+      "level": "Intermedio · según condiciones y modalidad",
+      "group": "intermedio",
+      "bottom": "Arena volcánica",
+      "lat": 28.41114,
+      "lon": -16.5631,
+      "image": "logo.png",
+      "text": "El complejo de Playa Jardín cuenta con zonas abiertas al oleaje destinadas al surf. Referencia costera del sector Playa Grande; consulta especialmente los avisos municipales de calidad del agua y posibles cierres. Coordenadas orientativas; comprueba el estado del mar, las restricciones y la señalización local.",
+      "source": "https://www.holaislascanarias.com/playas/tenerife/playa-jardin/",
+      "coordinateSource": "https://nayadeciudadano.sanidad.gob.es/Splayas/ciudadano/ciudadanoVerZonaAction.do?codZona=1559",
+      "reviewed": "2026-12-23"
+    },
+    {
+      "id": "la-canteria",
+      "name": "La Cantería · Órzola",
+      "island": "lanzarote",
+      "sports": [
+        "surf"
+      ],
+      "level": "Avanzado / experto · según condiciones",
+      "group": "experto",
+      "bottom": "Arena y roca",
+      "lat": 29.2235,
+      "lon": -13.46101,
+      "image": "logo.png",
+      "text": "Arenal del norte de Lanzarote reconocido por el surf. Costa expuesta, junto al risco de Famara; no es una recomendación para iniciarse. Coordenadas orientativas; comprueba el estado del mar, las restricciones y la señalización local.",
+      "source": "https://www.holaislascanarias.com/playas/lanzarote/la-canteria/",
+      "coordinateSource": "https://holalanzarote.com/lugar/playa-de-la-canteria-playa-de-atras",
+      "reviewed": "2026-12-23"
+    },
+    {
+      "id": "caleta-caballo",
+      "name": "Izquierda de Caleta de Caballo",
+      "island": "lanzarote",
+      "sports": [
+        "surf",
+        "bodyboard"
+      ],
+      "level": "Intermedio · según condiciones y modalidad",
+      "group": "intermedio",
+      "bottom": "Arrecife volcánico",
+      "lat": 29.11698,
+      "lon": -13.63962,
+      "image": "logo.png",
+      "text": "La guía deportiva de Lanzarote identifica la izquierda de esta localidad de Teguise, donde la ola rompe sobre lava. La referencia cartográfica es la playa, no el pico. Coordenadas orientativas; comprueba el estado del mar, las restricciones y la señalización local.",
+      "source": "https://lanzarotesportsdestination.com/wp-content/uploads/2017/01/SurfSUP_ESFR.pdf#page=16",
+      "coordinateSource": "https://holalanzarote.com/lugar/playa-de-caleta-de-caballo",
+      "reviewed": "2026-12-23"
+    },
+    {
+      "id": "jameos-del-agua",
+      "name": "Jameos del Agua · costa",
+      "island": "lanzarote",
+      "sports": [
+        "windsurf"
+      ],
+      "level": "Avanzado / experto · según condiciones",
+      "group": "experto",
+      "bottom": "Arrecife volcánico",
+      "lat": 29.15575,
+      "lon": -13.42868,
+      "image": "logo.png",
+      "text": "Spot costero documentado para windsurf avanzado, con una izquierda larga y fondo volcánico. Es un entorno protegido; la ficha no implica autorización de acceso. Coordenadas orientativas; comprueba el estado del mar, las restricciones y la señalización local.",
+      "source": "https://www.holaislascanarias.com/windsurf/lanzarote/jameos-del-agua/",
+      "coordinateSource": "https://lanzarotesportsdestination.com/wp-content/uploads/2017/01/WindsurfKitesurf_ESFR.pdf#page=28",
+      "reviewed": "2026-12-23"
+    },
+    {
+      "id": "lago-la-santa",
+      "name": "Lago de La Santa · ría",
+      "island": "lanzarote",
+      "sports": [
+        "windsurf"
+      ],
+      "level": "Iniciación con escuela · según condiciones",
+      "group": "iniciacion",
+      "bottom": "Arena",
+      "lat": 29.114,
+      "lon": -13.65356,
+      "image": "logo.png",
+      "text": "La ría de La Santa es un entorno distinto de las rompientes de El Quemao y La Santa. Turismo de Canarias la identifica como zona de aprendizaje de windsurf. Coordenadas orientativas; comprueba el estado del mar, las restricciones y la señalización local.",
+      "source": "https://www.holaislascanarias.com/windsurf/lanzarote/lago-de-la-santa/",
+      "coordinateSource": "https://holalanzarote.com/en/place/la-santa-beach",
+      "reviewed": "2026-12-23"
+    },
+    {
+      "id": "playa-honda",
+      "name": "Playa Honda",
+      "island": "lanzarote",
+      "sports": [
+        "windsurf"
+      ],
+      "level": "Intermedio · según condiciones y modalidad",
+      "group": "intermedio",
+      "bottom": "Arena",
+      "lat": 28.95097,
+      "lon": -13.58979,
+      "image": "logo.png",
+      "text": "Playa del municipio de San Bartolomé reconocida por turismo regional para windsurf. Comparte litoral con Guacimeta, pero corresponde a otra playa; atención a la zonificación de baño. Coordenadas orientativas; comprueba el estado del mar, las restricciones y la señalización local.",
+      "source": "https://www.holaislascanarias.com/playas/lanzarote/playa-honda/",
+      "coordinateSource": "https://nayadeciudadano.sanidad.gob.es/Splayas/ciudadano/ciudadanoVerZonaAction.do?codZona=2089",
+      "reviewed": "2026-12-23"
+    },
+    {
+      "id": "los-charcos",
+      "name": "Playa de Los Charcos · Costa Teguise",
+      "island": "lanzarote",
+      "sports": [
+        "windsurf"
+      ],
+      "level": "Avanzado / experto · según condiciones",
+      "group": "experto",
+      "bottom": "Roca y arena",
+      "lat": 29.00153,
+      "lon": -13.48232,
+      "image": "logo.png",
+      "text": "La guía de Lanzarote Sports Destination distingue Los Charcos de Las Cucharas, con una rompiente en el exterior de la bahía. Se requiere experiencia y respetar los usos de la playa. Coordenadas orientativas; comprueba el estado del mar, las restricciones y la señalización local.",
+      "source": "https://lanzarotesportsdestination.com/wp-content/uploads/2017/01/WindsurfKitesurf_ESFR.pdf#page=10",
+      "coordinateSource": "https://nayadeciudadano.sanidad.gob.es/Splayas/ciudadano/ciudadanoVerZonaAction.do?codZona=1497",
+      "reviewed": "2026-12-23"
+    },
+    {
+      "id": "guacimeta",
+      "name": "Playa de Guacimeta",
+      "island": "lanzarote",
+      "sports": [
+        "windsurf",
+        "kitesurf"
+      ],
+      "level": "Intermedio · según condiciones y modalidad",
+      "group": "intermedio",
+      "bottom": "Arena",
+      "lat": 28.94833,
+      "lon": -13.59732,
+      "image": "logo.png",
+      "text": "Zona costera próxima al aeropuerto incluida en la guía deportiva de viento de Lanzarote. Verifica las limitaciones aeronáuticas y municipales antes de practicar, especialmente kitesurf. Coordenadas orientativas; comprueba el estado del mar, las restricciones y la señalización local.",
+      "source": "https://lanzarotesportsdestination.com/wp-content/uploads/2017/01/WindsurfKitesurf_ESFR.pdf#page=12",
+      "coordinateSource": "https://nayadeciudadano.sanidad.gob.es/Splayas/ciudadano/ciudadanoVerZonaAction.do?codZona=1482",
+      "reviewed": "2026-12-23"
+    },
+    {
+      "id": "matagorda",
+      "name": "Playa de Matagorda",
+      "island": "lanzarote",
+      "sports": [
+        "windsurf"
+      ],
+      "level": "Intermedio · según condiciones y modalidad",
+      "group": "intermedio",
+      "bottom": "Arena",
+      "lat": 28.93166,
+      "lon": -13.61927,
+      "image": "logo.png",
+      "text": "La guía deportiva insular identifica Matagorda, en Tías, como alternativa de navegación de windsurf. No confundir con Guacimeta ni con Los Pocillos. Coordenadas orientativas; comprueba el estado del mar, las restricciones y la señalización local.",
+      "source": "https://lanzarotesportsdestination.com/wp-content/uploads/2017/01/WindsurfKitesurf_ESFR.pdf#page=14",
+      "coordinateSource": "https://nayadeciudadano.sanidad.gob.es/Splayas/ciudadano/ciudadanoVerZonaAction.do?codZona=1513",
+      "reviewed": "2026-12-23"
+    },
+    {
+      "id": "los-pocillos",
+      "name": "Playa de Los Pocillos",
+      "island": "lanzarote",
+      "sports": [
+        "windsurf"
+      ],
+      "level": "Intermedio · según condiciones y modalidad",
+      "group": "intermedio",
+      "bottom": "Arena",
+      "lat": 28.92818,
+      "lon": -13.63016,
+      "image": "logo.png",
+      "text": "La guía deportiva insular incluye este amplio arenal de Tías entre sus spots de windsurf. Respeta la separación respecto a bañistas y las zonas de navegación. Coordenadas orientativas; comprueba el estado del mar, las restricciones y la señalización local.",
+      "source": "https://lanzarotesportsdestination.com/wp-content/uploads/2017/01/WindsurfKitesurf_ESFR.pdf#page=15",
+      "coordinateSource": "https://nayadeciudadano.sanidad.gob.es/Splayas/ciudadano/ciudadanoVerZonaAction.do?codZona=1511",
+      "reviewed": "2026-12-23"
+    },
+    {
+      "id": "la-garita",
+      "name": "Playa de La Garita · Arrieta",
+      "island": "lanzarote",
+      "sports": [
+        "surf",
+        "bodyboard"
+      ],
+      "level": "Iniciación con escuela · según condiciones",
+      "group": "iniciacion",
+      "bottom": "Arena y callaos",
+      "lat": 29.1175,
+      "lon": -13.465,
+      "image": "logo.png",
+      "text": "La Federación Canaria de Surfing documenta el circuito junior de surf y bodyboard celebrado en La Garita en 2026. La actividad formativa requiere condiciones adecuadas y supervisión. Coordenadas orientativas; comprueba el estado del mar, las restricciones y la señalización local.",
+      "source": "https://fcsurf.es/noticias/campeonatos/circuito-canario-promesas-de-surf-y-bodyboard-vuelve-el-campeonato-de-la-garita-haria-lanzarote/",
+      "coordinateSource": "https://www.aemet.es/es/eltiempo/prediccion/playas/la-garita-3501017",
+      "reviewed": "2026-12-23"
+    },
+    {
+      "id": "esquinzo-norte",
+      "name": "Playa de Esquinzo · La Oliva",
+      "island": "fuerteventura",
+      "sports": [
+        "surf"
+      ],
+      "level": "Intermedio · según condiciones y modalidad",
+      "group": "intermedio",
+      "bottom": "Arena y arrecife",
+      "lat": 28.63567,
+      "lon": -14.02578,
+      "image": "logo.png",
+      "text": "Arenal aislado de la costa occidental de La Oliva, al sur de El Cotillo, identificado por Turismo de Fuerteventura como referente de surf. No confundir con Esquinzo-Butihondo en Pájara. Coordenadas orientativas; comprueba el estado del mar, las restricciones y la señalización local.",
+      "source": "https://mapas.fuerteventuraturismo.es/es/recursos/resource/r/esquinzo",
+      "coordinateSource": "https://www.fuerteventuraplayas.com/es/spot/esquinzo-surf-spot/",
+      "reviewed": "2026-12-23"
+    },
+    {
+      "id": "santa-cruz-la-palma",
+      "name": "Playa de Santa Cruz de La Palma",
+      "island": "la-palma",
+      "sports": [
+        "windsurf",
+        "kitesurf",
+        "wingfoil"
+      ],
+      "level": "Intermedio · según condiciones y modalidad",
+      "group": "intermedio",
+      "bottom": "Arena volcánica",
+      "lat": 28.68478,
+      "lon": -17.76137,
+      "image": "logo.png",
+      "text": "Turismo de La Palma reconoce la práctica habitual de windsurf, kitesurf y wingfoil en la playa urbana de la capital. Confirma los horarios y zonas de uso deportivo y respeta a los bañistas. Coordenadas orientativas; comprueba el estado del mar, las restricciones y la señalización local.",
+      "source": "https://visitlapalma.es/playas/la-palma/playa-santa-cruz-de-la-palma/",
+      "coordinateSource": "https://nayadeciudadano.sanidad.gob.es/Splayas/ciudadano/ciudadanoVerZonaAction.do?codZona=2128",
+      "reviewed": "2026-12-23"
+    },
+    {
+      "id": "tazacorte",
+      "name": "Playa del Puerto de Tazacorte",
+      "island": "la-palma",
+      "sports": [
+        "sup"
+      ],
+      "level": "Intermedio · según condiciones y modalidad",
+      "group": "intermedio",
+      "bottom": "Arena volcánica",
+      "lat": 28.6475,
+      "lon": -17.94472,
+      "image": "logo.png",
+      "text": "El portal turístico municipal documenta el paddle surf en este arenal de la costa oeste de La Palma. El punto corresponde a la playa; no a la dársena portuaria. Coordenadas orientativas; comprueba el estado del mar, las restricciones y la señalización local.",
+      "source": "https://turismotazacorte.es/lugares/playa-del-puerto-de-tazacorte/",
+      "coordinateSource": "https://www.aemet.es/es/eltiempo/prediccion/playas/puerto-de-tazacorte-3804502",
+      "reviewed": "2026-12-23"
+    },
+    {
+      "id": "playa-santiago",
+      "name": "Playa Santiago · costa",
+      "island": "la-gomera",
+      "sports": [
+        "sup"
+      ],
+      "level": "Intermedio · según condiciones y modalidad",
+      "group": "intermedio",
+      "bottom": "Callaos y arena",
+      "lat": 28.02789,
+      "lon": -17.19768,
+      "image": "logo.png",
+      "text": "Un operador náutico de Playa Santiago documenta la práctica de paddle surf desde su base local. El punto es la referencia costera de la playa, no una rampa ni una autorización de navegación por el puerto. Coordenadas orientativas; comprueba el estado del mar, las restricciones y la señalización local.",
+      "source": "https://www.gomerarentaboat.com/paddle-surf/",
+      "coordinateSource": "https://nayadeciudadano.sanidad.gob.es/Splayas/ciudadano/ciudadanoVerZonaAction.do?codZona=1530",
+      "reviewed": "2026-12-23"
+    },
+    {
+      "id": "san-sebastian-gomera",
+      "name": "San Sebastián de La Gomera · costa urbana",
+      "island": "la-gomera",
+      "sports": [
+        "sup"
+      ],
+      "level": "Intermedio · según condiciones y modalidad",
+      "group": "intermedio",
+      "bottom": "Arena y callaos",
+      "lat": 28.08833,
+      "lon": -17.11227,
+      "image": "logo.png",
+      "text": "Turismo de La Gomera identifica San Sebastián como zona de paddle surf. Esta ficha señala la costa urbana general; confirma con los operadores locales el punto habilitado de salida, sin entrar en el tráfico portuario. Coordenadas orientativas; comprueba el estado del mar, las restricciones y la señalización local.",
+      "source": "https://lagomera.travel/experiencias/en-la-gomera-nos-divertimos-todos/",
+      "coordinateSource": "https://nayadeciudadano.sanidad.gob.es/Splayas/ciudadano/ciudadanoVerZonaAction.do?codZona=1561",
+      "reviewed": "2026-12-23"
+    },
+    {
+      "id": "charco-condesa",
+      "name": "Charco de la Condesa · Valle Gran Rey",
+      "island": "la-gomera",
+      "sports": [
+        "surf"
+      ],
+      "level": "Avanzado / experto · según condiciones",
+      "group": "experto",
+      "bottom": "Costa volcánica",
+      "lat": 28.08418,
+      "lon": -17.33663,
+      "image": "logo.png",
+      "text": "El portal oficial de turismo de España documenta el surf junto al Charco de la Condesa. La referencia cartográfica es un punto marino de la zona cercana, no la rompiente exacta; comprueba las normas de los espacios protegidos. Coordenadas orientativas; comprueba el estado del mar, las restricciones y la señalización local.",
+      "source": "https://www.spain.info/es/destino/valle-gran-rey/",
+      "coordinateSource": "https://www.miteco.gob.es/content/dam/miteco/images/es/proyecto_boyas-carteleria_valle_gran_rey-gomera_tcm30-531311.pdf#page=19",
+      "reviewed": "2026-12-23"
+    },
+    {
+      "id": "la-restinga",
+      "name": "Playa de La Restinga",
+      "island": "el-hierro",
+      "sports": [
+        "sup"
+      ],
+      "level": "Intermedio · según condiciones y modalidad",
+      "group": "intermedio",
+      "bottom": "Arena y roca",
+      "lat": 27.64077,
+      "lon": -17.98053,
+      "image": "logo.png",
+      "text": "Turismo de El Hierro documenta el paddle surf en la playa del pueblo pesquero. La Reserva Marina y las operaciones del puerto requieren respetar la zonificación y las restricciones. Coordenadas orientativas; comprueba el estado del mar, las restricciones y la señalización local.",
+      "source": "https://elhierro.travel/en/beaches/el-hierro/la-restinga/",
+      "coordinateSource": "https://nayadeciudadano.sanidad.gob.es/Splayas/ciudadano/ciudadanoVerZonaAction.do?codZona=1917",
+      "reviewed": "2026-12-23"
+    },
+    {
+      "id": "tamaduste",
+      "name": "El Tamaduste",
+      "island": "el-hierro",
+      "sports": [
+        "sup"
+      ],
+      "level": "Intermedio · según condiciones y modalidad",
+      "group": "intermedio",
+      "bottom": "Roca volcánica",
+      "lat": 27.82433,
+      "lon": -17.89522,
+      "image": "logo.png",
+      "text": "Turismo de El Hierro identifica el paddle surf entre las actividades de la piscina natural. No se debe practicar cuando interfiera con el baño o el acceso esté restringido. Coordenadas orientativas; comprueba el estado del mar, las restricciones y la señalización local.",
+      "source": "https://elhierro.travel/piscinas-naturales/el-hierro/tamaduste/",
+      "coordinateSource": "https://nayadeciudadano.sanidad.gob.es/Splayas/ciudadano/ciudadanoVerZonaAction.do?codZona=1570",
+      "reviewed": "2026-12-23"
+    },
+    {
+      "id": "caleta-de-sebo",
+      "name": "Caleta de Sebo · Travesía El Río",
+      "island": "la-graciosa",
+      "sports": [
+        "aguas-abiertas"
+      ],
+      "level": "Avanzado / experto · según condiciones",
+      "group": "experto",
+      "bottom": "Canal marino",
+      "lat": 29.22833,
+      "lon": -13.503,
+      "image": "logo.png",
+      "text": "El Cabildo de Lanzarote organiza una travesía de aguas abiertas entre Bajo El Risco y Caleta de Sebo. La referencia cartográfica es el puerto, no el punto de llegada. La ficha identifica exclusivamente la sede de una competición organizada, no una zona de baño libre: no realizar la travesía por cuenta propia ni nadar en la dársena. Coordenadas orientativas; comprueba el estado del mar, las restricciones y la señalización local.",
+      "source": "https://lanzarotedeportes.com/tnelrio/",
+      "coordinateSource": "https://www.navily.com/es/port/caleta-del-sebo/1745",
+      "reviewed": "2026-12-23"
     }
   ],
   "events": [
@@ -3076,22 +3477,6 @@
       "kind": "coast"
     },
     {
-      "id": "la-canteria",
-      "name": "La Cantería · Órzola",
-      "island": "lanzarote",
-      "lat": 29.227,
-      "lon": -13.456,
-      "kind": "coast"
-    },
-    {
-      "id": "caleta-caballo",
-      "name": "Caleta de Caballo",
-      "island": "lanzarote",
-      "lat": 29.122,
-      "lon": -13.631,
-      "kind": "coast"
-    },
-    {
       "id": "playa-blanca",
       "name": "Playa Blanca",
       "island": "lanzarote",
@@ -3100,27 +3485,11 @@
       "kind": "coast"
     },
     {
-      "id": "esquinzo-norte",
-      "name": "Esquinzo · La Oliva",
-      "island": "fuerteventura",
-      "lat": 28.632,
-      "lon": -14.025,
-      "kind": "coast"
-    },
-    {
       "id": "cofete",
       "name": "Cofete",
       "island": "fuerteventura",
       "lat": 28.104,
       "lon": -14.389,
-      "kind": "coast"
-    },
-    {
-      "id": "tazacorte",
-      "name": "Puerto de Tazacorte",
-      "island": "la-palma",
-      "lat": 28.652,
-      "lon": -17.946,
       "kind": "coast"
     },
     {
@@ -3148,43 +3517,11 @@
       "kind": "coast"
     },
     {
-      "id": "playa-santiago",
-      "name": "Playa Santiago",
-      "island": "la-gomera",
-      "lat": 28.028,
-      "lon": -17.197,
-      "kind": "coast"
-    },
-    {
-      "id": "san-sebastian-gomera",
-      "name": "San Sebastián · costa",
-      "island": "la-gomera",
-      "lat": 28.088,
-      "lon": -17.108,
-      "kind": "coast"
-    },
-    {
       "id": "hermigua",
       "name": "Hermigua · costa",
       "island": "la-gomera",
       "lat": 28.183,
       "lon": -17.18,
-      "kind": "coast"
-    },
-    {
-      "id": "la-restinga",
-      "name": "La Restinga",
-      "island": "el-hierro",
-      "lat": 27.641,
-      "lon": -17.982,
-      "kind": "coast"
-    },
-    {
-      "id": "tamaduste",
-      "name": "Tamaduste",
-      "island": "el-hierro",
-      "lat": 27.821,
-      "lon": -17.89,
       "kind": "coast"
     },
     {
@@ -3225,14 +3562,6 @@
       "island": "la-graciosa",
       "lat": 29.216,
       "lon": -13.543,
-      "kind": "coast"
-    },
-    {
-      "id": "caleta-de-sebo",
-      "name": "Caleta de Sebo",
-      "island": "la-graciosa",
-      "lat": 29.232,
-      "lon": -13.501,
       "kind": "coast"
     }
   ]
