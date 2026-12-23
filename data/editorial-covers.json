@@ -936,6 +936,11 @@
       "fallback": "editorial/cancanaria-adventure-week-surf-2027.svg",
       "preview": null,
       "own": null
+    },
+    "graciowsa-2027": {
+      "fallback": "editorial/graciowsa-2027.svg",
+      "preview": null,
+      "own": null
     }
   },
   "news": {
@@ -1733,6 +1738,11 @@
     },
     "886aa069ac998a90": {
       "fallback": "editorial/news-886aa069ac998a90.svg",
+      "preview": null,
+      "own": null
+    },
+    "d6597b4d5d0c9b46": {
+      "fallback": "editorial/news-d6597b4d5d0c9b46.svg",
       "preview": null,
       "own": null
     }

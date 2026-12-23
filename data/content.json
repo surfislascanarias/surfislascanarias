@@ -3777,6 +3777,22 @@
       "source": "https://www.tickettailor.com/events/cancanaria/2231176",
       "kind": "dated",
       "reviewed": "2026-12-23"
+    },
+    {
+      "id": "graciowsa-2027",
+      "name": "GraciOWSa 2027",
+      "island": "la-graciosa",
+      "sport": "aguas-abiertas",
+      "category": "Encuentro no competitivo de aguas abiertas",
+      "start": "2027-04-02",
+      "end": "2027-04-04",
+      "dateLabel": "2–4 abril 2027 · rutas el 3 y 4",
+      "place": "Puerto de Caleta de Sebo · La Graciosa",
+      "status": "Inscripciones abiertas · plazo discrepante",
+      "text": "Encuentro recreativo organizado por Swim Wanderer, con rutas de nado el sábado 3 y el domingo 4: hasta 6 km o alternativa de unos 2,5 km. Los recorridos dependen de las condiciones. La normativa exige poder nadar 2 km y llevar boya de seguridad. Inscripciones desde el 30 de octubre de 2026; RockTheSport indica cierre el 29 de marzo de 2027 a las 23:59, mientras la web y normativa indican el 30 de marzo (plazo final pendiente de aclarar). Reserva: https://web.rockthesport.com/es/event/graciowsa-2027. Normativa: https://rtsfiles.blob.core.windows.net/documentos/ac1c60af-9473-4f4b-bc6e-218217b99237.pdf.",
+      "source": "https://graciowsa.swimwanderer.com/",
+      "kind": "dated",
+      "reviewed": "2026-12-23"
     }
   ],
   "forecastLocations": [
