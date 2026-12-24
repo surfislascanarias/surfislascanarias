@@ -1,0 +1,58 @@
+name: Instagram - Comprobar conexión
+on:
+  workflow_dispatch:
+permissions: {}
+jobs:
+  comprobar:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Verificar cuenta sin publicar
+        env:
+          INSTAGRAM_ACCESS_TOKEN: ${{ secrets.INSTAGRAM_ACCESS_TOKEN }}
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import http.client
+          import json
+          import os
+          import sys
+
+          token = os.environ.get("INSTAGRAM_ACCESS_TOKEN", "").strip()
+          if not token:
+              sys.exit("Falta el secreto INSTAGRAM_ACCESS_TOKEN.")
+          account_id = "17841409666062668"
+          expected = "surfislascanarias"
+
+          def get(path):
+              conn = http.client.HTTPSConnection("graph.facebook.com", timeout=25)
+              try:
+                  conn.request("GET", "/v26.0/" + path,
+                               headers={"Authorization": "Bearer " + token,
+                                        "Accept": "application/json"})
+                  response = conn.getresponse()
+                  status = response.status
+                  body = json.loads(response.read(1048576))
+              except (OSError, ValueError, http.client.HTTPException):
+                  sys.exit("No se pudo completar la consulta segura a Meta.")
+              finally:
+                  conn.close()
+              if status != 200 or not isinstance(body, dict) or "error" in body:
+                  error = body.get("error", {}) if isinstance(body, dict) else {}
+                  code = error.get("code") if isinstance(error, dict) else None
+                  if type(code) is int:
+                      sys.exit(f"Meta rechazó la consulta: HTTP {status}, código {code}.")
+                  sys.exit(f"Meta rechazó la consulta: HTTP {status}.")
+              return body
+
+          profile = get(account_id + "?fields=id,username")
+          if (str(profile.get("id")) != account_id
+              or profile.get("username") != expected):
+              sys.exit("La identidad recibida no coincide con la cuenta esperada.")
+          print("Cuenta verificada: @surfislascanarias.")
+          limit = get(account_id + "/content_publishing_limit?fields=quota_usage,config")
+          if not isinstance(limit.get("data"), list) or not limit["data"]:
+              sys.exit("Cuenta verificada, pero no se pudo comprobar la cuota de publicación.")
+          print("Consulta de cuota de publicación correcta. No se ha compartido contenido.")
+          PY
