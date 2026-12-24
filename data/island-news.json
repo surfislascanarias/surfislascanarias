@@ -1920,5 +1920,21 @@
     "eventDateLabel": "31 diciembre 2026 · 10:00",
     "reviewed": "2026-12-23",
     "verification": "official"
+  },
+  {
+    "island": "gran-canaria",
+    "date": null,
+    "title": "SUP Fit Yoga amplía su calendario 2027 con cuatro retiros en Arguineguín",
+    "text": "La página oficial incorpora al calendario 2027 cuatro tandas de cinco días en español, del 12 al 16 de julio, del 9 al 13 de agosto, del 13 al 17 de septiembre y del 11 al 15 de octubre. Incluyen sesiones de paddle surf y SUP yoga, en grupos de hasta seis participantes. La disponibilidad debe consultarse con la organización; enero y febrero siguen sin año explícito en el apartado correspondiente de la fuente.",
+    "url": "https://supfityoga.com/retiro-paddle-surf-yoga/",
+    "publisher": "SUP Fit Yoga",
+    "type": "Clínica / formación",
+    "sports": [
+      "sup"
+    ],
+    "eventDateLabel": "12–16 julio, 9–13 agosto, 13–17 septiembre y 11–15 octubre 2027",
+    "reviewed": "2026-12-24",
+    "verification": "official",
+    "eventId": "sup-fit-yoga-arguineguin-julio-2027"
   }
 ]

@@ -961,6 +961,26 @@
       "fallback": "editorial/swimsilvestre-bajamar-2026.svg",
       "preview": null,
       "own": null
+    },
+    "sup-fit-yoga-arguineguin-julio-2027": {
+      "fallback": "editorial/sup-fit-yoga-arguineguin-julio-2027.svg",
+      "preview": null,
+      "own": null
+    },
+    "sup-fit-yoga-arguineguin-agosto-2027": {
+      "fallback": "editorial/sup-fit-yoga-arguineguin-agosto-2027.svg",
+      "preview": null,
+      "own": null
+    },
+    "sup-fit-yoga-arguineguin-septiembre-2027": {
+      "fallback": "editorial/sup-fit-yoga-arguineguin-septiembre-2027.svg",
+      "preview": null,
+      "own": null
+    },
+    "sup-fit-yoga-arguineguin-octubre-2027": {
+      "fallback": "editorial/sup-fit-yoga-arguineguin-octubre-2027.svg",
+      "preview": null,
+      "own": null
     }
   },
   "news": {
@@ -1788,6 +1808,11 @@
     },
     "85f7b6c17c6c0c65": {
       "fallback": "editorial/news-85f7b6c17c6c0c65.svg",
+      "preview": null,
+      "own": null
+    },
+    "5f6d07a568d706af": {
+      "fallback": "editorial/news-5f6d07a568d706af.svg",
       "preview": null,
       "own": null
     }
