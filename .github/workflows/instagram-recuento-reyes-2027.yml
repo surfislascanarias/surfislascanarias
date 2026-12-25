@@ -1,0 +1,225 @@
+name: Instagram - Recuento Sorteo de Reyes
+on:
+  workflow_dispatch:
+    inputs:
+      modo:
+        description: 'Prueba de lectura sin publicar o recuento provisional del carrusel oficial'
+        type: choice
+        options: [prueba, recuento]
+        default: prueba
+        required: true
+  schedule:
+    - cron: '17,47 * 25-31 12 *'
+    - cron: '17,47 * 1-6 1 *'
+permissions: {}
+concurrency:
+  group: instagram-recuento-reyes-2027
+  cancel-in-progress: false
+jobs:
+  recuento:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Contar sin publicar ni guardar datos personales
+        env:
+          INSTAGRAM_ACCESS_TOKEN: ${{ secrets.INSTAGRAM_ACCESS_TOKEN }}
+          MODO: ${{ inputs.modo || 'recuento' }}
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import os, re, json, http.client, sys
+          from datetime import datetime, timezone
+          from urllib.parse import urlencode
+          
+          ACCOUNT = "17841409666062668"
+          OWNER = "surfislascanarias"
+          COLLAB = "salai_333"
+          MARKER = "#SorteoReyesSIC2027"
+          START = datetime(2026, 12, 25, tzinfo=timezone.utc)
+          END = datetime(2027, 1, 6, tzinfo=timezone.utc)  # 5 de enero, 23:59:59 Canarias
+          STOP = datetime(2027, 1, 7, tzinfo=timezone.utc)
+          TOKEN = os.environ.get("INSTAGRAM_ACCESS_TOKEN", "").strip()
+          MENTION = re.compile(r"(?<![\w@])@([a-zA-Z0-9._]{1,30})(?![a-zA-Z0-9._])")
+          
+          def fail(message):
+              sys.exit(message)
+          
+          def api(path, params):
+              conn = http.client.HTTPSConnection("graph.facebook.com", timeout=30)
+              try:
+                  conn.request("GET", "/v26.0/" + path + "?" + urlencode(params),
+                               headers={"Authorization": "Bearer " + TOKEN, "Accept": "application/json"})
+                  res = conn.getresponse()
+                  status = res.status
+                  body = json.loads(res.read(8000000))
+              except (OSError, ValueError, http.client.HTTPException):
+                  fail("No se pudo completar una consulta a Meta. No se muestra un recuento parcial.")
+              finally:
+                  conn.close()
+              if status != 200 or not isinstance(body, dict) or "error" in body:
+                  err = body.get("error", {}) if isinstance(body, dict) else {}
+                  n = err.get("code") if isinstance(err, dict) else None
+                  fail(f"Meta rechazó la consulta: HTTP {status}, código {n if type(n) is int else 'desconocido'}. Verificar permisos de comentarios.")
+              return body
+          
+          def pages(path, fields):
+              seen_pages = set()
+              after = None
+              for _ in range(1000):
+                  params = {"fields": fields, "limit": 100}
+                  if after:
+                      params["after"] = after
+                  data = api(path, params)
+                  if not isinstance(data.get("data"), list):
+                      fail("Meta no devolvió una lista completa.")
+                  yield from data["data"]
+                  paging = data.get("paging") or {}
+                  if not paging.get("next"):
+                      return
+                  after = (paging.get("cursors") or {}).get("after")
+                  if not isinstance(after, str) or not after or after in seen_pages:
+                      fail("Paginación incompleta. No se muestra una cifra parcial.")
+                  seen_pages.add(after)
+              fail("Límite de seguridad de paginación alcanzado. No se muestra una cifra parcial.")
+          
+          def date(value):
+              try:
+                  d = datetime.fromisoformat(value.replace("Z", "+00:00"))
+                  return d.astimezone(timezone.utc) if d.tzinfo else None
+              except (AttributeError, TypeError, ValueError):
+                  return None
+          
+          def count(comments, opened):
+              totals = dict(total=0, in_time=0, repeated=0, rejected=0, outside=0, unavailable=0, provisional=0, unique=0)
+              seen_ids, pairs, people = set(), set(), set()
+              entries = []
+              for c in comments:
+                  if not isinstance(c, dict) or not c.get("id"):
+                      fail("Comentario sin identificador; recuento incompleto.")
+                  cid = str(c["id"])
+                  if cid in seen_ids:
+                      continue
+                  seen_ids.add(cid)
+                  if c.get("parent_id"):
+                      continue
+                  totals["total"] += 1
+                  when = date(c.get("timestamp"))
+                  if when is None:
+                      totals["unavailable"] += 1
+                      continue
+                  if not opened <= when < END:
+                      totals["outside"] += 1
+                      continue
+                  totals["in_time"] += 1
+                  author = c.get("from") or {}
+                  username = str(author.get("username") or "").lower()
+                  uid = str(author.get("id") or username)
+                  if not username or not uid:
+                      totals["unavailable"] += 1
+                      continue
+                  content = c.get("text") or ""
+                  if not isinstance(content, str):
+                      totals["unavailable"] += 1
+                      continue
+                  mentions = {m.lower().rstrip(".") for m in MENTION.findall(content)}
+                  words = MENTION.sub("", content)
+                  if username in {OWNER, COLLAB} or len(mentions) != 1 or not any(ch.isalnum() for ch in words):
+                      totals["rejected"] += 1
+                      continue
+                  target = next(iter(mentions))
+                  if not target or target in {OWNER, COLLAB, username}:
+                      totals["rejected"] += 1
+                      continue
+                  entries.append((when, cid, uid, target))
+              for _, _, uid, target in sorted(entries):
+                  k = uid, target
+                  if k in pairs:
+                      totals["repeated"] += 1
+                      continue
+                  pairs.add(k)
+                  people.add(uid)
+              totals["provisional"] = len(pairs)
+              totals["unique"] = len(people)
+              return totals
+          
+          def self_test():
+              sample = []
+              def add(cid, text, author="ana", timestamp="2026-12-26T14:00:00+00:00", **extra):
+                  sample.append({"id":str(cid),"text":text,"from":{"id":author,"username":author},"timestamp":timestamp,**extra})
+              add(1,"Una ola @amiga")
+              add(2,"Otra ola @AMIGA.")
+              add(3,"Un sol @amigo")
+              add(4,"@amiga")
+              add(5,"Un sol @ana")
+              add(6,"Un sol @amigo",author="bea")
+              add(7,"Una ola @amiga",timestamp="2027-01-06T00:00:00+00:00")
+              add(8,"Una ola @amiga",parent_id="1")
+              add(9,"Una ola @amiga",author=OWNER)
+              add(10,"Una ola @amiga @amigo")
+              sample.append(sample[0])
+              result = count(sample, START)
+              assert result == dict(total=9,in_time=8,repeated=1,rejected=4,outside=1,unavailable=0,provisional=3,unique=2), result
+              print("Prueba con datos ficticios correcta: duplicados, menciones, respuestas y fecha de cierre.")
+          
+          def summary(lines):
+              with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as f:
+                  f.write("\n".join(lines) + "\n")
+          
+          def main():
+              self_test()
+              mode = os.environ.get("MODO") or "recuento"
+              now = datetime.now(timezone.utc)
+              if mode == "recuento" and not START <= now < STOP:
+                  summary(["### Sorteo fuera del periodo de seguimiento", "No se ha consultado Meta."])
+                  return
+              if not TOKEN:
+                  fail("Falta INSTAGRAM_ACCESS_TOKEN.")
+              profile = api(ACCOUNT, {"fields":"id,username"})
+              if str(profile.get("id")) != ACCOUNT or profile.get("username") != OWNER:
+                  fail("Identidad de cuenta no verificada.")
+              if mode == "prueba":
+                  recent = api(ACCOUNT + "/media", {"fields":"id", "limit":1}).get("data")
+                  if not isinstance(recent,list) or not recent:
+                      fail("Cuenta verificada; no hay una publicación para probar el permiso de comentarios.")
+                  mid = str(recent[0].get("id",""))
+                  if not mid.isdigit():
+                      fail("Identificador de publicación no válido.")
+                  result = api(mid+"/comments", {"fields":"id,text,timestamp,from,parent_id","limit":1})
+                  if not isinstance(result.get("data"), list):
+                      fail("No se pudo verificar el acceso de lectura.")
+                  summary(["### Conexión y lectura de comentarios verificadas", "No se ha publicado ni modificado contenido. No se han guardado comentarios ni usuarios."])
+                  return
+              if mode != "recuento":
+                  fail("Modo no reconocido.")
+              matched = []
+              for m in pages(ACCOUNT + "/media", "id,caption,timestamp,media_type"):
+                  when = date(m.get("timestamp"))
+                  cap = m.get("caption") or ""
+                  if when and START <= when < END and m.get("media_type") == "CAROUSEL_ALBUM" and re.search(r"(?<!\w)" + re.escape(MARKER) + r"(?!\w)",cap,re.I):
+                      matched.append((str(m.get("id")),when))
+              if not matched:
+                  summary(["### Sorteo aún no localizado", "En espera de una publicación oficial con el marcador " + MARKER + ". No se ha leído ningún comentario del sorteo."])
+                  return
+              if len(matched) != 1 or not matched[0][0].isdigit():
+                  fail("Se encontraron varios carruseles con el marcador o un ID no válido. No se contarán publicaciones equivocadas.")
+              mid, opened = matched[0]
+              totals = count(pages(mid+"/comments","id,text,timestamp,from,parent_id"), opened)
+              summary(["### Recuento provisional del Sorteo de Reyes 2027",
+                       f"Actualizado: {now.strftime('%d/%m/%Y %H:%M')} h Canarias",
+                       "", "| Métrica | Total |", "|---|---:|",
+                       f"| Comentarios principales recuperados | {totals['total']} |",
+                       f"| Comentarios dentro de plazo | {totals['in_time']} |",
+                       f"| Participaciones provisionalmente admisibles | {totals['provisional']} |",
+                       f"| Participantes únicos provisionales | {totals['unique']} |",
+                       f"| Menciones repetidas | {totals['repeated']} |",
+                       f"| Comentarios fuera de plazo | {totals['outside']} |",
+                       f"| Comentarios no conformes al filtro | {totals['rejected']} |",
+                       f"| Datos no verificables | {totals['unavailable']} |", "",
+                       "El recuento es orientativo: el filtro no certifica el contenido semántico, cuentas reales, seguimiento, me gusta, historias ni edad. No selecciona ganador. Solo datos agregados; no se guardan ni publican cuentas o comentarios."])
+              print("Recuento provisional disponible en el resumen de la ejecución.")
+          
+          if __name__ == "__main__":
+              main()
+          
+          PY
