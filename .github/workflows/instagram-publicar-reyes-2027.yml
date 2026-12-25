@@ -32,43 +32,38 @@ jobs:
           FORMATO: carrusel
           ARCHIVOS: https://www.surfislascanarias.com/assets/img/sorteo-reyes-2027/cartel-instagram.jpg,https://www.surfislascanarias.com/assets/img/sorteo-reyes-2027/participar-instagram.jpg,https://www.surfislascanarias.com/assets/img/sorteo-reyes-2027/fechas-instagram.jpg
           TEXTO: |-
-            🌊👑 ¡SORTEO DE REYES 2027! 👑🌊
+            🌊👑 ¡QUE LOS REYES TE DEJEN HUELLA! 👑🌊
             
-            Este año, los Reyes vienen con tinta.
+            ¿Y si este año tu regalo de Reyes se queda contigo para siempre? 👀
             
-            Desde @surfislascanarias, en colaboración con @salai_333, sorteamos un VALE REGALO DE 50 € para un tatuaje de 7 × 7 cm, estilo lineal, en Gran Canaria.
+            Una ola, una fecha especial, un recuerdo… ¿Qué tatuaje te harías?
             
-            🔥 ¿CÓMO PARTICIPAR?
+            🎁 SORTEAMOS UN VALE REGALO DE 50 €
+            Para un tatuaje de 7 × 7 cm, estilo lineal, en GRAN CANARIA, realizado por @salai_333.
+            
+            🔥 PARTICIPAR ES MUY FÁCIL:
             
             1️⃣ Sigue a @surfislascanarias y @salai_333.
-            2️⃣ Dale Me gusta a esta publicación.
-            3️⃣ Comenta qué tatuaje te harías y menciona a una persona.
-            4️⃣ Comparte esta publicación en tus historias mencionando a ambas cuentas.
+            2️⃣ Dale ❤️ a esta publicación.
+            3️⃣ Cuéntanos qué tatuaje te harías y menciona a una persona a la que le pueda interesar.
+            4️⃣ Comparte este sorteo en tus historias y menciona a las dos cuentas.
             
-            🚀 ¡CADA COMENTARIO VÁLIDO ES UNA OPORTUNIDAD MÁS!
+            🚀 ¡MÁS COMENTARIOS VÁLIDOS, MÁS OPORTUNIDADES!
+            Puedes participar varias veces: menciona a una persona diferente en cada comentario. Guarda una captura de tu historia hasta el anuncio del ganador.
             
-            Puedes participar varias veces, mencionando a una persona diferente en cada comentario.
+            📍 Gran Canaria | +18 años | Participación gratuita.
             
-            Recuerda guardar una captura de tu historia hasta el anuncio del ganador.
+            ⏳ Participa hasta el 5 de enero de 2027, a las 23:59 h Canarias.
+            🏆 Anunciamos el ganador el 6 de enero.
+            🎟️ Vale válido hasta el 6 de febrero de 2027.
             
-            📅 Cierre: 5 de enero de 2027, a las 23:59 h Canarias.
-            🏆 Ganador: 6 de enero de 2027.
-            🎁 Vale válido hasta el 6 de febrero de 2027.
+            🌐 Bases completas: www.surfislascanarias.com/sorteo-reyes-2027
             
-            📍 Gran Canaria.
-            🔞 Mayores de 18 años.
-            🆓 Participación gratuita.
+            El ganador será contactado únicamente por @surfislascanarias. Nunca solicitaremos pagos ni contraseñas. Sorteo independiente, no patrocinado, avalado ni administrado por Instagram.
             
-            Consulta las bases completas en:
-            www.surfislascanarias.com/sorteo-reyes-2027
+            🤙 ¿A quién le vendría de lujo este regalo? ¡Que empiecen los comentarios!
             
-            El ganador será contactado exclusivamente desde @surfislascanarias. Nunca solicitaremos pagos ni contraseñas.
-            
-            Sorteo independiente, no patrocinado, avalado ni administrado por Instagram.
-            
-            🤙 ¡Mucha suerte, familia!
-            
-            #SorteoReyesSIC2027 #SurfIslasCanarias #GranCanaria #TattooCanarias #SorteoCanarias
+            #SorteoReyesSIC2027 #SorteoGranCanaria #TattooCanarias #GranCanaria #SurfIslasCanarias
           APROBACION: ${{ inputs.aprobacion }}
           COLABORADOR: salai_333
         shell: bash
