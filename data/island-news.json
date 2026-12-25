@@ -1952,5 +1952,21 @@
     "eventDateLabel": "31 diciembre 2026 según agenda turística · provisional",
     "reviewed": "2026-12-25",
     "verification": "official"
+  },
+  {
+    "island": "fuerteventura",
+    "date": null,
+    "title": "Mellowmove anuncia un programa de surf de invierno en Corralejo",
+    "text": "Mellowmove programa estancias de una o dos semanas en Corralejo con su equipo de entrenadores de Portugal entre el 23 de enero y el 14 de marzo. Incluye clases de iniciación y dos niveles de surf guiado (progresión e intermedio-avanzado); el grupo Explorer admite hasta cuatro surfistas. La actividad dirigida se programa de lunes a viernes, con playas según las condiciones. La web publica tarifas desde 630 € por semana con alojamiento para surf guiado y 670 € para iniciación, y ofrece solicitud de reserva; no consta fecha límite ni disponibilidad efectiva. No es una competición.",
+    "url": "https://mellowmove.com/en/winter-special-surf-guiding-fuerteventura/",
+    "publisher": "Mellowmove Surf & Travel",
+    "type": "Clínica / formación",
+    "eventId": "mellowmove-winter-surf-2027",
+    "sports": [
+      "surf"
+    ],
+    "eventDateLabel": "23 enero–14 marzo 2027",
+    "reviewed": "2026-12-25",
+    "verification": "official"
   }
 ]

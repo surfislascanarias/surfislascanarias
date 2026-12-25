@@ -3937,6 +3937,22 @@
       "source": "https://www.holaislascanarias.com/eventos/lanzarote/swim-silvestre-ciudad-de-arrecife/",
       "kind": "provisional",
       "reviewed": "2026-12-25"
+    },
+    {
+      "id": "mellowmove-winter-surf-2027",
+      "name": "Winter Surf Special · Mellowmove",
+      "island": "fuerteventura",
+      "sport": "surf",
+      "category": "Surf / Formación y surf guiado",
+      "start": "2027-01-23",
+      "end": "2027-03-14",
+      "dateLabel": "23 enero–14 marzo 2027",
+      "place": "Corralejo · norte de Fuerteventura",
+      "status": "Periodo anunciado · consultar disponibilidad",
+      "text": "Mellowmove programa estancias de una o dos semanas en Corralejo con su equipo de entrenadores de Portugal entre el 23 de enero y el 14 de marzo. Incluye clases de iniciación y dos niveles de surf guiado (progresión e intermedio-avanzado); el grupo Explorer admite hasta cuatro surfistas. La actividad dirigida se programa de lunes a viernes, con playas según las condiciones. La web publica tarifas desde 630 € por semana con alojamiento para surf guiado y 670 € para iniciación, y ofrece solicitud de reserva; no consta fecha límite ni disponibilidad efectiva. No es una competición.",
+      "source": "https://mellowmove.com/en/winter-special-surf-guiding-fuerteventura/",
+      "kind": "dated",
+      "reviewed": "2026-12-25"
     }
   ],
   "forecastLocations": [

@@ -986,6 +986,11 @@
       "fallback": "editorial/swimsilvestre-arrecife-2026.svg",
       "preview": null,
       "own": null
+    },
+    "mellowmove-winter-surf-2027": {
+      "fallback": "editorial/mellowmove-winter-surf-2027.svg",
+      "preview": null,
+      "own": null
     }
   },
   "news": {
@@ -1823,6 +1828,11 @@
     },
     "5311989048c28dc2": {
       "fallback": "editorial/news-5311989048c28dc2.svg",
+      "preview": null,
+      "own": null
+    },
+    "bb9362815c883f3e": {
+      "fallback": "editorial/news-bb9362815c883f3e.svg",
       "preview": null,
       "own": null
     }
