@@ -1,0 +1,234 @@
+name: Instagram - Publicar Sorteo de Reyes 2027
+on:
+  workflow_dispatch:
+    inputs:
+      modo:
+        description: 'revisar no publica; publicar requiere confirmación'
+        type: choice
+        options:
+          - revisar
+          - publicar
+        default: revisar
+        required: true
+      aprobacion:
+        description: 'Solo para publicar: escribe PUBLICAR tras revisar el contenido'
+        type: string
+        required: false
+        default: ''
+permissions: {}
+concurrency:
+  group: instagram-publicacion-manual
+  cancel-in-progress: false
+jobs:
+  instagram:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 85
+    steps:
+      - name: Validar y realizar únicamente la operación autorizada
+        env:
+          INSTAGRAM_ACCESS_TOKEN: ${{ secrets.INSTAGRAM_ACCESS_TOKEN }}
+          MODO: ${{ inputs.modo }}
+          FORMATO: carrusel
+          ARCHIVOS: https://www.surfislascanarias.com/assets/img/sorteo-reyes-2027/cartel-instagram.jpg,https://www.surfislascanarias.com/assets/img/sorteo-reyes-2027/participar-instagram.jpg,https://www.surfislascanarias.com/assets/img/sorteo-reyes-2027/fechas-instagram.jpg
+          TEXTO: |-
+            🌊👑 ¡SORTEO DE REYES 2027! 👑🌊
+            
+            Este año, los Reyes vienen con tinta.
+            
+            Desde @surfislascanarias, en colaboración con @salai_333, sorteamos un VALE REGALO DE 50 € para un tatuaje de 7 × 7 cm, estilo lineal, en Gran Canaria.
+            
+            🔥 ¿CÓMO PARTICIPAR?
+            
+            1️⃣ Sigue a @surfislascanarias y @salai_333.
+            2️⃣ Dale Me gusta a esta publicación.
+            3️⃣ Comenta qué tatuaje te harías y menciona a una persona.
+            4️⃣ Comparte esta publicación en tus historias mencionando a ambas cuentas.
+            
+            🚀 ¡CADA COMENTARIO VÁLIDO ES UNA OPORTUNIDAD MÁS!
+            
+            Puedes participar varias veces, mencionando a una persona diferente en cada comentario.
+            
+            Recuerda guardar una captura de tu historia hasta el anuncio del ganador.
+            
+            📅 Cierre: 5 de enero de 2027, a las 23:59 h Canarias.
+            🏆 Ganador: 6 de enero de 2027.
+            🎁 Vale válido hasta el 6 de febrero de 2027.
+            
+            📍 Gran Canaria.
+            🔞 Mayores de 18 años.
+            🆓 Participación gratuita.
+            
+            Consulta las bases completas en:
+            www.surfislascanarias.com/sorteo-reyes-2027
+            
+            El ganador será contactado exclusivamente desde @surfislascanarias. Nunca solicitaremos pagos ni contraseñas.
+            
+            Sorteo independiente, no patrocinado, avalado ni administrado por Instagram.
+            
+            🤙 ¡Mucha suerte, familia!
+            
+            #SorteoReyesSIC2027 #SurfIslasCanarias #GranCanaria #TattooCanarias #SorteoCanarias
+          APROBACION: ${{ inputs.aprobacion }}
+          COLABORADOR: salai_333
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          from datetime import datetime, timezone
+          import hashlib
+          import http.client
+          import json
+          import os
+          import re
+          import sys
+          import time
+          from urllib.parse import urlencode, urlsplit
+          
+          ACCOUNT = "17841409666062668"
+          OWNER = "surfislascanarias"
+          HOSTS = {"surfislascanarias.com", "www.surfislascanarias.com"}
+          TOKEN = os.environ.get("INSTAGRAM_ACCESS_TOKEN", "").strip()
+          
+          def fail(message):
+              sys.exit(message)
+          
+          def api(method, path, params=None):
+              conn = http.client.HTTPSConnection("graph.facebook.com", timeout=30)
+              headers = {"Authorization": "Bearer " + TOKEN, "Accept": "application/json"}
+              body = None
+              if params:
+                  if method == "GET":
+                      path += "?" + urlencode(params)
+                  else:
+                      body = urlencode(params).encode("utf-8")
+                      headers["Content-Type"] = "application/x-www-form-urlencoded"
+              try:
+                  conn.request(method, "/v26.0/" + path, body=body, headers=headers)
+                  res = conn.getresponse()
+                  status = res.status
+                  data = json.loads(res.read(4194304))
+              except (OSError, ValueError, http.client.HTTPException):
+                  fail("Error de comunicación con Meta. Si el envío ya empezó, revisa Instagram antes de volver a intentarlo.")
+              finally:
+                  conn.close()
+              if not isinstance(data, dict):
+                  fail("Respuesta inesperada de Meta.")
+              if status != 200 or "error" in data:
+                  error = data.get("error", {})
+                  code = error.get("code") if isinstance(error, dict) else None
+                  fail(f"Meta rechazó la operación: HTTP {status}, código {code if type(code) is int else 'desconocido'}.")
+              return data
+          
+          def media_id(value):
+              if not isinstance(value, str) or not re.fullmatch(r"[0-9]{5,30}", value):
+                  fail("Meta no devolvió un identificador válido. No repitas sin comprobar Instagram.")
+              return value
+          
+          def wait_ready(container):
+              for _ in range(40):
+                  state = api("GET", container, {"fields": "status_code"}).get("status_code")
+                  if state == "FINISHED":
+                      return
+                  if state in ("ERROR", "EXPIRED", "PUBLISHED"):
+                      fail("El contenedor no está disponible para publicar. Revisa Meta antes de repetir.")
+                  time.sleep(10)
+              fail("Meta no terminó de procesar el archivo. No se ha solicitado su publicación.")
+          
+          def validate_urls(kind, urls):
+              if kind not in {"foto", "carrusel", "reel"}:
+                  fail("Formato no admitido.")
+              if kind == "carrusel":
+                  if not 2 <= len(urls) <= 10:
+                      fail("El carrusel requiere entre 2 y 10 imágenes JPEG.")
+              elif len(urls) != 1:
+                  fail("La foto o Reel requiere exactamente un archivo.")
+              if len(set(urls)) != len(urls):
+                  fail("Hay archivos repetidos.")
+              for value in urls:
+                  try:
+                      u = urlsplit(value)
+                      if (u.scheme != "https" or u.hostname not in HOSTS or u.port not in (None, 443)
+                              or u.username or u.password or u.query or u.fragment
+                              or any(ord(c) < 33 for c in value) or not u.path):
+                          fail("Usa URLs HTTPS públicas sin parámetros ni credenciales del dominio Surf Islas Canarias.")
+                  except ValueError:
+                      fail("URL incorrecta.")
+                  extensions = (".mp4",) if kind == "reel" else (".jpg", ".jpeg")
+                  if not u.path.lower().endswith(extensions):
+                      fail("Utiliza JPEG para imágenes y MP4 para Reels.")
+                  conn = http.client.HTTPSConnection(u.hostname, timeout=20)
+                  try:
+                      conn.request("HEAD", u.path, headers={"User-Agent": "SurfCanariasPublicationCheck/1.0"})
+                      response = conn.getresponse()
+                      mime = response.getheader("Content-Type", "").split(";")[0].strip().lower()
+                      expected = "video/mp4" if kind == "reel" else "image/jpeg"
+                      if response.status != 200 or mime != expected:
+                          fail("El recurso no está disponible directamente con el formato esperado. Revisa la URL.")
+                  except (OSError, http.client.HTTPException):
+                      fail("No se pudo verificar el archivo público.")
+                  finally:
+                      conn.close()
+          
+          def main():
+              if os.environ.get("GITHUB_ACTOR") != OWNER or os.environ.get("GITHUB_TRIGGERING_ACTOR") != OWNER:
+                  fail("Solo la cuenta propietaria puede ejecutar esta operación.")
+              if os.environ.get("GITHUB_RUN_ATTEMPT") != "1":
+                  fail("No se permite repetir una ejecución. Comprueba Instagram y crea una nueva si procede.")
+              kind = os.environ.get("FORMATO", "")
+              urls = [x.strip() for x in os.environ.get("ARCHIVOS", "").split(",") if x.strip()]
+              caption = os.environ.get("TEXTO", "").strip()
+              mode = os.environ.get("MODO", "")
+              collaborator = os.environ.get("COLABORADOR", "").strip().lstrip("@").lower()
+              if collaborator and (not re.fullmatch(r"[a-z0-9._]{1,30}", collaborator) or collaborator == OWNER):
+                  fail("El usuario colaborador no es válido.")
+              if mode not in {"revisar", "publicar"}:
+                  fail("Modo no admitido.")
+              if not caption or len(caption) > 2200:
+                  fail("El texto debe tener entre 1 y 2200 caracteres.")
+              if mode == "publicar" and os.environ.get("APROBACION", "") != "PUBLICAR":
+                  fail("Publicación bloqueada: falta escribir PUBLICAR.")
+              if mode == "publicar" and not datetime(2026, 12, 25, tzinfo=timezone.utc) <= datetime.now(timezone.utc) < datetime(2027, 1, 6, tzinfo=timezone.utc):
+                  fail("Fuera del periodo de publicación del Sorteo de Reyes.")
+              validate_urls(kind, urls)
+              if not TOKEN:
+                  fail("Falta INSTAGRAM_ACCESS_TOKEN.")
+              profile = api("GET", ACCOUNT, {"fields": "id,username"})
+              if str(profile.get("id")) != ACCOUNT or profile.get("username") != OWNER:
+                  fail("La cuenta de Instagram no coincide.")
+              recent = api("GET", ACCOUNT + "/media", {"fields": "id,caption", "limit": 50})
+              items = recent.get("data")
+              if not isinstance(items, list):
+                  fail("No se pudo comprobar el historial reciente.")
+              if any(isinstance(i, dict) and ((i.get("caption") or "").strip() == caption or "#sorteoreyessic2027" in (i.get("caption") or "").lower()) for i in items):
+                  fail("El texto coincide con una publicación reciente. Bloqueado para evitar duplicados.")
+              fingerprint = hashlib.sha256(json.dumps([kind, urls, caption, collaborator], ensure_ascii=False).encode()).hexdigest()
+              print("Contenido validado para @surfislascanarias. Huella SHA256:", fingerprint)
+              if collaborator:
+                  print("Colaborador previsto: @" + collaborator + ". La invitación solo se solicitará al publicar.")
+              if mode == "revisar":
+                  print("Modo de revisión: no se han creado contenedores ni publicado archivos.")
+                  return
+              if kind == "carrusel":
+                  children = []
+                  for url in urls:
+                      child = media_id(api("POST", ACCOUNT + "/media", {"image_url": url, "is_carousel_item": "true"}).get("id"))
+                      wait_ready(child)
+                      children.append(child)
+                  params = {"media_type": "CAROUSEL", "children": ",".join(children), "caption": caption}
+              elif kind == "reel":
+                  params = {"media_type": "REELS", "video_url": urls[0], "caption": caption}
+              else:
+                  params = {"image_url": urls[0], "caption": caption}
+              if collaborator:
+                  params["collaborators"] = json.dumps([collaborator])
+              container = media_id(api("POST", ACCOUNT + "/media", params).get("id"))
+              wait_ready(container)
+              print("Contenedor preparado. Enviando una única solicitud de publicación.")
+              published = media_id(api("POST", ACCOUNT + "/media_publish", {"creation_id": container}).get("id"))
+              print("PUBLICACIÓN CONFIRMADA. ID de Instagram:", published)
+              with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as out:
+                  out.write("### Publicación confirmada en @surfislascanarias\n\nID: " + published + "\n")
+          
+          if __name__ == "__main__":
+              main()
+          PY
