@@ -26,6 +26,11 @@ on:
         description: 'Texto final y hashtags revisados'
         type: string
         required: true
+      colaborador:
+        description: 'Usuario de Instagram opcional para invitar como colaborador (sin @)'
+        type: string
+        required: false
+        default: ''
       aprobacion:
         description: 'Solo para publicar: escribe PUBLICAR tras revisar el contenido'
         type: string
@@ -49,6 +54,7 @@ jobs:
           ARCHIVOS: ${{ inputs.archivos }}
           TEXTO: ${{ inputs.texto }}
           APROBACION: ${{ inputs.aprobacion }}
+          COLABORADOR: ${{ inputs.colaborador }}
         shell: bash
         run: |
           python3 - <<'PY'
@@ -155,6 +161,9 @@ jobs:
               urls = [x.strip() for x in os.environ.get("ARCHIVOS", "").split(",") if x.strip()]
               caption = os.environ.get("TEXTO", "").strip()
               mode = os.environ.get("MODO", "")
+              collaborator = os.environ.get("COLABORADOR", "").strip().lstrip("@").lower()
+              if collaborator and (not re.fullmatch(r"[a-z0-9._]{1,30}", collaborator) or collaborator == OWNER):
+                  fail("El usuario colaborador no es válido.")
               if mode not in {"revisar", "publicar"}:
                   fail("Modo no admitido.")
               if not caption or len(caption) > 2200:
@@ -173,8 +182,10 @@ jobs:
                   fail("No se pudo comprobar el historial reciente.")
               if any(isinstance(i, dict) and (i.get("caption") or "").strip() == caption for i in items):
                   fail("El texto coincide con una publicación reciente. Bloqueado para evitar duplicados.")
-              fingerprint = hashlib.sha256(json.dumps([kind, urls, caption], ensure_ascii=False).encode()).hexdigest()
+              fingerprint = hashlib.sha256(json.dumps([kind, urls, caption, collaborator], ensure_ascii=False).encode()).hexdigest()
               print("Contenido validado para @surfislascanarias. Huella SHA256:", fingerprint)
+              if collaborator:
+                  print("Colaborador previsto: @" + collaborator + ". La invitación solo se solicitará al publicar.")
               if mode == "revisar":
                   print("Modo de revisión: no se han creado contenedores ni publicado archivos.")
                   return
@@ -189,6 +200,8 @@ jobs:
                   params = {"media_type": "REELS", "video_url": urls[0], "caption": caption}
               else:
                   params = {"image_url": urls[0], "caption": caption}
+              if collaborator:
+                  params["collaborators"] = json.dumps([collaborator])
               container = media_id(api("POST", ACCOUNT + "/media", params).get("id"))
               wait_ready(container)
               print("Contenedor preparado. Enviando una única solicitud de publicación.")
