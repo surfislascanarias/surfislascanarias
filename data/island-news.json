@@ -1936,5 +1936,21 @@
     "reviewed": "2026-12-24",
     "verification": "official",
     "eventId": "sup-fit-yoga-arguineguin-julio-2027"
+  },
+  {
+    "island": "lanzarote",
+    "date": null,
+    "title": "La Swim Silvestre de Arrecife figura en la agenda turística 2026, pendiente de confirmación",
+    "text": "La agenda de Turismo de Canarias y su ficha en español sitúan la travesía a nado en Arrecife el 31 de diciembre de 2026 y mencionan recorridos de 1.400, 600, 100 y 500 metros (modalidad inclusiva). Sin embargo, la versión inglesa conserva 2025 en la descripción pese a mostrar 2026 en la fecha (https://www.hellocanaryislands.com/events/lanzarote/swim-silvestre-ciudad-de-arrecife/). El programa navideño municipal actualizado del 31 de diciembre solo recoge la carrera a pie San Silvestre (https://www.arrecife.es/sites/default/files/2026-12/Programa_Navidad_Arrecife_2026_2027.pdf#page=9). No se ha localizado convocatoria de natación 2026 del organizador; la celebración, distancias, categorías, sede exacta, horario e inscripciones siguen pendientes de confirmación. No confundir la carrera a pie con la travesía.",
+    "url": "https://www.holaislascanarias.com/eventos/lanzarote/swim-silvestre-ciudad-de-arrecife/",
+    "publisher": "Turismo de Canarias",
+    "type": "Calendario provisional",
+    "eventId": "swimsilvestre-arrecife-2026",
+    "sports": [
+      "aguas-abiertas"
+    ],
+    "eventDateLabel": "31 diciembre 2026 según agenda turística · provisional",
+    "reviewed": "2026-12-25",
+    "verification": "official"
   }
 ]

@@ -981,6 +981,11 @@
       "fallback": "editorial/sup-fit-yoga-arguineguin-octubre-2027.svg",
       "preview": null,
       "own": null
+    },
+    "swimsilvestre-arrecife-2026": {
+      "fallback": "editorial/swimsilvestre-arrecife-2026.svg",
+      "preview": null,
+      "own": null
     }
   },
   "news": {
@@ -1813,6 +1818,11 @@
     },
     "5f6d07a568d706af": {
       "fallback": "editorial/news-5f6d07a568d706af.svg",
+      "preview": null,
+      "own": null
+    },
+    "5311989048c28dc2": {
+      "fallback": "editorial/news-5311989048c28dc2.svg",
       "preview": null,
       "own": null
     }
