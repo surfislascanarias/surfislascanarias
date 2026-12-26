@@ -1871,7 +1871,8 @@
     ],
     "eventDateLabel": "31 diciembre 2026 · 11:00",
     "reviewed": "2026-12-23",
-    "verification": "official"
+    "verification": "official",
+    "superseded": "https://swsilvestregaldar.trackingsport.com/events/modalidades.xhtml"
   },
   {
     "island": "tenerife",
@@ -1982,6 +1983,22 @@
       "aguas-abiertas"
     ],
     "eventDateLabel": "8 mayo, 19 junio, 21 agosto y junio–octubre 2027",
+    "reviewed": "2026-12-26",
+    "verification": "official"
+  },
+  {
+    "island": "gran-canaria",
+    "date": null,
+    "title": "La XI SwimSilvestre de Gáldar figura completa en su plataforma de inscripción",
+    "text": "La plataforma de inscripción enlazada por el Ayuntamiento de Gáldar muestra la modalidad de 1.300 m como «Completo» en la consulta del 26 de diciembre de 2026. La travesía mantiene su fecha anunciada del 31 de diciembre a las 11:00 en la Bahía de Sardina; el cierre nominal del formulario figura el 27 de diciembre a las 23:59, pero no hay plazas disponibles en el estado mostrado. No se ha anunciado una reapertura. No es una competición de surf ni SUP.",
+    "url": "https://swsilvestregaldar.trackingsport.com/events/modalidades.xhtml",
+    "publisher": "TrackingSport · Ayuntamiento de Gáldar",
+    "type": "Actualización de inscripciones",
+    "eventId": "swimsilvestre-galdar-2026",
+    "sports": [
+      "aguas-abiertas"
+    ],
+    "eventDateLabel": "31 diciembre 2026 · 11:00",
     "reviewed": "2026-12-26",
     "verification": "official"
   }
