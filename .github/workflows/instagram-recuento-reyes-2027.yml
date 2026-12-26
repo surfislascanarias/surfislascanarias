@@ -3,7 +3,7 @@ on:
   workflow_dispatch:
     inputs:
       modo:
-        description: 'Prueba de lectura sin publicar o recuento provisional del carrusel oficial'
+        description: 'Prueba de lectura sin publicar o recuento provisional de la publicación oficial'
         type: choice
         options: [prueba, recuento]
         default: prueba
@@ -30,12 +30,13 @@ jobs:
           python3 - <<'PY'
           import os, re, json, http.client, sys
           from datetime import datetime, timezone
-          from urllib.parse import urlencode
+          from urllib.parse import urlencode, urlsplit
           
           ACCOUNT = "17841409666062668"
           OWNER = "surfislascanarias"
           COLLAB = "salai_333"
           MARKER = "#SorteoReyesSIC2027"
+          OFFICIAL_SHORTCODE = "DhZEAqGI_6y"
           START = datetime(2026, 12, 25, tzinfo=timezone.utc)
           END = datetime(2027, 1, 6, tzinfo=timezone.utc)  # 5 de enero, 23:59:59 Canarias
           STOP = datetime(2027, 1, 7, tzinfo=timezone.utc)
@@ -166,8 +167,21 @@ jobs:
               with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as f:
                   f.write("\n".join(lines) + "\n")
           
+          def official_shortcode(value):
+              try:
+                  p = urlsplit(value)
+                  if p.scheme != "https" or p.hostname not in {"instagram.com", "www.instagram.com"}:
+                      return None
+                  match = re.fullmatch(r"/(?:reel|p|tv)/([A-Za-z0-9_-]+)/?", p.path)
+                  return match.group(1) if match else None
+              except (TypeError, ValueError, AttributeError):
+                  return None
+          
           def main():
               self_test()
+              assert official_shortcode("https://www.instagram.com/reel/DhZEAqGI_6y/?x=1") == OFFICIAL_SHORTCODE
+              assert official_shortcode("https://www.instagram.com/p/DhZEAqGI_6y/") == OFFICIAL_SHORTCODE
+              assert official_shortcode("https://example.com/reel/DhZEAqGI_6y/") is None
               mode = os.environ.get("MODO") or "recuento"
               now = datetime.now(timezone.utc)
               if mode == "recuento" and not START <= now < STOP:
@@ -193,20 +207,23 @@ jobs:
               if mode != "recuento":
                   fail("Modo no reconocido.")
               matched = []
-              for m in pages(ACCOUNT + "/media", "id,caption,timestamp,media_type"):
+              for m in pages(ACCOUNT + "/media", "id,caption,timestamp,media_type,permalink"):
                   when = date(m.get("timestamp"))
-                  cap = m.get("caption") or ""
-                  if when and START <= when < END and m.get("media_type") == "CAROUSEL_ALBUM" and re.search(r"(?<!\w)" + re.escape(MARKER) + r"(?!\w)",cap,re.I):
-                      matched.append((str(m.get("id")),when))
+                  if when and START <= when < END and m.get("media_type") in {"CAROUSEL_ALBUM", "VIDEO", "IMAGE"} and official_shortcode(m.get("permalink")) == OFFICIAL_SHORTCODE:
+                      cap = m.get("caption") or ""
+                      marker_ok = isinstance(cap, str) and bool(re.search(r"(?<!\w)" + re.escape(MARKER) + r"(?!\w)", cap, re.I))
+                      matched.append((str(m.get("id")),when,marker_ok))
               if not matched:
-                  summary(["### Sorteo aún no localizado", "En espera de una publicación oficial con el marcador " + MARKER + ". No se ha leído ningún comentario del sorteo."])
+                  summary(["### Publicación oficial del sorteo aún no localizada", "No se ha encontrado el enlace exacto indicado en la cuenta y el plazo del sorteo. No se han leído comentarios de otra publicación."])
                   return
               if len(matched) != 1 or not matched[0][0].isdigit():
-                  fail("Se encontraron varios carruseles con el marcador o un ID no válido. No se contarán publicaciones equivocadas.")
-              mid, opened = matched[0]
+                  fail("Se encontraron identificadores ambiguos o inválidos. No se contarán publicaciones equivocadas.")
+              mid, opened, marker_ok = matched[0]
               totals = count(pages(mid+"/comments","id,text,timestamp,from,parent_id"), opened)
               summary(["### Recuento provisional del Sorteo de Reyes 2027",
                        f"Actualizado: {now.strftime('%d/%m/%Y %H:%M')} h Canarias",
+                       f"Publicación oficial: https://www.instagram.com/reel/{OFFICIAL_SHORTCODE}/",
+                       "Marcador del sorteo localizado." if marker_ok else "Aviso: marcador no localizado; identificación realizada por el enlace oficial exacto.",
                        "", "| Métrica | Total |", "|---|---:|",
                        f"| Comentarios principales recuperados | {totals['total']} |",
                        f"| Comentarios dentro de plazo | {totals['in_time']} |",
