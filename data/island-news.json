@@ -1968,5 +1968,21 @@
     "eventDateLabel": "23 enero–14 marzo 2027",
     "reviewed": "2026-12-25",
     "verification": "official"
+  },
+  {
+    "island": "lanzarote",
+    "date": "2026-11-10",
+    "title": "El calendario insular de Lanzarote recoge cuatro citas de aguas abiertas para 2027",
+    "text": "El calendario deportivo insular publicado el 10 de noviembre de 2026, incorporado ahora a la agenda, sitúa Sailfish Lanzarote Open Water el 8 de mayo en Tías, la Travesía San Juan el 19 de junio y San Ginés el 21 de agosto en Arrecife, y la Copa de Natación en Aguas Abiertas de junio a octubre en Lanzarote. Son fechas del Cabildo, no convocatorias individuales ni inscripciones abiertas. Faltan condiciones de participación, distancias, categorías, horarios y plazos de 2027. La Travesía El Río, incluida en el mismo calendario, ya dispone de ficha propia. No son pruebas de surf ni SUP.",
+    "url": "https://lanzarotedeportes.com/eventos-deportivos-lanzarote-y-la-graciosa-2027/",
+    "publisher": "Cabildo de Lanzarote · Servicio Insular de Deportes",
+    "type": "Calendario / aguas abiertas",
+    "eventId": "copa-aguas-abiertas-lanzarote-2027",
+    "sports": [
+      "aguas-abiertas"
+    ],
+    "eventDateLabel": "8 mayo, 19 junio, 21 agosto y junio–octubre 2027",
+    "reviewed": "2026-12-26",
+    "verification": "official"
   }
 ]

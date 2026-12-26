@@ -991,6 +991,26 @@
       "fallback": "editorial/mellowmove-winter-surf-2027.svg",
       "preview": null,
       "own": null
+    },
+    "sailfish-lanzarote-open-water-2027": {
+      "fallback": "editorial/sailfish-lanzarote-open-water-2027.svg",
+      "preview": null,
+      "own": null
+    },
+    "copa-aguas-abiertas-lanzarote-2027": {
+      "fallback": "editorial/copa-aguas-abiertas-lanzarote-2027.svg",
+      "preview": null,
+      "own": null
+    },
+    "travesia-san-juan-arrecife-2027": {
+      "fallback": "editorial/travesia-san-juan-arrecife-2027.svg",
+      "preview": null,
+      "own": null
+    },
+    "travesia-san-gines-arrecife-2027": {
+      "fallback": "editorial/travesia-san-gines-arrecife-2027.svg",
+      "preview": null,
+      "own": null
     }
   },
   "news": {
@@ -1833,6 +1853,11 @@
     },
     "bb9362815c883f3e": {
       "fallback": "editorial/news-bb9362815c883f3e.svg",
+      "preview": null,
+      "own": null
+    },
+    "b32775aa47d9b59e": {
+      "fallback": "editorial/news-b32775aa47d9b59e.svg",
       "preview": null,
       "own": null
     }
