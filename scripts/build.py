@@ -478,17 +478,65 @@ def spot_portal_attrs(s):
     c=next((x for x in COASTAL if s['id'] in x['spots']),None)
     m, surface=COAST_META.get(c['name'],('Sin verificar','Sin verificar')) if c else ('Sin verificar','Sin verificar')
     return portal_attrs(kind='Spot deportivo',surface=surface,town=m,sports='|'.join(s['sports']),island=s['island'])
+
+OFFICIAL_CATALOG=json.loads((ROOT/'data/official-coastal-catalog.json').read_text(encoding='utf-8'))
+OFFICIAL_ENTRIES=OFFICIAL_CATALOG['entries']
+assert len(OFFICIAL_ENTRIES)==757 and len({r[0] for r in OFFICIAL_ENTRIES})==757
+def registry_kind(name,kind):
+    # The source distinguishes beaches and maritime bathing zones; do not infer a swimming pool.
+    if kind=='Playa':
+        return 'Playa'
+    if 'piscina' in name.lower():return 'Piscina natural' if 'natural' in name.lower() else 'Piscina'
+    if 'charco' in name.lower():return 'Charco'
+    if 'caleta' in name.lower() or 'cala ' in name.lower():return 'Cala'
+    return 'Zona de baño marítima'
+def registry_surface(composition,colour):
+    value=composition.lower()
+    tags=[]
+    if 'arena' in value:
+        tags.append('Arena')
+        colour=colour.lower()
+        for c,label in [('blanca','Arena blanca'),('dorad','Arena dorada'),('oscura','Arena oscura'),('negra','Arena negra')]:
+            if c in colour:tags.append(label)
+    if any(v in value for v in ['callao','bolo','grava','roca']):
+        tags.append('Piedras')
+        if 'roca' in value:tags.append('Roca')
+        if 'arena' in value:tags.append('Arena y piedras')
+    if any(v in value for v in ['cemento','hormigón']):tags.append('Artificial')
+    if not tags:tags.append('Sin verificar')
+    return '|'.join(dict.fromkeys(tags))
+def dms(value):
+    import re
+    match=re.fullmatch(r'(\d+)°(\d+)\'(\d+(?:\.\d+)?)"([NSEW])',value.strip())
+    if not match:return None
+    d,m,s,hem=match.groups()
+    return round((float(d)+float(m)/60+float(s)/3600)*(-1 if hem in 'SW' else 1),6)
+def registry_coastal_cards(i):
+    rows=[]
+    for id,n,m,k,kind,composition,colour,classification,lat,lon,updated in OFFICIAL_ENTRIES:
+        if i and k!=i:continue
+        m={'Fuencaliente de la Palma':'Fuencaliente de La Palma','Güimar':'Güímar','Santa María de Guía de Gran Canaria':'Santa María de Guía'}.get(m,m)
+        real_kind=registry_kind(n,kind)
+        surface=registry_surface(composition,colour)
+        # Match only exact editorial names in this municipality/island, never infer sports.
+        a,b=dms(lat),dms(lon)
+        url='https://www.google.com/maps/search/?api=1&query='+quote_plus(str(a)+','+str(b) if a is not None and b is not None else n+', '+m+', Canarias')
+        attrs=portal_attrs(kind=real_kind,surface=surface,town=m,sports='',island=k,registry='yes')
+        safety=f'<p class="micro">Clasificación del catálogo: {esc(classification or "No indicada")} · actualización de origen {esc(updated or "sin fecha")}.</p>'
+        rows.append(f'<article class="portal-registry-item"{attrs} id="dge-{esc(id)}"><div><h3>{esc(n)}</h3><p class="micro">{esc(ISLANDS[k]["name"])} · {esc(m)} · {esc(real_kind)}</p><p>{esc(composition or "Composición no registrada")}{(" · color "+esc(colour)) if colour else ""}</p>{safety}</div><div class="portal-registry-actions"><a class="underlink" href="{esc(url)}" target="_blank" rel="noopener noreferrer">Mapa ↗</a><a class="source-link" href="{esc(OFFICIAL_CATALOG["source"])}" target="_blank" rel="noopener noreferrer">Ficha oficial {esc(id)}</a></div></article>')
+    return f'<h2>Catálogo oficial de playas y zonas de baño ({len(rows)})</h2><p class="micro">Inventario de la Dirección General de Emergencias, consultado el {OFFICIAL_CATALOG["retrieved"]}. La clasificación no refleja las condiciones actuales del mar. Respeta las prohibiciones, banderas y avisos locales. No se asignan modalidades deportivas ni fotografías sin comprobar.</p><div class="portal-registry">{"".join(rows)}</div><button type="button" class="button outline" data-portal-more hidden>Mostrar más registros</button>'
+
 def portal_filter(name,fields,content):
     controls='<label>Buscar<input type="search" data-portal-query placeholder="Nombre, localidad, deportista…"></label>'
     for key,label,options in fields:
         controls+=f'<label>{esc(label)}<select data-portal-field="{key}"><option value="">Todos</option>'+''.join(f'<option value="{esc(v)}">{esc(t)}</option>' for v,t in options)+'</select></label>'
     return f'<section data-portal-panel="{name}"><form class="filter-bar portal-filter" data-portal-form role="search" aria-label="Filtrar resultados">{controls}<button class="button outline" type="reset">Limpiar</button></form><p class="result-count" data-portal-count aria-live="polite"></p>{content}<p class="info-panel" data-portal-empty hidden>No hay resultados para estos filtros.</p></section>'
 def coast_portal(i,content):
-    kinds=sorted({c['kind'] for c in COASTAL}|{'Playa','Piscina natural','Spot deportivo'})
-    surfaces=['Arena','Arena blanca','Arena dorada','Arena negra','Arena y piedras','Roca','Sin verificar']
+    kinds=sorted({c['kind'] for c in COASTAL}|{'Playa','Piscina natural','Piscina','Spot deportivo','Charco','Cala','Zona de baño marítima'})
+    surfaces=['Arena','Arena blanca','Arena dorada','Arena negra','Arena oscura','Arena y piedras','Piedras','Roca','Artificial','Sin verificar']
     towns=(MUNICIPALITIES[i['id']].split('|') if i else sorted(set(m for places in MUNICIPALITIES.values() for m in places.split('|'))))+['Sin verificar']
     islands=[] if i else [('island','Isla',[(x['id'],x['name']) for x in D['islands']])]
-    return portal_filter('coast',islands+[('town','Municipio',[(v,v) for v in towns]),('kind','Tipo de lugar',[(v,v) for v in kinds]),('sports','Modalidad deportiva',[(v,SPORTS[v]['name']) for v in SPORTS]),('surface','Superficie de costa',[(v,v) for v in surfaces])],content)
+    return portal_filter('coast',islands+[('town','Municipio',[(v,v) for v in towns]),('kind','Tipo de lugar',[(v,v) for v in kinds]),('sports','Modalidad deportiva',[(v,SPORTS[v]['name']) for v in SPORTS]),('surface','Superficie de costa',[(v,v) for v in surfaces])],content+registry_coastal_cards(i['id'] if i else None))
 # Rankings publicados por las entidades deportivas; no asignamos isla sin documentación.
 RANKS=[
 ('2026','bodyboard','Internacional','IBC World Tour · categoría masculina','Armide Soliveres',3,'14.150','https://ibcworldtour.com/?page_id=1300'),
@@ -538,7 +586,7 @@ def species_section(i):
         cards.append(f'<article class="destination-card destination-place"><div class="destination-place-copy"><span class="tag">{esc(kind)}</span><h3>{esc(common)}</h3><p><em>{esc(scientific)}</em></p><p>{esc(desc)}</p>{source(link,"Banco de Datos de Biodiversidad de Canarias")}</div></article>')
     return '<h2>Fauna y flora: endémicas y no endémicas</h2><p>Descubre especies del territorio y su singularidad. Las imágenes de especies quedan pendientes de identificación y licencia.</p><div class="destination-grid">'+''.join(cards)+'</div>'+source(island_wiki(i['id']),'CanariWiki · naturaleza de Canarias')
 PORTAL_ASSETS=r'''<style>
-.portal-town-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),1fr));gap:.5rem 1.4rem;padding-left:1.2rem}.portal-territory{margin-bottom:2rem}.portal-filter{display:flex;flex-wrap:wrap;gap:.8rem;margin:1.5rem 0}.portal-filter label{flex:1 1 155px;min-width:0}.portal-filter input,.portal-filter select{width:100%;min-width:0}.island-sub-content .destination-grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,310px),1fr))}.island-sub-content .destination-place-photo img{width:100%;height:auto;max-height:420px;object-fit:contain;aspect-ratio:auto}.island-portal-tile img{min-height:180px}.news-photo-credit{font-size:.76rem;opacity:.85;margin-top:1rem}.portal-filter [hidden],[data-portal-item][hidden],[data-portal-empty][hidden]{display:none!important}
+.portal-town-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),1fr));gap:.5rem 1.4rem;padding-left:1.2rem}.portal-territory{margin-bottom:2rem}.portal-filter{display:flex;flex-wrap:wrap;gap:.8rem;margin:1.5rem 0}.portal-filter label{flex:1 1 155px;min-width:0}.portal-filter input,.portal-filter select{width:100%;min-width:0}.island-sub-content .destination-grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,310px),1fr))}.island-sub-content .destination-place-photo img{width:100%;height:auto;max-height:420px;object-fit:contain;aspect-ratio:auto}.island-portal-tile img{min-height:180px}.news-photo-credit{font-size:.76rem;opacity:.85;margin-top:1rem} .portal-registry{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:.8rem;margin:1rem 0}.portal-registry-item{border:1px solid #d5e0e6;border-radius:12px;padding:1rem;display:flex;flex-direction:column;justify-content:space-between;gap:.5rem}.portal-registry-item h3{margin:0 0 .4rem}.portal-registry-item p{margin:.25rem 0}.portal-registry-actions{display:flex;flex-wrap:wrap;gap:.75rem}[data-portal-more][hidden]{display:none!important}.portal-filter [hidden],[data-portal-item][hidden],[data-portal-empty][hidden]{display:none!important}
 </style><script>
 document.addEventListener('DOMContentLoaded',()=>{
  const norm=s=>(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().trim();
@@ -548,13 +596,14 @@ document.addEventListener('DOMContentLoaded',()=>{
  document.querySelectorAll('[data-portal-panel]').forEach(panel=>{
   const form=panel.querySelector('[data-portal-form]'), query=form.querySelector('[data-portal-query]'), fields=[...form.querySelectorAll('[data-portal-field]')], cards=[...panel.querySelectorAll('[data-portal-item]')];
   cards.forEach(c=>{if(c.dataset.portalCategory==='upcoming'&&c.dataset.portalEnd&&c.dataset.portalEnd<today)c.dataset.portalCategory='archive';});
-  const update=()=>{let count=0;const q=norm(query.value);cards.forEach(c=>{
+  let limit=32;const more=panel.querySelector('[data-portal-more]');
+  const update=()=>{let count=0,registryCount=0;const q=norm(query.value);cards.forEach(c=>{
    const hay=norm(c.textContent+' '+Object.values(c.dataset).join(' '));
-   const ok=q.split(/\s+/).every(word=>hay.includes(word))&&fields.every(f=>{if(!f.value)return true;const k=f.dataset.portalField;const values=(c.getAttribute('data-portal-'+k)||'').split('|');return values.includes(f.value)||(k==='surface'&&f.value==='Arena'&&values.some(v=>v.startsWith('Arena')));});
-   c.hidden=!ok;if(ok)count++;
-  });panel.querySelector('[data-portal-count]').textContent=count+' resultados de '+cards.length;panel.querySelector('[data-portal-empty]').hidden=count!==0;};
+   const ok=q.split(/\s+/).every(word=>hay.includes(word))&&fields.every(f=>{if(!f.value)return true;const k=f.dataset.portalField;const values=(c.getAttribute('data-portal-'+k)||'').split('|');return values.includes(f.value)||(k==='surface'&&f.value==='Arena'&&values.some(v=>v.startsWith('Arena')))||(k==='surface'&&f.value==='Piedras'&&values.some(v=>v.includes('piedras')||v==='Roca'));});
+   if(ok)count++;if(ok&&c.dataset.portalRegistry==='yes')registryCount++;c.hidden=!ok||(c.dataset.portalRegistry==='yes'&&registryCount>limit);
+  });panel.querySelector('[data-portal-count]').textContent=count+' resultados de '+cards.length;panel.querySelector('[data-portal-empty]').hidden=count!==0;if(more){more.hidden=registryCount<=limit;more.textContent='Mostrar más registros ('+Math.min(limit,registryCount)+' de '+registryCount+')';}};
   const islandField=fields.find(f=>f.dataset.portalField==='island');if(islandField){const requested=new URLSearchParams(location.search).get('isla');if([...islandField.options].some(o=>o.value===requested))islandField.value=requested;}
-  form.addEventListener('input',update);form.addEventListener('change',update);form.addEventListener('submit',e=>e.preventDefault());form.addEventListener('reset',()=>setTimeout(update,0));update();
+  const reset=()=>{limit=32;update();};form.addEventListener('input',reset);form.addEventListener('change',reset);form.addEventListener('submit',e=>e.preventDefault());form.addEventListener('reset',()=>setTimeout(reset,0));if(more)more.addEventListener('click',()=>{limit+=32;update();});update();
  });
 });
 </script>'''
@@ -564,7 +613,7 @@ home_featured_title='Campeonatos que seguimos.' if editorial_events() else 'Últ
 home=f'''<section class="hero"><img class="hero-photo" src="assets/img/hero.webp" alt="Una ola rompe en El Confital, Gran Canaria" fetchpriority="high" width="1800" height="1197"><div class="container hero-content"><p class="eyebrow">SURF ISLAS CANARIAS</p><h1>EL ATLÁNTICO<br>SE VIVE AQUÍ<span>.</span></h1><p>Olas, viento y una comunidad que mira al mar.<br>Descubre el surf de nuestras islas.</p><div class="actions">{button('spots.html','Explorar spots','orange')}{button('prevision.html','Consultar previsión','glass')}</div></div><div class="hero-caption container"><span>EL CONFITAL · GRAN CANARIA</span><span>28° N · 15° O</span></div></section>
 <section class="container reyes-destacado" aria-labelledby="reyes-titulo"><div class="reyes-copy"><p class="eyebrow">Próximo sorteo · Gran Canaria</p><h2 id="reyes-titulo">Sorteo de Reyes 2027<span>.</span></h2><p class="reyes-premio">50 € <span>en un vale regalo</span></p><p>Un tatuaje de 7 × 7 cm de estilo lineal, en colaboración con <a href="https://www.instagram.com/salai_333/" target="_blank" rel="noopener noreferrer">@salai_333</a>.</p><p class="reyes-fecha">Resultado previsto: 6 de enero de 2027.</p><div class="actions"><a class="button orange" href="sorteo-reyes-2027.html">Ver sorteo y bases</a></div><p class="reyes-aviso">Consulta la publicación oficial en Instagram.</p></div><a class="reyes-cartel" href="sorteo-reyes-2027.html" aria-label="Ver sorteo de Reyes y bases"><img src="assets/img/sorteo-reyes-2027/cartel-v2.webp" width="800" height="1000" alt="Cartel del sorteo de Reyes: vale de 50 euros para tatuaje lineal de 7 por 7 cm en Gran Canaria, con @salai_333" loading="lazy" decoding="async"></a></section>
 <div class="quick-nav container"><a href="islas.html"><strong>08</strong><span>Islas para descubrir</span></a><a href="modalidades.html"><strong>{len(D["sports"]):02d}</strong><span>Formas de vivir el mar</span></a><a href="spots.html"><strong>{len(D['spots'])}</strong><span>Spots deportivos</span></a><a href="eventos.html"><strong>Agenda</strong><span>Encuentra la próxima cita</span></a></div>
-<section class="section container">{heading('UN ARCHIPIÉLAGO. MUCHAS FORMAS DE SENTIRLO.','Elige tu isla.',('islas.html','Ver las ocho islas'))}{island_grid()}<div class="actions">{button('litoral.html',str(len(COASTAL)+len(EXTRA_COAST))+' playas, calas y lugares del litoral','outline')}</div></section>
+<section class="section container">{heading('UN ARCHIPIÉLAGO. MUCHAS FORMAS DE SENTIRLO.','Elige tu isla.',('islas.html','Ver las ocho islas'))}{island_grid()}<div class="actions">{button('litoral.html',str(len(OFFICIAL_ENTRIES))+' playas y zonas de baño del catálogo oficial','outline')}</div></section>
 <section class="section section-pale"><div class="container">{heading('EN EL RADAR',home_featured_title,('eventos.html','Explorar la agenda'))}<div class="championship-grid">{''.join(event_card(e) for e in home_featured[:4])}</div><div class="actions">{button('eventos.html','Ver calendario completo','outline')}{button('blog.html','Últimas noticias','primary')}</div></div></section>
 <section class="section container">{heading('SURF. BODYBOARD. VIENTO.','Encuentra tu manera.',('modalidades.html','Todas las modalidades'))}<div class="sport-band">{''.join(f'<a href="modalidades.html#{s["id"]}"><span>{s["tag"]}</span><h3>{s["name"]}</h3></a>' for s in D['sports'][:6])}</div></section>
 <section class="section container split-about"><div>{image('instagram-brand.png','Identidad de Surf Islas Canarias','brand-poster')}</div><div><p class="eyebrow">DESDE LAS ISLAS, PARA SU COMUNIDAD</p><h2>Más que una previsión.<br>Una forma de conectar.</h2><p>Compartimos spots, eventos, imágenes y cultura del mar con una mirada canaria, cercana y respetuosa. Surf Islas Canarias conecta la comunicación deportiva con los proyectos de ANSA.</p><div class="actions">{button('about.html','Conoce Surf Islas Canarias','outline')}<a class="underlink" href="contact.html">Colabora con la comunidad</a></div></div></section>'''
@@ -585,7 +634,7 @@ page('spots.html','Spots y mapa',body,'Busca spots de surf, bodyboard y deportes
 coast_kinds=sorted({c['kind'] for c in COASTAL})
 coast_options=''.join(f'<option value="{esc(k)}">{esc(k)}</option>' for k in coast_kinds)
 coast_filters=f'<form id="coast-filters" class="filter-bar coast-filters" hidden role="search" aria-label="Filtrar el litoral"><label>Buscar lugar<input id="coast-search" type="search" placeholder="Papagayo, Timijiraque…"></label><label>Isla<select id="coast-island"><option value="">Todas las islas</option>{select_options(D["islands"])}</select></label><label>Tipo de lugar<select id="coast-kind"><option value="">Todos los tipos</option>{coast_options}</select></label><button class="button outline" type="reset">Limpiar</button></form>'
-coast_summary=''.join(f'<a href="islas/{i["id"]}/spots-y-playas.html">{esc(i["name"])} <strong>{sum(c["island"]==i["id"] for c in COASTAL)+sum(x[0]==i["id"] for x in EXTRA_COAST)}</strong></a>' for i in D['islands'])
+coast_summary=''.join(f'<a href="islas/{i["id"]}/spots-y-playas.html">{esc(i["name"])} <strong>{sum(x[3]==i["id"] for x in OFFICIAL_ENTRIES)}</strong></a>' for i in D['islands'])
 coastal_body=intro('DIRECTORIO DEL LITORAL CANARIO','Playas, calas y costa de las ocho islas.','Explora lugares costeros reales, diferenciados de las fichas deportivas. Las fotografías identifican el lugar indicado y citan la fuente y el autor.')+f'<section class="section container"><div class="actions">{button("spots.html","Ver spots deportivos","primary")}{button("spots.html#mapa-playas","Mapa de playas de Canarias","outline")}</div><nav class="chip-list coast-island-links" aria-label="Guías costeras por isla">{coast_summary}</nav>{coast_filters}<p id="coast-count" class="result-count" aria-live="polite">{len(COASTAL)} lugares costeros documentados</p><div id="coast-results">{coast_cards()}</div><p id="coast-empty" class="info-panel" hidden>No hay lugares con esos filtros.</p><p class="editorial-note">La clasificación describe el tipo de litoral, no una recomendación para bañarse o practicar deporte. Comprueba los avisos oficiales, los accesos y las condiciones del mar.</p></section>'
 coastal_body=coastal_body.replace(coast_filters,'').replace(f'<p id="coast-count" class="result-count" aria-live="polite">{len(COASTAL)} lugares costeros documentados</p><div id="coast-results">{coast_cards()}</div><p id="coast-empty" class="info-panel" hidden>No hay lugares con esos filtros.</p>',coast_portal(None,coast_cards()+extra_coast_cards(None)))
 page('litoral.html','Playas, calas y piscinas naturales de Canarias',coastal_body,'Directorio de playas, calas, piscinas naturales, puertos y litoral de las ocho Islas Canarias, con fotografías reales, fuentes, enlaces cartográficos y filtros.','spots.html')
