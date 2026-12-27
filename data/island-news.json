@@ -2114,5 +2114,37 @@
     "eventDateLabel": "4 enero–1 febrero 2027 · cuatro turnos",
     "reviewed": "2026-12-27",
     "verification": "official"
+  },
+  {
+    "island": "fuerteventura",
+    "date": null,
+    "title": "IWO anuncia formación de instructores de wingfoil en Corralejo en abril de 2027",
+    "text": "IWO programa en FuerteActive (Corralejo) cinco jornadas y 40 horas de formación de instructores de wingfoil del 1 al 5 de abril de 2027, en inglés y con Guido Ruzzenenti como examinador. El módulo presencial requiere 18 años, nivel IWO 3N o equivalente, primeros auxilios y RCP vigentes (presenciales, máximo dos años) y dominio del idioma del curso. Módulo en línea: 299 USD; presencial: 940 USD (1.239 USD en total). La ficha de reserva muestra 2 de 8 personas inscritas a la fecha de consulta; sin plazo de cierre publicado. Calendario IWO: https://www.iwointl.com/instructor-courses/. No es una competición.",
+    "url": "https://www.iwointl.com/booking-fuerteactive-kitesurf-april-2027/",
+    "publisher": "International Wingfoil Organization (IWO)",
+    "eventId": "iwo-wingfoil-fuerteactive-abril-2027",
+    "sports": [
+      "wingfoil"
+    ],
+    "eventDateLabel": "1–5 abril 2027",
+    "type": "Clínica / formación",
+    "reviewed": "2026-12-27",
+    "verification": "official"
+  },
+  {
+    "island": "fuerteventura",
+    "date": null,
+    "title": "IKO programa formación de asistentes e instructores de kitesurf en Corralejo",
+    "text": "En la ficha profesional de IKO de FuerteActive figura un curso de asistente de kitesurf con Eusebi Laudes del 1 al 5 de abril de 2027, en Corralejo. La tarifa anunciada es de 610 USD más 199 USD de formación en línea. No consta plazo de cierre, disponibilidad ni requisitos específicos del curso de asistente en esta ficha. No es una competición. IKO anuncia en FuerteActive, Corralejo, el curso presencial de instructor de kitesurf del 7 al 11 de abril de 2027 con Guido Ruzzenenti, cinco días y 40 horas, máximo ocho participantes. Requiere 18 años, certificación de asistente o reserva de ese curso, preparación en línea y primeros auxilios vigentes. Tarifas anunciadas: 979 USD presencial y 329 USD en línea. La página ofrece reserva, sin plazo de cierre ni plazas restantes verificadas. No es una competición.",
+    "url": "https://www.ikointl.com/node/595773",
+    "publisher": "International Kiteboarding Organization (IKO)",
+    "eventId": "iko-instructor-fuerteactive-abril-2027",
+    "sports": [
+      "kitesurf"
+    ],
+    "eventDateLabel": "1–5 abril (asistentes) y 7–11 abril (instructores) de 2027",
+    "type": "Clínica / formación",
+    "reviewed": "2026-12-27",
+    "verification": "official"
   }
 ]

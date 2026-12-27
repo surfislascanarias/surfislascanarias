@@ -1066,6 +1066,21 @@
       "fallback": "editorial/cancanaria-adventure-week-sup-2027.svg",
       "preview": null,
       "own": null
+    },
+    "iwo-wingfoil-fuerteactive-abril-2027": {
+      "fallback": "editorial/iwo-wingfoil-fuerteactive-abril-2027.svg",
+      "preview": null,
+      "own": null
+    },
+    "iko-asistente-fuerteactive-abril-2027": {
+      "fallback": "editorial/iko-asistente-fuerteactive-abril-2027.svg",
+      "preview": null,
+      "own": null
+    },
+    "iko-instructor-fuerteactive-abril-2027": {
+      "fallback": "editorial/iko-instructor-fuerteactive-abril-2027.svg",
+      "preview": null,
+      "own": null
     }
   },
   "news": {
@@ -1953,6 +1968,16 @@
     },
     "224105531b64e60a": {
       "fallback": "editorial/news-224105531b64e60a.svg",
+      "preview": null,
+      "own": null
+    },
+    "0f52cad318992b20": {
+      "fallback": "editorial/news-0f52cad318992b20.svg",
+      "preview": null,
+      "own": null
+    },
+    "b2fb68fd1e933a41": {
+      "fallback": "editorial/news-b2fb68fd1e933a41.svg",
       "preview": null,
       "own": null
     }
