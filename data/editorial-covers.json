@@ -1061,6 +1061,11 @@
       "fallback": "editorial/dieter-intro-wave-tenerife-agosto-2027.svg",
       "preview": null,
       "own": null
+    },
+    "cancanaria-adventure-week-sup-2027": {
+      "fallback": "editorial/cancanaria-adventure-week-sup-2027.svg",
+      "preview": null,
+      "own": null
     }
   },
   "news": {
@@ -1943,6 +1948,11 @@
     },
     "3efb97e267853636": {
       "fallback": "editorial/news-3efb97e267853636.svg",
+      "preview": null,
+      "own": null
+    },
+    "224105531b64e60a": {
+      "fallback": "editorial/news-224105531b64e60a.svg",
       "preview": null,
       "own": null
     }
