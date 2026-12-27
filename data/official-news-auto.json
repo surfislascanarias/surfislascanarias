@@ -1,6 +1,39 @@
 [
   {
     "island": "tenerife",
+    "date": "2026-12-15",
+    "title": "Luis Díaz y Lucía Machado conquistan el Open LPA Surf CITY PRO 2026",
+    "text": "",
+    "url": "https://fcsurf.es/noticias/resultados-campeonatos/luis-diaz-y-lucia-machado-conquistan-el-open-lpa-surf-city-pro-2026/",
+    "publisher": "Federación Canaria de Surfing",
+    "type": "Titular oficial",
+    "sports": [
+      "bodyboard",
+      "surf"
+    ],
+    "eventDateLabel": "Consultar la publicación original",
+    "reviewed": "2026-12-27",
+    "verification": "official",
+    "automatic": true
+  },
+  {
+    "island": "gran-canaria",
+    "date": "2026-12-14",
+    "title": "Díaz y Machado, ganadores del Open LPA Surf City 2026",
+    "text": "",
+    "url": "https://surfing.es/diaz-y-machado-ganadores-del-open-lpa-surf-city-2026/",
+    "publisher": "Federación Española de Surfing",
+    "type": "Titular oficial",
+    "sports": [
+      "surf"
+    ],
+    "eventDateLabel": "Consultar la publicación original",
+    "reviewed": "2026-12-27",
+    "verification": "official",
+    "automatic": true
+  },
+  {
+    "island": "tenerife",
     "date": "2026-12-14",
     "title": "Airam David Martín Rodríguez, campeón de España SUB14 de Bodyboard en Las Conchas",
     "text": "",
@@ -28,6 +61,22 @@
     ],
     "eventDateLabel": "Consultar la publicación original",
     "reviewed": "2026-12-22",
+    "verification": "official",
+    "automatic": true
+  },
+  {
+    "island": "tenerife",
+    "date": "2026-12-10",
+    "title": "El Spring Surfest Las Américas Pro cierra su novena edición con más de 300 deportistas internacionales",
+    "text": "",
+    "url": "https://surfing.es/spring-surfest-las-americas-pro-cierra-novena-edicion-mas-de-300-deportistas/",
+    "publisher": "Federación Española de Surfing",
+    "type": "Titular oficial",
+    "sports": [
+      "surf"
+    ],
+    "eventDateLabel": "Consultar la publicación original",
+    "reviewed": "2026-12-27",
     "verification": "official",
     "automatic": true
   },
