@@ -3,9 +3,9 @@ on:
   workflow_dispatch:
     inputs:
       modo:
-        description: 'Prueba de lectura sin publicar o recuento provisional de la publicación oficial'
+        description: 'Prueba, recuento y métricas, o cierre privado cifrado tras finalizar'
         type: choice
-        options: [prueba, recuento]
+        options: [prueba, recuento, cierre]
         default: prueba
         required: true
   schedule:
@@ -21,14 +21,27 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
-      - name: Contar sin publicar ni guardar datos personales
+      - name: Fecha de Canarias (invierno)
+        id: fecha
+        run: echo "dia=$(date -u +%F)" >> "$GITHUB_OUTPUT"
+      - name: Recuperar referencia estadística agregada
+        if: inputs.modo != 'prueba'
+        uses: actions/cache@v4
+        continue-on-error: true
+        with:
+          path: ${{ runner.temp }}/reyes-metrics-baseline.json
+          key: reyes-metrics-v1-${{ steps.fecha.outputs.dia }}
+          restore-keys: reyes-metrics-v1-
+      - name: Contar y medir sin publicar
         env:
           INSTAGRAM_ACCESS_TOKEN: ${{ secrets.INSTAGRAM_ACCESS_TOKEN }}
+          SORTEO_EXPORT_KEY: ${{ secrets.SORTEO_EXPORT_KEY }}
           MODO: ${{ inputs.modo || 'recuento' }}
         shell: bash
         run: |
           python3 - <<'PY'
-          import os, re, json, http.client, sys
+          import os, re, json, http.client, sys, hashlib, hmac, subprocess, tempfile
+          from pathlib import Path
           from datetime import datetime, timezone
           from urllib.parse import urlencode, urlsplit
           
@@ -92,9 +105,10 @@ jobs:
                   return None
           
           def count(comments, opened):
-              totals = dict(total=0, in_time=0, repeated=0, rejected=0, outside=0, unavailable=0, provisional=0, unique=0)
+              totals = dict(total=0, in_time=0, repeated=0, rejected=0, outside=0, unavailable=0, provisional=0, unique=0, separate=0, support=0)
               seen_ids, pairs, people = set(), set(), set()
-              entries = []
+              rows, entries = [], []
+              descriptions = {}
               for c in comments:
                   if not isinstance(c, dict) or not c.get("id"):
                       fail("Comentario sin identificador; recuento incompleto.")
@@ -116,33 +130,43 @@ jobs:
                   author = c.get("from") or {}
                   username = str(author.get("username") or "").lower()
                   uid = str(author.get("id") or username)
-                  if not username or not uid:
+                  content = c.get("text")
+                  if not username or not uid or not isinstance(content, str):
                       totals["unavailable"] += 1
                       continue
-                  content = c.get("text") or ""
-                  if not isinstance(content, str):
-                      totals["unavailable"] += 1
+                  if username in {OWNER, COLLAB}:
+                      totals["rejected"] += 1
                       continue
-                  mentions = {m.lower().rstrip(".") for m in MENTION.findall(content)}
+                  mentions = list(dict.fromkeys(m.lower().rstrip(".") for m in MENTION.findall(content)))
+                  targets = [m for m in mentions if m and m not in {OWNER, COLLAB, username}]
                   words = MENTION.sub("", content)
-                  if username in {OWNER, COLLAB} or len(mentions) != 1 or not any(ch.isalnum() for ch in words):
+                  has_words = any(ch.isalnum() for ch in words)
+                  if has_words and (not mentions or targets):
+                      descriptions.setdefault(uid, []).append((when, cid, content))
+                  rows.append((when, cid, uid, username, content, targets, has_words, bool(mentions)))
+              for when, cid, uid, username, content, targets, has_words, has_mentions in sorted(rows):
+                  if not targets:
+                      totals["support" if has_words and not has_mentions else "rejected"] += 1
+                      continue
+                  if not has_words and uid not in descriptions:
                       totals["rejected"] += 1
                       continue
-                  target = next(iter(mentions))
-                  if not target or target in {OWNER, COLLAB, username}:
-                      totals["rejected"] += 1
-                      continue
-                  entries.append((when, cid, uid, target))
-              for _, _, uid, target in sorted(entries):
-                  k = uid, target
-                  if k in pairs:
+                  target = next((t for t in targets if (uid, t) not in pairs), None)
+                  if not target:
                       totals["repeated"] += 1
                       continue
-                  pairs.add(k)
+                  pairs.add((uid, target))
                   people.add(uid)
-              totals["provisional"] = len(pairs)
+                  separate = not has_words
+                  totals["separate"] += int(separate)
+                  evidence = min(descriptions[uid]) if separate else (when, cid, content)
+                  entries.append(dict(id=cid, uid=uid, username=username, target=target,
+                                      timestamp=when.isoformat(), comment=content,
+                                      description_id=evidence[1], description=evidence[2],
+                                      separate=separate))
+              totals["provisional"] = len(entries)
               totals["unique"] = len(people)
-              return totals
+              return totals, entries
           
           def self_test():
               sample = []
@@ -159,9 +183,19 @@ jobs:
               add(9,"Una ola @amiga",author=OWNER)
               add(10,"Una ola @amiga @amigo")
               sample.append(sample[0])
-              result = count(sample, START)
-              assert result == dict(total=9,in_time=8,repeated=1,rejected=4,outside=1,unavailable=0,provisional=3,unique=2), result
-              print("Prueba con datos ficticios correcta: duplicados, menciones, respuestas y fecha de cierre.")
+              result, entries = count(sample, START)
+              assert result == dict(total=9,in_time=8,repeated=3,rejected=2,outside=1,unavailable=0,provisional=3,unique=2,separate=0,support=0), result
+              sample.clear()
+              add(11,"Una ola y un sol",author="persona")
+              add(12,"@uno",author="persona")
+              add(13,"@dos @tres",author="persona")
+              add(14,"@cuatro",author="persona")
+              add(15,"@uno",author="persona")
+              add(16,"@otro",author="sin_descripcion")
+              result, entries = count(sample, START)
+              assert result["provisional"] == 3 and result["unique"] == 1 and result["separate"] == 3 and result["support"] == 1 and result["repeated"] == 1 and result["rejected"] == 1
+              assert {e["target"] for e in entries} == {"uno","dos","cuatro"}
+              print("Pruebas ficticias correctas: comentarios separados, un voto por comentario, duplicados y plazo.")
           
           def summary(lines):
               with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as f:
@@ -176,6 +210,79 @@ jobs:
                   return match.group(1) if match else None
               except (TypeError, ValueError, AttributeError):
                   return None
+          
+          def optional(path, params):
+              try:
+                  return api(path, params)
+              except SystemExit:
+                  return {}
+          
+          def nonnegative(value):
+              return value if type(value) is int and value >= 0 else None
+          
+          def metric_report(mid, now, totals):
+              p = optional(ACCOUNT, {"fields":"followers_count"})
+              c = optional(ACCOUNT, {"fields":"business_discovery.username(" + COLLAB + "){followers_count}"})
+              m = optional(mid, {"fields":"like_count,comments_count"})
+              metrics = {"Seguidores Surf Islas Canarias":nonnegative(p.get("followers_count")),
+                         "Seguidores Salai Tattoo":nonnegative((c.get("business_discovery") or {}).get("followers_count")),
+                         "Me gusta del Reel":nonnegative(m.get("like_count")),
+                         "Comentarios según Meta":nonnegative(m.get("comments_count")),
+                         "Participaciones provisionales":totals["provisional"]}
+              for name, label in [("reach","Alcance del Reel"),("views","Visualizaciones"),("shares","Compartidos totales"),("saved","Guardados")]:
+                  result = optional(mid+"/insights", {"metric":name})
+                  value = next((x.get("values",[{}])[0].get("value") for x in result.get("data",[]) if x.get("name")==name and x.get("values")),None)
+                  metrics[label] = nonnegative(value)
+              baseline = Path(os.environ["RUNNER_TEMP"])/"reyes-metrics-baseline.json"
+              old = {}
+              try:
+                  old = json.loads(baseline.read_text())
+              except (OSError, ValueError):
+                  pass
+              stamp = now.strftime("%Y-%m-%d")
+              old_metrics = old.get("metrics", {})
+              lines = ["", "### Rendimiento de la campaña", "Comparación con la primera medición disponible de " + str(old.get("date","sin referencia")) + ".", "", "| Métrica | Actual | Variación desde referencia |", "|---|---:|---:|"]
+              for key, value in metrics.items():
+                  prev = old_metrics.get(key)
+                  delta = f"{value-prev:+d}" if type(value) is int and type(prev) is int else "—"
+                  lines.append(f"| {key} | {value if value is not None else 'No disponible'} | {delta} |")
+              lines += ["", "Las cifras son agregadas. Los compartidos no identifican historias ni participantes; permisos de Meta pueden impedir algunas métricas."]
+              summary(lines)
+              if old.get("date") != stamp:
+                  baseline.write_text(json.dumps({"date":stamp,"metrics":metrics}),encoding="utf-8")
+          
+          def export_closure(entries, totals, now):
+              if now < END:
+                  fail("El cierre solo puede ejecutarse desde el 6 de enero a las 00:00 h Canarias.")
+              key = os.environ.get("SORTEO_EXPORT_KEY","")
+              if len(key) < 32 or "\n" in key or "\r" in key:
+                  fail("Configura antes el secreto SORTEO_EXPORT_KEY con una clave aleatoria de al menos 32 caracteres.")
+              if totals["unavailable"]:
+                  fail("Hay datos no verificables. Revisar antes de producir el cierre.")
+              ordered = sorted(entries, key=lambda e:e["id"])
+              digest = hashlib.sha256(json.dumps(ordered, ensure_ascii=False, sort_keys=True, separators=(",",":")).encode()).hexdigest()
+              ranked = sorted(ordered, key=lambda e:hmac.digest(key.encode(), (digest+":"+e["id"]).encode(),"sha256"))
+              people = set()
+              candidates = []
+              for e in ranked:
+                  if e["uid"] not in people:
+                      people.add(e["uid"])
+                      candidates.append(e["username"])
+              payload = dict(publication=OFFICIAL_SHORTCODE,closed_at=now.isoformat(),
+                             snapshot_sha256=digest, totals=totals, algorithm="HMAC-SHA256 sobre huella e ID de comentario; orden ascendente; un candidato por cuenta",
+                             candidates_in_order=candidates,entries=ordered,
+                             note="Orden provisional. Validar manualmente descripción, menciones y requisitos generales; si una entrada no es válida eliminarla y repetir el orden sobre los mismos rangos, sin cambiar la huella ni la clave. Los tres primeros candidatos elegibles son ganador provisional y suplentes.",
+                             ranked_entries=ranked)
+              output = Path(os.environ["RUNNER_TEMP"])/"reyes-cierre.json.gpg"
+              with tempfile.TemporaryDirectory() as td:
+                  plain = Path(td)/"cierre.json"
+                  plain.write_text(json.dumps(payload,ensure_ascii=False,indent=2),encoding="utf-8")
+                  try:
+                      subprocess.run(["gpg","--batch","--yes","--pinentry-mode","loopback","--passphrase-fd","0","--symmetric","--cipher-algo","AES256","--output",str(output),str(plain)],
+                                     input=(key+"\n").encode(),stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL,check=True)
+                  except (OSError, subprocess.CalledProcessError):
+                      fail("No se pudo cifrar el cierre; no se publicarán datos personales.")
+              summary(["", "### Cierre privado generado", "Huella SHA-256 del listado: `"+digest+"`", "Candidatos distintos: "+str(len(candidates)), "Descarga y conserva el primer cierre cifrado; no repitas el sorteo para cambiar el resultado. No se publica ni contacta a nadie."])
           
           def main():
               self_test()
@@ -204,7 +311,9 @@ jobs:
                       fail("No se pudo verificar el acceso de lectura.")
                   summary(["### Conexión y lectura de comentarios verificadas", "No se ha publicado ni modificado contenido. No se han guardado comentarios ni usuarios."])
                   return
-              if mode != "recuento":
+              if mode == "cierre" and now < END:
+                  fail("El plazo aún no ha terminado.")
+              if mode not in {"recuento", "cierre"}:
                   fail("Modo no reconocido.")
               matched = []
               for m in pages(ACCOUNT + "/media", "id,caption,timestamp,media_type,permalink"):
@@ -219,7 +328,7 @@ jobs:
               if len(matched) != 1 or not matched[0][0].isdigit():
                   fail("Se encontraron identificadores ambiguos o inválidos. No se contarán publicaciones equivocadas.")
               mid, opened, marker_ok = matched[0]
-              totals = count(pages(mid+"/comments","id,text,timestamp,from,parent_id"), opened)
+              totals, entries = count(pages(mid+"/comments","id,text,timestamp,from,parent_id"), opened)
               summary(["### Recuento provisional del Sorteo de Reyes 2027",
                        f"Actualizado: {now.strftime('%d/%m/%Y %H:%M')} h Canarias",
                        f"Publicación oficial: https://www.instagram.com/reel/{OFFICIAL_SHORTCODE}/",
@@ -229,14 +338,27 @@ jobs:
                        f"| Comentarios dentro de plazo | {totals['in_time']} |",
                        f"| Participaciones provisionalmente admisibles | {totals['provisional']} |",
                        f"| Participantes únicos provisionales | {totals['unique']} |",
+                       f"| Participaciones con descripción separada | {totals['separate']} |",
+                       f"| Comentarios de descripción sin mención (apoyo) | {totals['support']} |",
                        f"| Menciones repetidas | {totals['repeated']} |",
                        f"| Comentarios fuera de plazo | {totals['outside']} |",
                        f"| Comentarios no conformes al filtro | {totals['rejected']} |",
                        f"| Datos no verificables | {totals['unavailable']} |", "",
-                       "El recuento es orientativo: el filtro no certifica el contenido semántico, cuentas reales, seguimiento, me gusta, historias ni edad. No selecciona ganador. Solo datos agregados; no se guardan ni publican cuentas o comentarios."])
+                       "El recuento es orientativo: el filtro no certifica el contenido semántico, cuentas reales, seguimiento, me gusta, historias ni edad. El resumen solo muestra datos agregados. El cierre manual puede generar un listado cifrado; no se publica ningún nombre."])
+              metric_report(mid, now, totals)
+              if mode == "cierre":
+                  export_closure(entries, totals, now)
               print("Recuento provisional disponible en el resumen de la ejecución.")
           
           if __name__ == "__main__":
               main()
           
           PY
+      - name: Conservar únicamente el cierre cifrado
+        if: inputs.modo == 'cierre'
+        uses: actions/upload-artifact@v4
+        with:
+          name: reyes-cierre-cifrado
+          path: ${{ runner.temp }}/reyes-cierre.json.gpg
+          if-no-files-found: error
+          retention-days: 7
