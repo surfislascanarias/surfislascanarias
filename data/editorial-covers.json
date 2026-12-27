@@ -1041,6 +1041,16 @@
       "fallback": "editorial/wavelovers-enero-2027-4.svg",
       "preview": null,
       "own": null
+    },
+    "wwt-gran-canaria-2027": {
+      "fallback": "editorial/wwt-gran-canaria-2027.svg",
+      "preview": null,
+      "own": null
+    },
+    "wwt-tenerife-2027": {
+      "fallback": "editorial/wwt-tenerife-2027.svg",
+      "preview": null,
+      "own": null
     }
   },
   "news": {
@@ -1903,6 +1913,16 @@
     },
     "87002b150969ae60": {
       "fallback": "editorial/news-87002b150969ae60.svg",
+      "preview": null,
+      "own": null
+    },
+    "ccd8a2fe83031381": {
+      "fallback": "editorial/news-ccd8a2fe83031381.svg",
+      "preview": null,
+      "own": null
+    },
+    "42a0222b1e7bfd6d": {
+      "fallback": "editorial/news-42a0222b1e7bfd6d.svg",
       "preview": null,
       "own": null
     }

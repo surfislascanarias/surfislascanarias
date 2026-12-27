@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-27",
   "brand": {
     "name": "Surf Islas Canarias",
     "instagram": "https://www.instagram.com/surfislascanarias/",
@@ -4112,6 +4112,38 @@
       "text": "Wavelovers Surf House anuncia cuatro semanas de surf en enero de 2027 con base cerca de La Laja: 4–11, 11–18, 18–25 y 25 de enero–1 de febrero. Cada semana incluye siete noches, seis clases grupales con monitor titulado y material de surf. Precio anunciado de 383,25 € por persona en habitación compartida; reserva mediante los enlaces de cada turno, sin plazo de cierre ni plazas comprobadas. Es una oferta de formación recreativa, no una competición.",
       "source": "https://www.waveloverssurfhouse.com/",
       "kind": "dated",
+      "reviewed": "2026-12-27"
+    },
+    {
+      "id": "wwt-gran-canaria-2027",
+      "name": "Gran Canaria World Cup · WWT 2027",
+      "island": "gran-canaria",
+      "sport": "windsurf",
+      "category": "Windsurf de olas · WWT",
+      "start": "2027-07-03",
+      "end": "2027-07-11",
+      "dateLabel": "3–11 julio 2027",
+      "place": "Gran Canaria · sede exacta pendiente",
+      "status": "Fechas anunciadas por WWT · inscripción pendiente",
+      "text": "El cartel original del World Wave Tour, publicado el 21 de diciembre y accesible en la sección de Instagram de su web oficial (https://worldwindsurftour.com/), incluye a Gran Canaria del 3 al 11 de julio de 2027 como prueba de cinco estrellas de windsurf de olas. El gráfico no marca esta parada como TBC. No detalla la sede exacta, las categorías ni el procedimiento o plazo de inscripción.",
+      "source": "https://www.instagram.com/p/DhOmpZ-zdqj/",
+      "kind": "dated",
+      "reviewed": "2026-12-27"
+    },
+    {
+      "id": "wwt-tenerife-2027",
+      "name": "Tenerife World Cup · WWT 2027",
+      "island": "tenerife",
+      "sport": "windsurf",
+      "category": "Windsurf de olas · WWT",
+      "start": null,
+      "end": null,
+      "dateLabel": "31 julio–8 agosto 2027 · TBC",
+      "place": "Tenerife · sede exacta pendiente",
+      "status": "Calendario provisional (TBC) · inscripción pendiente",
+      "text": "El cartel original del World Wave Tour, publicado el 21 de diciembre y accesible en la sección de Instagram de su web oficial (https://worldwindsurftour.com/), incluye a Tenerife como prueba de cuatro estrellas de windsurf de olas entre el 31 de julio y el 8 de agosto de 2027. Las fechas aparecen expresamente como TBC. Sede exacta, categorías, inscripción y plazos pendientes.",
+      "source": "https://www.instagram.com/p/DhOmpZ-zdqj/",
+      "kind": "provisional",
       "reviewed": "2026-12-27"
     }
   ],

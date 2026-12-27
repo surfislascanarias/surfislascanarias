@@ -1,5 +1,37 @@
 [
   {
+    "island": "tenerife",
+    "date": "2026-12-21",
+    "title": "Tenerife figura en el Dream Tour 2027 con fechas TBC",
+    "text": "El cartel original del World Wave Tour, publicado el 21 de diciembre y accesible en la sección de Instagram de su web oficial (https://worldwindsurftour.com/), incluye a Tenerife como prueba de cuatro estrellas de windsurf de olas entre el 31 de julio y el 8 de agosto de 2027. Las fechas aparecen expresamente como TBC. Sede exacta, categorías, inscripción y plazos pendientes.",
+    "url": "https://www.instagram.com/p/DhOmpZ-zdqj/",
+    "publisher": "World Wave Tour (@world_wave_tour)",
+    "type": "Calendario provisional",
+    "eventId": "wwt-tenerife-2027",
+    "sports": [
+      "windsurf"
+    ],
+    "eventDateLabel": "31 julio–8 agosto 2027 · TBC",
+    "reviewed": "2026-12-27",
+    "verification": "official"
+  },
+  {
+    "island": "gran-canaria",
+    "date": "2026-12-21",
+    "title": "Gran Canaria figura en el Dream Tour 2027 de windsurf de olas",
+    "text": "El cartel original del World Wave Tour, publicado el 21 de diciembre y accesible en la sección de Instagram de su web oficial (https://worldwindsurftour.com/), incluye a Gran Canaria del 3 al 11 de julio de 2027 como prueba de cinco estrellas de windsurf de olas. El gráfico no marca esta parada como TBC. No detalla la sede exacta, las categorías ni el procedimiento o plazo de inscripción.",
+    "url": "https://www.instagram.com/p/DhOmpZ-zdqj/",
+    "publisher": "World Wave Tour (@world_wave_tour)",
+    "type": "Calendario anunciado",
+    "eventId": "wwt-gran-canaria-2027",
+    "sports": [
+      "windsurf"
+    ],
+    "eventDateLabel": "3–11 julio 2027",
+    "reviewed": "2026-12-27",
+    "verification": "official"
+  },
+  {
     "island": "gran-canaria",
     "date": "2026-12-18",
     "title": "Las Canteras anuncia una jornada navideña de surf y comunidad",
