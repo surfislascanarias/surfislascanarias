@@ -193,7 +193,7 @@ def place_cards(i,kinds=None):
         if coastal:
             spot_link=''.join(f'<a class="underlink" href="spots/{sid}.html">Ficha deportiva: {esc(next(s["name"] for s in D["spots"] if s["id"]==sid))}</a>' for sid in coastal['spots'])
         kind_label=f'<div class="card-meta"><span class="tag">{esc(coastal["kind"])}</span></div><p class="micro">{"Litoral · ficha deportiva relacionada" if coastal["spots"] else "Lugar costero · no catalogado como spot"}</p>' if coastal and kind=='Costa' else ''
-        cards.append(f'<article class="destination-card destination-place" data-place-key="{esc(name)}"><figure class="destination-place-photo"><img src="assets/img/{esc(p["path"])}" alt="{esc(p.get("alt",name))}" width="{p["width"]}" height="{p["height"]}" loading="lazy" decoding="async"></figure><div class="destination-place-copy">{kind_label}<h3>{esc(name)}</h3><p>{esc(desc)}</p><a class="underlink" href="{esc(url)}" target="_blank" rel="noopener noreferrer">Localizar en el mapa <span aria-hidden="true">↗</span></a>{spot_link}</div></article>')
+        cards.append(f'<article class="destination-card destination-place" data-place-key="{esc(name)}"{coast_attrs(coastal) if coastal and kind=="Costa" else ""}><figure class="destination-place-photo"><img src="assets/img/{esc(p["path"])}" alt="{esc(p.get("alt",name))}" width="{p["width"]}" height="{p["height"]}" loading="lazy" decoding="async"></figure><div class="destination-place-copy">{kind_label}<h3>{esc(name)}</h3>{coast_meta_line(coastal) if coastal and kind=="Costa" else ""}<p>{esc(desc)}</p><a class="underlink" href="{esc(url)}" target="_blank" rel="noopener noreferrer">Localizar en el mapa <span aria-hidden="true">↗</span></a>{spot_link}</div></article>')
     return f'<div class="destination-grid">{"".join(cards)}</div>'
 
 def island_subpage(i,slug,label,desc,content):
@@ -464,6 +464,9 @@ def coast_attrs(c):
     m,s=COAST_META.get(c['name'],('Sin verificar','Sin verificar'))
     sports='|'.join(sorted({sp for x in D['spots'] if x['id'] in c['spots'] for sp in x['sports']}))
     return portal_attrs(kind=c['kind'],surface=s,town=m,sports=sports,island=c['island'])
+def coast_meta_line(c):
+    m,s=COAST_META.get(c['name'],('Sin verificar','Sin verificar'))
+    return f'<p class="micro">{esc(m)} · {esc(s)}</p>'
 def extra_coast_cards(i):
     cards=[]
     for k,n,m,t,s,u in EXTRA_COAST:
@@ -648,7 +651,7 @@ for i in D['islands']:
     visit=f'<p class="island-sub-lead">{esc(g["intro"])}</p><h2>Lugares imprescindibles</h2>{place_cards(i,{"Cultura"})}<div class="destination-planning island-practical"><article class="info-panel"><h3>Recomendaciones</h3><p>{esc(g["tip"])}</p>{source("https://www.holaislascanarias.com/","Turismo oficial de Canarias")}</article><article class="info-panel"><h3>Sabores locales</h3><p>{esc(g["food"])}</p>{source("https://www.holaislascanarias.com/directorio-de-servicios/","Directorio turístico oficial")}</article></div>'
     sport_cards=''.join(spot_card(s) for s in spots)
     sports_section=f'<div class="spot-grid">{sport_cards}</div>' if sport_cards else ('<p class="micro">Las fichas deportivas están enlazadas desde las tarjetas del litoral y del entorno natural. También puedes usar el directorio.</p>' if spots else '<p class="info-panel">Todavía no hay fichas deportivas verificadas de esta isla. Consulta profesionales locales antes de practicar actividades en el mar.</p>')
-    beaches=f'<p class="island-sub-lead">{esc(g["sea"])}</p><div class="actions island-sub-actions">{button("prevision.html?spot="+forecast_id,"Consultar previsión marítima","primary")}{button("spots.html?isla="+i["id"],"Spots deportivos y mapa","outline")}{button("litoral.html?isla="+i["id"],"Directorio del litoral","outline")}</div><h2>Playas, calas y litoral</h2>{coast_cards(i["id"])}{extra_coast_cards(i["id"])}<h2>Spots deportivos de la guía</h2>{sports_section}<p class="micro">Los lugares de visita no son necesariamente spots deportivos ni zonas seguras para el baño. Consulta condiciones, accesos y avisos oficiales.</p>'
+    beaches=f'<p class="island-sub-lead">{esc(g["sea"])}</p><div class="actions island-sub-actions">{button("prevision.html?spot="+forecast_id,"Consultar previsión marítima","primary")}{button("spots.html?isla="+i["id"],"Spots deportivos y mapa","outline")}{button("litoral.html?isla="+i["id"],"Directorio del litoral","outline")}</div><h2>Playas, calas y litoral</h2>{place_cards(i,{"Costa"})}{coast_cards(i["id"],extra_only=True)}{extra_coast_cards(i["id"])}<h2>Spots deportivos de la guía</h2>{sports_section}<p class="micro">Los lugares de visita no son necesariamente spots deportivos ni zonas seguras para el baño. Consulta condiciones, accesos y avisos oficiales.</p>'
     local_articles=[a for a in articles if ARTICLE_ISLANDS.get(a[0])==i['id']]
     news_cards=''.join(f'<article class="news-card">{article_cover(slug,title,im)}<div><p class="eyebrow">{tag} · ARCHIVO EDITORIAL</p><h2><a href="articulos/{slug}.html">{title}</a></h2><p>{txt}</p><a class="underlink" href="articulos/{slug}.html">Leer artículo</a></div></article>' for slug,tag,title,txt,im in local_articles)
     news_cards=''.join(verified_news_card(n) for n in sorted(ISLAND_NEWS,key=editorial_news_order) if n['island']==i['id'])+news_cards
