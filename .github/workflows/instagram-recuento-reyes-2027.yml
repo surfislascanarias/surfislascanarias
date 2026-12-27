@@ -278,10 +278,16 @@ jobs:
                   plain = Path(td)/"cierre.json"
                   plain.write_text(json.dumps(payload,ensure_ascii=False,indent=2),encoding="utf-8")
                   try:
-                      subprocess.run(["gpg","--batch","--yes","--pinentry-mode","loopback","--passphrase-fd","0","--symmetric","--cipher-algo","AES256","--output",str(output),str(plain)],
-                                     input=(key+"\n").encode(),stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL,check=True)
-                  except (OSError, subprocess.CalledProcessError):
-                      fail("No se pudo cifrar el cierre; no se publicarán datos personales.")
+                      common = ["gpg","--homedir",td,"--batch","--yes","--no-symkey-cache","--pinentry-mode","loopback","--passphrase-fd","0"]
+                      subprocess.run(common+["--symmetric","--cipher-algo","AES256","--output",str(output),str(plain)],
+                                     input=(key+"\n").encode(),stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL,check=False)
+                      check = subprocess.run(common+["--decrypt",str(output)],input=(key+"\n").encode(),
+                                             stdout=subprocess.PIPE,stderr=subprocess.DEVNULL,check=True)
+                      if not hmac.compare_digest(check.stdout,plain.read_bytes()):
+                          raise ValueError("Verificación del cifrado fallida")
+                  except (OSError, ValueError, subprocess.CalledProcessError):
+                      output.unlink(missing_ok=True)
+                      fail("No se pudo cifrar y verificar el cierre; no se publicarán datos personales.")
               summary(["", "### Cierre privado generado", "Huella SHA-256 del listado: `"+digest+"`", "Candidatos distintos: "+str(len(candidates)), "Descarga y conserva el primer cierre cifrado; no repitas el sorteo para cambiar el resultado. No se publica ni contacta a nadie."])
           
           def main():
