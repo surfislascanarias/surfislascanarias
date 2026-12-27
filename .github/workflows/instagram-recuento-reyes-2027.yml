@@ -26,7 +26,7 @@ jobs:
         run: echo "dia=$(date -u +%F)" >> "$GITHUB_OUTPUT"
       - name: Recuperar referencia estadística agregada
         if: inputs.modo != 'prueba'
-        uses: actions/cache@v4
+        uses: actions/cache@v5
         continue-on-error: true
         with:
           path: ${{ runner.temp }}/reyes-metrics-baseline.json
@@ -362,7 +362,7 @@ jobs:
           PY
       - name: Conservar únicamente el cierre cifrado
         if: inputs.modo == 'cierre'
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v6
         with:
           name: reyes-cierre-cifrado
           path: ${{ runner.temp }}/reyes-cierre.json.gpg
