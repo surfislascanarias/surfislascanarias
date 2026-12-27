@@ -4245,6 +4245,40 @@
       "island": "fuerteventura",
       "kind": "dated",
       "reviewed": "2026-12-27"
+    },
+    {
+      "id": "fronton-king-2027",
+      "name": "Gran Canaria Frontón King 2027",
+      "island": "gran-canaria",
+      "sport": "bodyboard",
+      "category": "Bodyboard · masculino Prime / gran final júnior masculina",
+      "start": "2027-10-15",
+      "end": "2027-10-30",
+      "dateLabel": "15–30 octubre 2027 · periodo de espera",
+      "place": "El Frontón · Gáldar",
+      "status": "Calendario oficial IBC · inscripciones pendientes",
+      "text": "El IBC anuncia el cierre de su circuito 2027 en El Frontón. La prueba masculina es Prime Series y la júnior masculina acoge la gran final mundial (32 plazas máximas según la ficha). Check-in y briefing el 14 de octubre a las 09:00. El programa de mangas, las condiciones de inscripción y los plazos todavía no están publicados.",
+      "source": "https://ibcworldtour.com/events/6b1d45e27119d9a138147e2c",
+      "kind": "dated",
+      "reviewed": "2026-12-27",
+      "editorialNote": "Calendario oficial publicado el 27 de diciembre de 2026: https://ibcworldtour.com/news/ibc-world-tour-2027-calendar-all-together-one-tour. Ventana anunciada, no días definitivos de mangas."
+    },
+    {
+      "id": "arucas-bodyboard-festival-2027",
+      "name": "Arucas Bodyboard Festival 2027",
+      "island": "gran-canaria",
+      "sport": "bodyboard",
+      "category": "Bodyboard · Rising Series / masculino, femenino, júnior M/F y Dropknee",
+      "start": null,
+      "end": null,
+      "dateLabel": "19–27 marzo 2027 · provisional (TBC)",
+      "place": "Arucas · sede concreta pendiente",
+      "status": "Fechas por confirmar (TBC) · inscripciones pendientes",
+      "text": "Nueva cita Rising Series del circuito IBC, prevista del 19 al 27 de marzo con check-in tentativo el 18. La ficha individual incluye categorías masculina y femenina, júnior masculina y femenina y Dropknee; sustituye al Grom King Pro como clasificatoria júnior masculina en Gran Canaria. El comunicado general no menciona Dropknee, que sí figura en la ficha. Fechas, sede concreta, programa y condiciones de inscripción pendientes; la inscripción aún no ha abierto.",
+      "source": "https://ibcworldtour.com/events/6b1d5794c3887eff2a2b1ed8",
+      "kind": "provisional",
+      "reviewed": "2026-12-27",
+      "editorialNote": "La ficha IBC está marcada Dates TBC; calendario general publicado el 27 de diciembre de 2026: https://ibcworldtour.com/news/ibc-world-tour-2027-calendar-all-together-one-tour."
     }
   ],
   "forecastLocations": [

@@ -1081,6 +1081,16 @@
       "fallback": "editorial/iko-instructor-fuerteactive-abril-2027.svg",
       "preview": null,
       "own": null
+    },
+    "fronton-king-2027": {
+      "fallback": "editorial/fronton-king-2027.svg",
+      "preview": null,
+      "own": null
+    },
+    "arucas-bodyboard-festival-2027": {
+      "fallback": "editorial/arucas-bodyboard-festival-2027.svg",
+      "preview": null,
+      "own": null
     }
   },
   "news": {
@@ -1978,6 +1988,11 @@
     },
     "b2fb68fd1e933a41": {
       "fallback": "editorial/news-b2fb68fd1e933a41.svg",
+      "preview": null,
+      "own": null
+    },
+    "273c257b8d4a3e39": {
+      "fallback": "editorial/news-273c257b8d4a3e39.svg",
       "preview": null,
       "own": null
     }
