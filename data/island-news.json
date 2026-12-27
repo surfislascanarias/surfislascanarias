@@ -2001,5 +2001,38 @@
     "eventDateLabel": "31 diciembre 2026 · 11:00",
     "reviewed": "2026-12-26",
     "verification": "official"
+  },
+  {
+    "island": "tenerife",
+    "date": null,
+    "title": "Ripstar programa dos semanas de kitesurf y wingfoil en El Médano",
+    "text": "Ripstar programa dos semanas de kitesurf y wingfoil en El Médano para iniciación y nivel experimentado, con clases opcionales y grupos de aproximadamente 10–15 participantes. Edad mínima de 18 años, salvo menores acompañados por progenitor o tutor. El paquete se anuncia desde 1.199 € por persona; la asociación neerlandesa Nederlandse Kitesurf Vereniging recoge ambas fechas en su agenda. Reserva desde la web de Ripstar; no constan plazo de cierre ni disponibilidad por turno. No es una competición.",
+    "url": "https://ripstar.nl/kitesurfen/volwassenen/kitetrip-tenerife/",
+    "publisher": "Ripstar Kite",
+    "type": "Campus / formación",
+    "eventId": "ripstar-kite-wingfoil-tenerife-2027-1",
+    "sports": [
+      "kitesurf",
+      "wingfoil"
+    ],
+    "eventDateLabel": "9–16 y 16–23 enero 2027",
+    "reviewed": "2026-12-27",
+    "verification": "official"
+  },
+  {
+    "island": "gran-canaria",
+    "date": null,
+    "title": "Wavelovers anuncia cuatro semanas de surf para enero de 2027",
+    "text": "Wavelovers Surf House anuncia cuatro semanas de surf en enero de 2027 con base cerca de La Laja: 4–11, 11–18, 18–25 y 25 de enero–1 de febrero. Cada semana incluye siete noches, seis clases grupales con monitor titulado y material de surf. Precio anunciado de 383,25 € por persona en habitación compartida; reserva mediante los enlaces de cada turno, sin plazo de cierre ni plazas comprobadas. Es una oferta de formación recreativa, no una competición.",
+    "url": "https://www.waveloverssurfhouse.com/",
+    "publisher": "Wavelovers Surf House",
+    "type": "Campus / formación",
+    "eventId": "wavelovers-enero-2027-1",
+    "sports": [
+      "surf"
+    ],
+    "eventDateLabel": "4 enero–1 febrero 2027 · cuatro turnos",
+    "reviewed": "2026-12-27",
+    "verification": "official"
   }
 ]

@@ -1011,6 +1011,36 @@
       "fallback": "editorial/travesia-san-gines-arrecife-2027.svg",
       "preview": null,
       "own": null
+    },
+    "ripstar-kite-wingfoil-tenerife-2027-1": {
+      "fallback": "editorial/ripstar-kite-wingfoil-tenerife-2027-1.svg",
+      "preview": null,
+      "own": null
+    },
+    "ripstar-kite-wingfoil-tenerife-2027-2": {
+      "fallback": "editorial/ripstar-kite-wingfoil-tenerife-2027-2.svg",
+      "preview": null,
+      "own": null
+    },
+    "wavelovers-enero-2027-1": {
+      "fallback": "editorial/wavelovers-enero-2027-1.svg",
+      "preview": null,
+      "own": null
+    },
+    "wavelovers-enero-2027-2": {
+      "fallback": "editorial/wavelovers-enero-2027-2.svg",
+      "preview": null,
+      "own": null
+    },
+    "wavelovers-enero-2027-3": {
+      "fallback": "editorial/wavelovers-enero-2027-3.svg",
+      "preview": null,
+      "own": null
+    },
+    "wavelovers-enero-2027-4": {
+      "fallback": "editorial/wavelovers-enero-2027-4.svg",
+      "preview": null,
+      "own": null
     }
   },
   "news": {
@@ -1863,6 +1893,16 @@
     },
     "8544316972a995a3": {
       "fallback": "editorial/news-8544316972a995a3.svg",
+      "preview": null,
+      "own": null
+    },
+    "2eda2cd0f404c946": {
+      "fallback": "editorial/news-2eda2cd0f404c946.svg",
+      "preview": null,
+      "own": null
+    },
+    "87002b150969ae60": {
+      "fallback": "editorial/news-87002b150969ae60.svg",
       "preview": null,
       "own": null
     }
