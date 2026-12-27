@@ -6,6 +6,7 @@ from datetime import datetime, timedelta, timezone
 from zoneinfo import ZoneInfo
 from email.utils import parsedate_to_datetime
 from html import unescape
+from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import urlsplit, parse_qsl, urlencode, urlunsplit
 from urllib.request import Request, urlopen, HTTPRedirectHandler, build_opener
@@ -74,12 +75,17 @@ def entries(domain):
         try:
             raw,_,_=fetch('https://'+domain+suffix,domain)
             if 'wp-json' in suffix:
-                return [(p['title']['rendered'],p['link'],p['date_gmt']) for p in json.loads(raw)]
+                items=[(p['title']['rendered'],p['link'],p['date_gmt']) for p in json.loads(raw)]
+                if items:return items
+                continue
             if b'<!DOCTYPE' in raw.upper() or b'<!ENTITY' in raw.upper():raise ValueError('unexpected XML declaration')
             tree=ET.fromstring(raw)
             if tree.tag!='rss':raise ValueError('not RSS')
-            return [(i.findtext('title',''),i.findtext('link',''),i.findtext('pubDate','')) for i in tree.findall('./channel/item')]
+            items=[(i.findtext('title',''),i.findtext('link',''),i.findtext('pubDate','')) for i in tree.findall('./channel/item')]
+            if items:return items
+            continue
         except Exception as e:errors.append(str(e))
+    if not errors:return []
     raise RuntimeError('; '.join(errors))
 def classify(title):
     t=normalize(title)
@@ -87,6 +93,14 @@ def classify(title):
     sports=[k for k,p in SPORTS.items() if matches(p,t)]
     if len(islands)!=1 or not sports:return None
     return islands[0],sports
+class ArticleMeta(HTMLParser):
+    def __init__(self):
+        super().__init__(convert_charrefs=True); self.meta={}
+    def handle_starttag(self,tag,attrs):
+        if tag=='meta':
+            a=dict(attrs); key=a.get('property') or a.get('name')
+            if key and a.get('content'):self.meta[key.lower()]=a['content']
+
 def scan(domain,publisher,known,now):
     found=[]
     try:items=entries(domain)
@@ -98,15 +112,21 @@ def scan(domain,publisher,known,now):
             title=plain(raw_title)
             if not 8<=len(title)<=250 or not allowed(url,domain):continue
             if url_key(url) in known:continue
-            classification=classify(title)
-            if not classification:continue
             d=parse_date(published)
             if d>now+timedelta(minutes=10) or d<now-timedelta(days=30):continue
             # Verify a real article response, not merely a homepage or a feed item.
             if urlsplit(url).path in ('','/','/feed/'):continue
             raw,final,typ=fetch(url,domain)
             if typ!='text/html' or urlsplit(final).path in ('','/'):continue
-            if not all(matches(re.escape(word),normalize(plain(raw.decode('utf-8','replace')))) for word in normalize(title).split()[:2] if len(word)>3):continue
+            html=raw.decode('utf-8','replace')
+            meta=ArticleMeta();meta.feed(html)
+            article_title=plain(meta.meta.get('og:title',''))
+            words=[word for word in re.findall(r'\w+',normalize(title)) if len(word)>3][:3]
+            if not words or not all(matches(re.escape(word),normalize(article_title or plain(html))) for word in words):continue
+            # Only publisher-authored headline/description; never menus, tags or unrelated body text.
+            description=plain(meta.meta.get('og:description') or meta.meta.get('description',''))
+            classification=classify(title) or classify(title+' '+description)
+            if not classification:continue
             island,sports=classification
             found.append(dict(island=island,date=d.astimezone(ZoneInfo('Atlantic/Canary')).date().isoformat(),title=title,text='',
                 url=clean_url(final),publisher=publisher,type='Titular oficial',sports=sports,
