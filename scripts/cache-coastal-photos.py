@@ -9,6 +9,8 @@ from concurrent.futures import ThreadPoolExecutor
 import json
 ROOT=Path(__file__).resolve().parents[1]
 entries=json.loads((ROOT/'data/coastal-directory.json').read_text(encoding='utf-8'))['entries']
+nature=json.loads((ROOT/'data/nature-photos.json').read_text(encoding='utf-8'))
+entries += [{'id':p['id'],'photo':p} for p in nature.values()]
 HOSTS={'upload.wikimedia.org','thumb.wikimedia.org','commons.wikimedia.org'}
 UA='SurfIslasCanarias/1.0 (https://www.surfislascanarias.com/; licensed coastal photo catalogue)'
 def fetch(url,limit):

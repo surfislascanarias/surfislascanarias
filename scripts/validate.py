@@ -112,7 +112,13 @@ spot_nodes=parse(ROOT/'spots.html').nodes
 beach_frames=[a for tag,a in spot_nodes if tag=='iframe' and a.get('src','').startswith('https://www.google.com/maps/d/embed?')]
 if len(beach_frames)!=1 or 'mid=1CzK9hGZ8UoMrjaT1syi_Wbpm0ESUG_A' not in beach_frames[0].get('src',''):errors.append('Mapa de playas ausente o incorrecto')
 elif not beach_frames[0].get('title') or beach_frames[0].get('loading')!='lazy':errors.append('Mapa de playas sin accesibilidad o carga diferida')
-if not {'mapa-playas','spot-filters'}.issubset({a.get('id') for tag,a in spot_nodes}):errors.append('Falta el mapa de playas o filtros')
+if not any(a.get('id')=='mapa-playas' for _,a in spot_nodes) or not any('data-directory-form' in a for _,a in spot_nodes):errors.append('Falta el mapa de playas o filtros unificados')
+registry=json.loads((ROOT/'data/official-coastal-catalog.json').read_text())['entries']
+for path,rows in [('spots.html',registry)]+[(f'islas/{i["id"]}/spots-y-playas.html',[r for r in registry if r[3]==i['id']]) for i in data['islands']]:
+    nodes=parse(ROOT/path).nodes
+    ids={a.get('id') for _,a in nodes}
+    if any('dge-'+r[0] not in ids for r in rows):errors.append(path+': registro oficial incompleto')
+    if not any('data-directory-form' in a for _,a in nodes):errors.append(path+': buscador ausente')
 if any(a.get('id') in ('mapa-spots','spot-map') or 'vendor/leaflet/' in a.get('src','') or 'vendor/leaflet/' in a.get('href','') for tag,a in spot_nodes):errors.append('El mapa anterior no se ha retirado')
 # La selección editorial es un subconjunto del catálogo, sin afirmar que se verificó la publicación en Instagram.
 priorities=[e for e in data['events'] if e.get('editorialPriority')]
@@ -143,7 +149,7 @@ for c in coast:
     p=photos[c['island']].get(c.get('photoKey')) if c.get('photoKey') else c.get('photo')
     if not p or not p.get('author') or not p.get('licenseUrl') or not p.get('source','').startswith('https://'):errors.append('Foto sin autor, licencia o fuente: '+c['id'])
     if p and p.get('remote') and not p['source'].startswith('https://commons.wikimedia.org/wiki/File:'):errors.append('Archivo nuevo sin fuente Commons: '+c['id'])
-if not any(a.get('href')=='litoral.html' for t,a in spot_nodes if t=='a'):errors.append('Falta acceso al litoral desde los spots')
+if {a['id'] for a in actual}!={a.get('id') for t,a in spot_nodes if t=='article' and a.get('data-coast-island')}:errors.append('La ruta antigua y el directorio principal no coinciden')
 if errors:
     print('\n'.join(errors));raise SystemExit(1)
 print(f'OK: {len(pages)} páginas; rutas, anclas, recursos e integridad del contenido comprobados.')

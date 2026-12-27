@@ -26,8 +26,8 @@ SOURCES={
     'corporativa.turismolanzarote.com':'Turismo Lanzarote',
     'lanzarotedeportes.com':'Deportes Lanzarote',
 }
-ISLANDS={'gran-canaria':r'gran canaria|las palmas|las canteras|la cicer|el confital|galdar|fronton king|pozo izquierdo',
-'tenerife':r'tenerife|el medano|las conchas|socorro classic',
+ISLANDS={'gran-canaria':r'gran canaria|las palmas|las canteras|la cicer|el confital|galdar|fronton king|pozo izquierdo|lpa surf',
+'tenerife':r'tenerife|el medano|las americas|spring surfest|las conchas|socorro classic',
 'lanzarote':r'lanzarote|famara|quemao|la santa|playa blanca',
 'fuerteventura':r'fuerteventura|corralejo|sotavento|el cotillo',
 'la-palma':r'la palma|tazacorte','la-gomera':r'la gomera','el-hierro':r'el hierro','la-graciosa':r'la graciosa'}
@@ -101,6 +101,35 @@ class ArticleMeta(HTMLParser):
             a=dict(attrs); key=a.get('property') or a.get('name')
             if key and a.get('content'):self.meta[key.lower()]=a['content']
 
+def preview_photo(meta,url,domain):
+    image=meta.get('og:image:secure_url') or meta.get('og:image','')
+    if not image or not allowed(image,domain):return None
+    if re.search(r'logo|placeholder|default|favicon|banner|no[-_]?image|site[-_]?icon',urlsplit(image).path,re.I):return None
+    try:
+        w=int(meta.get('og:image:width',0));h=int(meta.get('og:image:height',0))
+    except ValueError:w=h=0
+    if (w and w<400) or (h and h<240):return None
+    # Link only to the publisher's article preview; never download or substitute.
+    p={'image':image,'source':clean_url(url)}
+    if w and h:p.update(width=w,height=h)
+    return p
+
+def refresh_preview(n):
+    if n.get('photo'):return n
+    domain=next((d for d in SOURCES if allowed(n['url'],d)),None)
+    if not domain:return n
+    try:
+        raw,final,typ=fetch(n['url'],domain)
+        if typ!='text/html':return n
+        meta=ArticleMeta();meta.feed(raw.decode('utf-8','replace'))
+        article_title=plain(meta.meta.get('og:title',''))
+        words=[word for word in re.findall(r'\w+',normalize(n['title'])) if len(word)>3][:3]
+        if not article_title or not words or not all(matches(re.escape(word),normalize(article_title)) for word in words):return n
+        photo=preview_photo(meta,n['url'],domain)
+        if photo:n=dict(n,photo=photo)
+    except Exception:pass
+    return n
+
 def scan(domain,publisher,known,now):
     found=[]
     try:items=entries(domain)
@@ -128,10 +157,13 @@ def scan(domain,publisher,known,now):
             classification=classify(title) or classify(title+' '+description)
             if not classification:continue
             island,sports=classification
-            found.append(dict(island=island,date=d.astimezone(ZoneInfo('Atlantic/Canary')).date().isoformat(),title=title,text='',
+            photo=preview_photo(meta,final,domain)
+            item=dict(island=island,date=d.astimezone(ZoneInfo('Atlantic/Canary')).date().isoformat(),title=title,text='',
                 url=clean_url(final),publisher=publisher,type='Titular oficial',sports=sports,
                 eventDateLabel='Consultar la publicación original',reviewed=now.astimezone(ZoneInfo('Atlantic/Canary')).date().isoformat(),
-                verification='official',automatic=True))
+                verification='official',automatic=True)
+            if photo:item['photo']=photo
+            found.append(item)
         except Exception as e:print(f'::warning::{domain}: skipped candidate: {e}',flush=True)
     return True,found
 def main():
@@ -158,7 +190,15 @@ def main():
             key,title=url_key(n['url']),title_key(n['title'])
             if key not in known and title not in titles:
                 added.append(n);known.add(key);titles.add(title)
-    updated=sorted(retained+added,key=lambda n:(n['date'],n['url']),reverse=True)
+    with ThreadPoolExecutor(max_workers=5) as pool:
+        retained=list(pool.map(refresh_preview,retained))
+    combined=retained+added
+    repeated={}
+    for n in combined:
+        if n.get('photo'):repeated[n['photo']['image']]=repeated.get(n['photo']['image'],0)+1
+    for n in combined:
+        if n.get('photo') and repeated[n['photo']['image']]>1:n.pop('photo')
+    updated=sorted(combined,key=lambda n:(n['date'],n['url']),reverse=True)
     if updated!=current or not OUT.exists():
         OUT.write_text(json.dumps(updated,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
     print(f'{sum(ok for ok,_ in results)}/{len(results)} official feeds available; {len(added)} new links.')

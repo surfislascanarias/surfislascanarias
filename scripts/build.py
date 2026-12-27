@@ -23,7 +23,7 @@ COASTAL=json.loads((ROOT/'data/coastal-directory.json').read_text(encoding='utf-
 NEWS_PHOTOS=json.loads((ROOT/'data/news-photographs.json').read_text(encoding='utf-8'))
 B=D['brand']; ISLANDS={x['id']:x for x in D['islands']}; SPORTS={x['id']:x for x in D['sports']}
 (ROOT/'assets/js/content.js').write_text('window.SIC_DATA='+json.dumps({k:D[k] for k in ('islands','spots','events','forecastLocations')},ensure_ascii=False,separators=(',',':'))+';\n')
-NAV=[('index.html','Inicio'),('islas.html','Islas'),('spots.html','Spots y playas'),('modalidades.html','Modalidades'),('prevision.html','Previsión'),('eventos.html','Eventos'),('blog.html','Noticias'),('multimedia.html','Multimedia')]
+NAV=[('index.html','Inicio'),('islas.html','Islas'),('spots.html','Playas y spots'),('modalidades.html','Modalidades'),('prevision.html','Previsión'),('eventos.html','Eventos'),('blog.html','Noticias'),('multimedia.html','Multimedia')]
 
 def image(name,alt,cls='',lazy=True):
     return f'<img src="assets/img/{esc(name)}" alt="{esc(alt)}" class="{cls}" loading="{"lazy" if lazy else "eager"}" decoding="async">'
@@ -51,9 +51,9 @@ def island_card(i):
         frames.append(f'<img {source} alt="{alt}" class="{cls}" loading="lazy" decoding="async">')
     frames=''.join(frames)
     return f'<a class="island-card" href="islas/{i["id"]}.html"><span class="island-photo" data-island-slideshow>{frames}</span><div><span class="card-caption">{str(count)+" spots en la guía" if count else "Explorar el territorio"}</span><h3>{i["name"]}</h3><p>{i["title"]}</p></div></a>'
-def island_grid():
+def island_grid(islands=None):
     controls='<div class="island-slideshow-controls" hidden><button type="button" class="island-slideshow-toggle" aria-pressed="false">Pausar fotos</button></div>'
-    return '<div class="island-slideshow-group" data-island-slideshow-group>'+controls+'<div class="island-grid all-islands">'+''.join(island_card(i) for i in D['islands'])+'</div></div>'
+    return '<div class="island-slideshow-group" data-island-slideshow-group>'+controls+'<div class="island-grid all-islands">'+''.join(island_card(i) for i in (islands or D['islands']))+'</div></div>'
 def island_hero_slideshow(i):
     allphotos=PHOTOS[i['id']]
     photos=[p for p in allphotos if p['width']>=1000 and p['height']>=450]
@@ -67,7 +67,7 @@ def photo_credit(p):
 
 ISLAND_SECTIONS=[
     ('visitar-la-isla','Visitar la isla','Pueblos, lugares imprescindibles y gastronomía.'),
-    ('spots-y-playas','Spots y playas','Litoral, spots y previsión marítima.'),
+    ('spots-y-playas','Playas y spots','Playas, calas, piscinas naturales y spots deportivos.'),
     ('ultimas-noticias','Últimas noticias','Actualidad y publicaciones de la isla.'),
     ('proximos-eventos','Próximos eventos','Competiciones y calendario.'),
     ('naturaleza','Naturaleza','Paisajes y espacios protegidos.'),
@@ -96,7 +96,12 @@ def island_cover(i,slug):
 def island_portal(i):
     g=GUIDES[i['id']]
     tiles=[]
+    iid=i['id']
+    official=sum(r[3]==iid for r in OFFICIAL_ENTRIES)
+    sport=sum(s['island']==iid for s in D['spots'])
+    summary={'visitar-la-isla':f"{len(g['places'])} lugares para explorar, historia, municipios y gastronomía.",'spots-y-playas':f"{official} registros costeros oficiales · {sport} spots deportivos documentados.",'ultimas-noticias':f"{sum(n['island']==iid for n in ISLAND_NEWS)} noticias y publicaciones con fuente.",'proximos-eventos':'Calendario, archivo de eventos y resultados deportivos.','naturaleza':'Paisajes, espacios naturales y fichas de fauna y flora.'}
     for slug,label,desc in ISLAND_SECTIONS:
+        desc=summary[slug]
         p=island_cover(i,slug)
         tiles.append(f'<a class="island-portal-tile" href="{island_url(i,slug)}"><img src="assets/img/{esc(p["path"])}" alt="" width="{p["width"]}" height="{p["height"]}" loading="lazy" decoding="async"><div class="island-portal-copy"><h2>{label}</h2><p>{desc}</p><span class="island-portal-arrow" aria-hidden="true">→</span></div></a>')
     return f'<section class="island-hero island-hero-editorial">{island_hero_slideshow(i)}<div class="container"><p class="eyebrow">ISLAS CANARIAS</p><h1>{esc(i["name"])}</h1><p>{esc(i["title"])}</p></div></section><section class="container island-portal"><p class="island-portal-intro">{esc(g["intro"])}</p><nav class="island-portal-grid" aria-label="Explorar {esc(i["name"])}">{"".join(tiles)}</nav><div class="actions"><a class="underlink" href="islas.html">← Todas las islas</a></div></section>'
@@ -239,7 +244,7 @@ def cover_markup(entry,title,source_url):
 def linked_news_photo(p,title,publisher,show_credit=True):
     # The publisher supplies this article-specific preview; no third-party photo is copied or substituted.
     if not p:
-        return '<p class="photo-unavailable micro" data-news-photo="unavailable">Sin fotografía de la noticia verificada. Consulta la publicación original.</p>'
+        return '<p class="photo-unavailable micro" data-news-photo="unavailable">Imagen en la publicación original.</p>'
     dims=f' width="{p["width"]}" height="{p["height"]}"' if p.get("width") and p.get("height") else ''
     caption=f'<figcaption class="micro">Imagen de la publicación original · {esc(publisher)}. <a href="{esc(p["source"])}" target="_blank" rel="noopener noreferrer">Fuente y créditos</a></figcaption>' if show_credit else ''
     return f'<figure class="news-real-photo" data-news-photo="source" data-editorial-source="{esc(p["source"])}"><a href="{esc(p["source"])}" target="_blank" rel="noopener noreferrer"><img src="{esc(p["image"])}" alt="{esc(title)} · imagen de la publicación original"{dims} loading="lazy" decoding="async" referrerpolicy="no-referrer" data-exact-photo="true"></a>{caption}</figure><p class="photo-unavailable micro" data-photo-error hidden>Fotografía no disponible; consulta la fuente original.</p>'
@@ -272,7 +277,7 @@ def verified_news_card(n):
     publisher=n.get('publisher','FESURF')
     stamp=n.get('date') or 'Fecha de publicación no registrada'
     key=sha256((n['url']+'\n'+n['title']).encode()).hexdigest()[:16]
-    photo=NEWS_PHOTOS['approved'].get(key)
+    photo=NEWS_PHOTOS['approved'].get(key) or (n.get('photo') if n.get('automatic') else None)
     if n['url'].rstrip('/')==NEWS_PHOTOS['fronton']['source'].rstrip('/'):
         photo=NEWS_PHOTOS['fronton']
     if photo and photo['source'].rstrip('/')!=n['url'].rstrip('/'):
@@ -316,7 +321,7 @@ def page(path,title,body,description,active=None,map_enabled=False):
         return f'<a href="{prefix}{f}"{current}>{label}</a>'
     nav=''.join(nav_link(f,label) for f,label in NAV)
     groups=[
-        ('Explora Canarias',[('index.html','Inicio'),('islas.html','Las ocho islas'),('spots.html','Spots y mapa'),('litoral.html','Playas, calas y litoral')]),
+        ('Explora Canarias',[('index.html','Inicio'),('islas.html','Las ocho islas'),('spots.html','Playas y spots')]),
         ('Deportes y condiciones',[('modalidades.html','Modalidades'),('prevision.html','Previsión de oleaje y viento')]),
         ('Actualidad',[('eventos.html','Agenda de eventos'),('campeonatos.html','Campeonatos'),('blog.html','Noticias'),('multimedia.html','Multimedia'),('buscar.html','Buscar')]),
         ('Comunidad',[('about.html','Sobre nosotros'),('proyectos.html','ANSA y LWF2027'),('contact.html','Contacto')])]
@@ -327,10 +332,11 @@ def page(path,title,body,description,active=None,map_enabled=False):
     for filename in ['creditos-fotograficos','index','islas','spots','litoral','modalidades','prevision','eventos','campeonatos','blog','multimedia','about','contact','proyectos','fuentes','privacidad']:
         body=body.replace(f'href="{filename}.html',f'href="{prefix}{filename}.html')
     canonical_path=next((f'islas/{i["id"]}.html' for i in D['islands'] if path==f'islas/{i["legacy"]}.html'),path)
+    if path=='litoral.html':canonical_path='spots.html'
     absolute='https://'+B['domain']+'/'+public_path(canonical_path)
     structured={'@context':'https://schema.org','@type':'WebPage','name':title+' · Surf Islas Canarias','url':absolute,'description':description,'inLanguage':'es'}
     # SEO editorial: metadatos específicos y jerarquía de navegación.
-    title_map={'index.html':'Surf, campeonatos, spots y previsión en Canarias','islas.html':'Surf en las ocho Islas Canarias','spots.html':'Spots y playas de surf en Canarias','eventos.html':'Calendario de surf y deportes de viento en Canarias','campeonatos.html':'Campeonatos de surf y bodyboard en Canarias','blog.html':'Noticias de surf y deportes de viento en Canarias'}
+    title_map={'index.html':'Surf, campeonatos, spots y previsión en Canarias','islas.html':'Surf en las ocho Islas Canarias','spots.html':'Playas, calas y spots deportivos de Canarias','eventos.html':'Calendario de surf y deportes de viento en Canarias','campeonatos.html':'Campeonatos de surf y bodyboard en Canarias','blog.html':'Noticias de surf y deportes de viento en Canarias'}
     title=title_map.get(path,title)
     parts=Path(path).parts
     folder=parts[0] if len(parts)>1 else ''
@@ -339,7 +345,7 @@ def page(path,title,body,description,active=None,map_enabled=False):
     organization={'@type':'Organization','@id':base+'/#organization','name':B['name'],'url':base+'/','logo':base+'/assets/img/logo.png','sameAs':[B['instagram'],B['facebook'],B['tiktok']]}
     website={'@type':'WebSite','@id':base+'/#website','name':B['name'],'url':base+'/','publisher':{'@id':organization['@id']},'inLanguage':'es'}
     social_image=base+'/assets/img/logo.png'
-    parents={'islas':('islas.html','Islas'),'spots':('spots.html','Spots y playas'),'eventos':('eventos.html','Eventos'),'articulos':('blog.html','Noticias y guías')}
+    parents={'islas':('islas.html','Islas'),'spots':('spots.html','Playas y spots'),'eventos':('eventos.html','Eventos'),'articulos':('blog.html','Noticias y guías')}
     trail=[]
     if folder in parents: trail.append(parents[folder])
     if folder=='islas':
@@ -391,12 +397,14 @@ def page(path,title,body,description,active=None,map_enabled=False):
     content_assets=f'<script src="{versioned("assets/js/content.js")}" defer></script>' if any(marker in body for marker in ('id="spot-filters"','id="forecast-form"','id="calendar-days"','calendar-download')) else ''
     forecast_assets='<link rel="stylesheet" href="assets/css/forecast-notices-v2.css">' if path=='prevision.html' else ''
     island_hero_assets=f'<link rel="stylesheet" href="{prefix}assets/css/island-portal-v2.css"><script src="{prefix}assets/js/island-hero-slider-v1.js" defer></script><script src="{prefix}assets/js/island-portal-v1.js" defer></script>' if path.startswith('islas/') else ''
+    directory_assets=f'<link rel="stylesheet" href="{versioned("assets/css/directory.css")}">' 
+    if 'data-directory' in body: directory_assets+=f'<script src="{versioned("assets/js/directory.js")}" defer></script>'
     promo_assets=f'<link rel="stylesheet" href="{versioned("assets/css/sorteo-reyes-2027.css")}">' if path in ('index.html','sorteo-reyes-2027.html') else ''
     release=esc(os.getenv("SIC_RELEASE","local"))
     html=f'''<!doctype html>
-<html lang="es"><head><meta charset="utf-8"><script>document.documentElement.classList.add("sic-js");</script><style>html.sic-js .site-header:not(.is-menu-ready) .site-menu{{display:none}}html.sic-js .site-header:not(.is-menu-ready) .menu-button{{display:flex}}html.sic-js .site-header:not(.is-menu-ready){{position:sticky}}.island-slideshow-controls[hidden]{{display:flex!important;visibility:hidden}}</style><meta name="sic-release" content="{release}"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#082d43"><meta name="description" content="{esc(description)}"><title>{esc(title)} · Surf Islas Canarias</title><meta property="og:title" content="{esc(title)} · Surf Islas Canarias"><meta property="og:description" content="{esc(description)}"><meta property="og:type" content="{'article' if folder=='articulos' else 'website'}"><meta property="og:url" content="{absolute}"><meta property="og:image" content="{esc(social_image)}">{social_meta}<link rel="canonical" href="{absolute}"><link rel="icon" type="image/webp" href="{prefix}assets/img/performance/logo-160.webp"><link rel="stylesheet" href="{versioned("assets/css/style.css")}">{f'<link rel="stylesheet" href="{prefix}assets/vendor/leaflet/leaflet.css"><script src="{prefix}assets/vendor/leaflet/leaflet.js" defer></script>' if map_enabled else ''}<script type="application/ld+json">{json.dumps(structured,ensure_ascii=False)}</script>{content_assets}<script src="{versioned("assets/js/app.js")}" defer></script>{forecast_assets}{island_hero_assets}{PORTAL_ASSETS if path.startswith('islas/') or path=='litoral.html' else ''}{promo_assets}{'<link rel="stylesheet" href="assets/css/beach-map-v1.css">' if path=='spots.html' else ''}<link rel="stylesheet" href="{versioned("assets/css/footer-photo-credits.css")}"><link rel="stylesheet" href="{versioned("assets/css/sports-editorial.css")}"><noscript><style>#site-menu[hidden]{{display:grid!important}}.site-header .menu-button{{display:none!important}}</style></noscript></head>
+<html lang="es"><head><meta charset="utf-8"><script>document.documentElement.classList.add("sic-js");</script><style>html.sic-js .site-header:not(.is-menu-ready) .site-menu{{display:none}}html.sic-js .site-header:not(.is-menu-ready) .menu-button{{display:flex}}html.sic-js .site-header:not(.is-menu-ready){{position:sticky}}.island-slideshow-controls[hidden]{{display:flex!important;visibility:hidden}}</style><meta name="sic-release" content="{release}"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#082d43"><meta name="description" content="{esc(description)}"><title>{esc(title)} · Surf Islas Canarias</title><meta property="og:title" content="{esc(title)} · Surf Islas Canarias"><meta property="og:description" content="{esc(description)}"><meta property="og:type" content="{'article' if folder=='articulos' else 'website'}"><meta property="og:url" content="{absolute}"><meta property="og:image" content="{esc(social_image)}">{social_meta}<link rel="canonical" href="{absolute}"><link rel="icon" type="image/webp" href="{prefix}assets/img/performance/logo-160.webp"><link rel="stylesheet" href="{versioned("assets/css/style.css")}">{f'<link rel="stylesheet" href="{prefix}assets/vendor/leaflet/leaflet.css"><script src="{prefix}assets/vendor/leaflet/leaflet.js" defer></script>' if map_enabled else ''}<script type="application/ld+json">{json.dumps(structured,ensure_ascii=False)}</script>{content_assets}<script src="{versioned("assets/js/app.js")}" defer></script>{forecast_assets}{island_hero_assets}{directory_assets}{PORTAL_ASSETS if path.startswith('islas/') or path=='litoral.html' else ''}{promo_assets}{'<link rel="stylesheet" href="assets/css/beach-map-v1.css">' if path in ('spots.html','litoral.html') else ''}<link rel="stylesheet" href="{versioned("assets/css/footer-photo-credits.css")}"><link rel="stylesheet" href="{versioned("assets/css/sports-editorial.css")}"><noscript><style>#site-menu[hidden]{{display:grid!important}}.site-header .menu-button{{display:none!important}}</style></noscript></head>
 <body data-root="{prefix or './'}"><a class="skip-link" href="#contenido">Saltar al contenido</a><div class="topbar"><div class="container"><span>CANARIAS · OLAS · VIENTO · COMUNIDAD</span><a href="{B['instagram']}" target="_blank" rel="noopener noreferrer">@surfislascanarias</a></div></div><header class="site-header"><div class="container header-inner"><a class="brand" href="{prefix}index.html"><img src="{prefix}assets/img/performance/logo-160.webp" width="58" height="58" alt=""><span>SURF ISLAS<small>CANARIAS</small></span></a><nav class="desktop-nav" aria-label="Navegación principal">{nav}</nav><button type="button" class="menu-button" aria-controls="site-menu" aria-expanded="false" aria-label="Abrir menú"><span class="menu-label">Menú</span><span class="menu-symbol" aria-hidden="true">☰</span></button></div><nav id="site-menu" class="site-menu container" aria-label="Todas las secciones" hidden>{menu}</nav></header><main id="contenido">{body}</main>
-<section class="community-cta"><div class="container"><div><p class="eyebrow">LA COMUNIDAD SIGUE EN EL AGUA</p><h2>Lo nuestro es el mar.</h2><p>Reports, eventos y cultura de las islas. Nos vemos en Surf Islas Canarias.</p></div><a class="button white" href="{B['instagram']}" target="_blank" rel="noopener noreferrer">Seguir en Instagram</a></div></section><footer class="site-footer"><div class="container footer-grid"><div><a class="brand footer-brand" href="{prefix}index.html"><img src="{prefix}assets/img/performance/logo-160.webp" alt="" width="56" height="56"><span>SURF ISLAS<small>CANARIAS</small></span></a><p>La comunidad canaria de surf.<br>Olas, viento y respeto por el territorio.</p></div><div><h3>Explora</h3><a href="{prefix}islas.html">Las ocho islas</a><a href="{prefix}spots.html">Spots y mapa</a><a href="{prefix}litoral.html">Playas y calas</a><a href="{prefix}prevision.html">Previsión</a><a href="{prefix}modalidades.html">Modalidades</a><a href="{prefix}buscar.html">Buscar contenidos</a></div><div><h3>Comunidad</h3><a href="{prefix}about.html">Sobre nosotros</a><a href="{prefix}proyectos.html">ANSA y LWF2027</a><a href="{prefix}campeonatos.html">Campeonatos</a><a href="{prefix}contact.html">Contacto y colaboración</a></div><div><h3>Encuéntranos</h3><a href="{B['instagram']}" target="_blank" rel="noopener noreferrer">Instagram</a><a href="{B['facebook']}" target="_blank" rel="noopener noreferrer">Facebook</a><a href="{B['tiktok']}" target="_blank" rel="noopener noreferrer">TikTok</a></div></div>{footer_photo_credits(body,path,prefix)}<div class="container footer-bottom"><span>© <span class="year">2026</span> Surf Islas Canarias</span><div><a href="{prefix}fuentes.html">Fuentes y créditos</a><a href="{prefix}privacidad.html">Privacidad</a></div></div></footer></body></html>'''
+<section class="community-cta"><div class="container"><div><p class="eyebrow">LA COMUNIDAD SIGUE EN EL AGUA</p><h2>Lo nuestro es el mar.</h2><p>Reports, eventos y cultura de las islas. Nos vemos en Surf Islas Canarias.</p></div><a class="button white" href="{B['instagram']}" target="_blank" rel="noopener noreferrer">Seguir en Instagram</a></div></section><footer class="site-footer"><div class="container footer-grid"><div><a class="brand footer-brand" href="{prefix}index.html"><img src="{prefix}assets/img/performance/logo-160.webp" alt="" width="56" height="56"><span>SURF ISLAS<small>CANARIAS</small></span></a><p>La comunidad canaria de surf.<br>Olas, viento y respeto por el territorio.</p></div><div><h3>Explora</h3><a href="{prefix}islas.html">Las ocho islas</a><a href="{prefix}spots.html">Playas y spots</a><a href="{prefix}prevision.html">Previsión</a><a href="{prefix}modalidades.html">Modalidades</a><a href="{prefix}buscar.html">Buscar contenidos</a></div><div><h3>Comunidad</h3><a href="{prefix}about.html">Sobre nosotros</a><a href="{prefix}proyectos.html">ANSA y LWF2027</a><a href="{prefix}campeonatos.html">Campeonatos</a><a href="{prefix}contact.html">Contacto y colaboración</a></div><div><h3>Encuéntranos</h3><a href="{B['instagram']}" target="_blank" rel="noopener noreferrer">Instagram</a><a href="{B['facebook']}" target="_blank" rel="noopener noreferrer">Facebook</a><a href="{B['tiktok']}" target="_blank" rel="noopener noreferrer">TikTok</a></div></div>{footer_photo_credits(body,path,prefix)}<div class="container footer-bottom"><span>© <span class="year">2026</span> Surf Islas Canarias</span><div><a href="{prefix}fuentes.html">Fuentes y créditos</a><a href="{prefix}privacidad.html">Privacidad</a></div></div></footer></body></html>'''
     p.write_text(html,encoding='utf-8')
 
 
@@ -484,9 +492,8 @@ OFFICIAL_ENTRIES=OFFICIAL_CATALOG['entries']
 assert len(OFFICIAL_ENTRIES)==757 and len({r[0] for r in OFFICIAL_ENTRIES})==757
 def registry_kind(name,kind):
     # The source distinguishes beaches and maritime bathing zones; do not infer a swimming pool.
-    if kind=='Playa':
-        return 'Playa'
     if 'piscina' in name.lower():return 'Piscina natural' if 'natural' in name.lower() else 'Piscina'
+    if kind=='Playa':return 'Playa'
     if 'charco' in name.lower():return 'Charco'
     if 'caleta' in name.lower() or 'cala ' in name.lower():return 'Cala'
     return 'Zona de baño marítima'
@@ -537,6 +544,118 @@ def coast_portal(i,content):
     towns=(MUNICIPALITIES[i['id']].split('|') if i else sorted(set(m for places in MUNICIPALITIES.values() for m in places.split('|'))))+['Sin verificar']
     islands=[] if i else [('island','Isla',[(x['id'],x['name']) for x in D['islands']])]
     return portal_filter('coast',islands+[('town','Municipio',[(v,v) for v in towns]),('kind','Tipo de lugar',[(v,v) for v in kinds]),('sports','Modalidad deportiva',[(v,SPORTS[v]['name']) for v in SPORTS]),('surface','Superficie de costa',[(v,v) for v in surfaces])],content+registry_coastal_cards(i['id'] if i else None))
+
+# One coastal directory, two distinct views. Match official and editorial
+# entries only when the name, island and municipality identify a unique record.
+def directory_key(name):
+    import re,unicodedata
+    value=''.join(c for c in unicodedata.normalize('NFKD',name.casefold()) if not unicodedata.combining(c))
+    return re.sub(r'^playa\s+(?:de\s+|del\s+)?','',re.sub(r'[^a-z0-9]+',' ',value).strip())
+def directory_town(m):
+    return {'Fuencaliente de la Palma':'Fuencaliente de La Palma','Güimar':'Güímar','Santa María de Guía de Gran Canaria':'Santa María de Guía'}.get(m,m)
+def directory_index():
+    index={}
+    for row in OFFICIAL_ENTRIES:
+        _,name,town,iid,*_=row
+        key=(iid,directory_key(directory_town(town)),directory_key(name))
+        index.setdefault(key,[]).append(row)
+    return index
+def directory_photo(p,alt,caption=''):
+    if not p:return ''
+    src='assets/img/'+p['path'] if p.get('path') else p.get('remote') if p.get('remoteConfirmed') else ''
+    if not src:return ''
+    w=p.get('width') or 960; h=p.get('height') or 640
+    return f'<figure class="directory-media"><img src="{esc(src)}" alt="{esc(alt)}" width="{w}" height="{h}" loading="lazy" decoding="async" data-exact-photo="true">{f"<figcaption>{esc(caption)}</figcaption>" if caption else ""}</figure>'
+def directory_url(name,town,island,lat=None,lon=None):
+    query=f'{lat},{lon}' if lat is not None and lon is not None else f'{name}, {town}, {ISLANDS[island]["name"]}, Canarias'
+    return 'https://www.google.com/maps/search/?api=1&query='+quote_plus(query)
+def directory_registry_meta(row):
+    _,_,_,_,_,composition,colour,classification,_,_,updated=row
+    surface=(composition or 'Composición no registrada')+(' · '+colour.lower() if colour else '')
+    return f'<p class="directory-fact"><strong>Superficie:</strong> {esc(surface)}</p><p class="directory-fact"><strong>Clasificación del registro:</strong> {esc(classification or "No indicada")} <span class="micro">(ficha de {esc(updated or "fecha no registrada")})</span></p>'
+def directory_link(url,label):
+    return f'<a href="{esc(url)}" target="_blank" rel="noopener noreferrer">{esc(label)} ↗</a>'
+def coastal_directory(island=None):
+    iid=island['id'] if island else None
+    all_idx=directory_index()
+    used=set(); beaches=[]; sports=[]
+    coast_entries=[c for c in COASTAL if not iid or c['island']==iid]
+    for c in coast_entries:
+        k=c['island']; n=c['name']; m,s=COAST_META.get(n,('Sin verificar','Sin verificar'))
+        matches=all_idx.get((k,directory_key(m),directory_key(n)),[])
+        row=matches[0] if len(matches)==1 and matches[0][0] not in used else None
+        kind=c['kind']; surface=s; registry=''
+        if row:
+            rid,_,town,_,rkind,composition,colour,_,lat,lon,_=row
+            used.add(rid);m=directory_town(town);surface=registry_surface(composition,colour)
+            registry=f'<span id="dge-{esc(rid)}"></span>'+directory_registry_meta(row)
+            url=directory_url(n,m,k,dms(lat),dms(lon))
+            official=directory_link(OFFICIAL_CATALOG['source'],'Catálogo oficial')
+        else:
+            url=directory_url(n,m,k);official=''
+        p=coast_photo(c); media=directory_photo(p,n)
+        if not row and s!='Sin verificar':registry=f'<p class="directory-fact"><strong>Superficie:</strong> {esc(s)}</p>'
+        related=''.join(f'<a href="spots/{esc(sid)}.html">Spot: {esc(next(x["name"] for x in D["spots"] if x["id"]==sid))}</a>' for sid in c['spots'])
+        place_attr=f' data-place-key="{esc(c["photoKey"])}"' if c.get('photoKey') and any(v[0]==c['photoKey'] and v[1]=='Costa' for v in GUIDES[k]['places']) else ''
+        attrs=portal_attrs(kind=kind,surface=surface,town=m,island=k,sports='',registry=bool(row))
+        beaches.append(f'<article class="directory-card{" has-photo" if media else " compact"}" id="{c["id"]}" data-directory-item="coast" data-coast-island="{k}"{place_attr}{attrs}>{media}<div class="directory-card-copy"><div class="directory-meta"><span>{esc(ISLANDS[k]["name"])}{(" · "+esc(m)) if m!="Sin verificar" else ""}</span><span class="tag">{esc(kind)}</span></div><h3>{esc(n)}</h3><p>{esc(c["description"])}</p>{registry}<div class="directory-links">{directory_link(url,"Mapa")}{official}{related}</div></div></article>')
+    # Preserve the complete official inventory, including old registry anchors.
+    for row in sorted(OFFICIAL_ENTRIES,key=lambda r:(ISLANDS[r[3]]['name'],directory_town(r[2]),directory_key(r[1]))):
+        rid,n,m,k,kind,composition,colour,classification,lat,lon,updated=row
+        if rid in used or (iid and k!=iid):continue
+        m=directory_town(m); kind=registry_kind(n,kind); surface=registry_surface(composition,colour)
+        attrs=portal_attrs(kind=kind,surface=surface,town=m,island=k,sports='',registry='yes')
+        url=directory_url(n,m,k,dms(lat),dms(lon))
+        beaches.append(f'<article id="dge-{esc(rid)}" class="directory-card compact" data-directory-item="coast"{attrs}><div class="directory-card-copy"><div class="directory-meta"><span>{esc(ISLANDS[k]["name"])} · {esc(m)}</span><span class="tag">{esc(kind)}</span></div><h3>{esc(n)}</h3>{directory_registry_meta(row)}<div class="directory-links">{directory_link(url,"Mapa")}{directory_link(OFFICIAL_CATALOG["source"],"Catálogo oficial")}</div></div></article>')
+    for k,n,m,kind,surface,u in EXTRA_COAST:
+        if iid and iid!=k:continue
+        key=(k,directory_key(m),directory_key(n))
+        if key in all_idx or any(x['island']==k and directory_key(x['name'])==directory_key(n) for x in coast_entries):continue
+        attrs=portal_attrs(kind=kind,surface=surface,town=m,island=k,sports='')
+        beaches.append(f'<article class="directory-card compact" data-directory-item="coast"{attrs}><div class="directory-card-copy"><div class="directory-meta"><span>{esc(ISLANDS[k]["name"])} · {esc(m)}</span><span class="tag">{esc(kind)}</span></div><h3>{esc(n)}</h3><p>Superficie: {esc(surface)}</p><div class="directory-links">{directory_link(directory_url(n,m,k),"Mapa")}{directory_link(u,"Ficha turística oficial")}</div></div></article>')
+    for s in D['spots']:
+        k=s['island']
+        if iid and iid!=k:continue
+        c=spot_photo(s)
+        p=coast_photo(c) if c else None
+        media=directory_photo(p,c['name'],f'Entorno: {c["name"]}') if c else ''
+        match=next((x for x in COASTAL if s['id'] in x['spots']),None)
+        m,surface=COAST_META.get(match['name'],('Sin verificar','Sin verificar')) if match else ('Sin verificar','Sin verificar')
+        if m=='Sin verificar':
+            possible=[r for r in OFFICIAL_ENTRIES if r[3]==k and directory_key(r[1])==directory_key(s['name'])]
+            if len(possible)==1:m=directory_town(possible[0][2])
+        attrs=portal_attrs(kind='Spot deportivo',town=m,surface=surface,sports='|'.join(s['sports']),level=s['group'],island=k)
+        tags=''.join(f'<span class="tag">{esc(SPORTS[x]["name"])}</span>' for x in s['sports'])
+        sports.append(f'<article id="spot-{esc(s["id"])}" class="directory-card{" has-photo" if media else " compact"}" data-directory-item="sport" data-spot-id="{esc(s["id"])}"{attrs}>{media}<div class="directory-card-copy"><div class="directory-meta"><span>{esc(ISLANDS[k]["name"])}{(" · "+esc(m)) if m!="Sin verificar" else ""}</span><span class="tag">Spot deportivo</span></div><h3><a href="spots/{esc(s["id"])}.html">{esc(s["name"])}</a></h3><div class="tag-row">{tags}</div><p>{esc(s["text"])}</p><p class="directory-fact"><strong>Nivel:</strong> {esc(s["level"])} · <strong>Fondo:</strong> {esc(s["bottom"])}</p><div class="directory-links"><a href="spots/{esc(s["id"])}.html">Ver ficha</a><a href="prevision.html?spot={esc(s["id"])}">Previsión</a>{directory_link(directory_url(s["name"],m,k,s["lat"],s["lon"]),"Mapa")}</div></div></article>')
+    towns=sorted({directory_town(r[2]) for r in OFFICIAL_ENTRIES if not iid or r[3]==iid}|{COAST_META.get(c['name'],('Sin verificar','Sin verificar'))[0] for c in coast_entries})
+    kinds=sorted({c['kind'] for c in coast_entries}|{registry_kind(r[1],r[4]) for r in OFFICIAL_ENTRIES if not iid or r[3]==iid})
+    surfaces=['Arena','Arena blanca','Arena dorada','Arena negra','Arena oscura','Arena y piedras','Piedras','Roca','Artificial','Sin verificar']
+    def options(values,placeholder):
+        return f'<option value="">{esc(placeholder)}</option>'+''.join(f'<option value="{esc(v)}">{esc(t)}</option>' for v,t in values)
+    choose_island='' if iid else f'<label>Isla<select data-directory-field="island">{options([(x["id"],x["name"]) for x in D["islands"]],"Todas las islas")}</select></label>'
+    return f'''<section class="coastal-directory" data-directory data-default-island="{esc(iid or "")}" aria-labelledby="directory-title">
+      <div class="directory-intro"><h2 id="directory-title">{"Explora la costa de "+esc(island["name"]) if island else "Encuentra tu próxima playa o spot"}</h2><p>{len(beaches)} lugares costeros y {len(sports)} fichas deportivas documentadas{" en "+esc(island["name"]) if island else " en Canarias"}.</p></div>
+      <div class="directory-mode" aria-label="Tipo de consulta">
+        <button type="button" class="directory-mode-button" data-directory-mode="coast" aria-pressed="true"><strong>Playas, calas y piscinas</strong><span>Visitar la costa · {len(beaches)} lugares</span></button>
+        <button type="button" class="directory-mode-button" data-directory-mode="sport" aria-pressed="false"><strong>Spots deportivos</strong><span>Surf, bodyboard, viento y más · {len(sports)} fichas</span></button>
+      </div>
+      <form class="directory-filter" data-directory-form role="search" aria-label="Buscar en el directorio">
+      <label class="directory-query">Buscar lugar<input type="search" data-directory-query placeholder="Ej. Famara, Las Canteras…"></label>{choose_island}
+      <label>Municipio<select data-directory-field="town">{options([(v,v) for v in towns],"Todos los municipios")}</select></label>
+      <label data-directory-for="coast">Tipo<select data-directory-field="kind">{options([(v,v) for v in kinds],"Cualquier tipo")}</select></label>
+      <label data-directory-for="coast">Superficie<select data-directory-field="surface">{options([(v,v) for v in surfaces],"Todas las superficies")}</select></label>
+      <label data-directory-for="sport" hidden>Modalidad<select data-directory-field="sports">{options([(v,SPORTS[v]["name"]) for v in SPORTS],"Todas las modalidades")}</select></label>
+      <label data-directory-for="sport" hidden>Nivel<select data-directory-field="level">{options([("iniciacion","Iniciación acompañada"),("intermedio","Intermedio"),("experto","Experto")],"Todos los niveles")}</select></label>
+      <button type="reset" class="button outline">Limpiar filtros</button></form>
+      <div class="directory-result-line"><p data-directory-count role="status">{len(beaches)} lugares costeros</p><a class="underlink" href="{"spots.html#mapa-playas" if iid else "#mapa-playas"}">Ver mapa de playas ↗</a></div>
+      <div class="directory-results" data-directory-results="coast">{"".join(beaches)}</div>
+      <div class="directory-results" data-directory-results="sport">{"".join(sports)}</div>
+      <div class="directory-empty info-panel" data-directory-empty hidden><h3>No hay coincidencias</h3><p>Prueba otro municipio, modalidad o nombre. La ausencia de una ficha deportiva no significa que el lugar sea apto para practicar deporte.</p><button type="button" class="button outline" data-directory-clear>Limpiar filtros</button></div>
+      <button type="button" class="button outline directory-more" data-directory-more hidden>Mostrar más</button>
+      <noscript><p>Activa JavaScript para filtrar los registros. Todas las fichas del directorio están disponibles a continuación.</p></noscript>
+      <p class="micro directory-note">Inventario de playas y zonas de baño de la Dirección General de Emergencias, consultado el {esc(OFFICIAL_CATALOG["retrieved"])}. Solo las fichas deportivas documentadas están clasificadas por modalidad. Las clasificaciones del catálogo no sustituyen las banderas, restricciones, avisos ni el estado real del mar.</p>
+    </section>'''
+
 # Rankings publicados por las entidades deportivas; no asignamos isla sin documentación.
 RANKS=[
 ('2026','bodyboard','Internacional','IBC World Tour · categoría masculina','Armide Soliveres',3,'14.150','https://ibcworldtour.com/?page_id=1300'),
@@ -579,12 +698,24 @@ SPECIES={
 'la-gomera':[('Lagarto gigante de La Gomera','Gallotia bravoana','Endémica de La Gomera','Su recuperación es uno de los ejemplos de conservación de reptiles insulares.'),('Margarita gomera','Argyranthemum callichrysum','Endémica de Canarias','Planta de la flora insular.'),('Ranita meridional','Hyla meridionalis','No endémica','Anfibio presente en ambientes húmedos; no pertenece a la fauna endémica.')],
 'el-hierro':[('Lagarto gigante de El Hierro','Gallotia simonyi','Endémica de El Hierro','Reptil emblemático objeto de programas de recuperación.'),('Bejeque herreño','Aeonium hierrense','Endémica de Canarias','Planta suculenta adaptada a ambientes rocosos.'),('Delfín mular','Tursiops truncatus','No endémica','Cetáceo presente en las aguas canarias.')],
 'la-graciosa':[('Perenquén majorero','Tarentola angustimentalis','Endémica de Canarias orientales','Reptil de la fauna del archipiélago Chinijo.'),('Pardela cenicienta','Calonectris borealis','No endémica','Ave marina migratoria que nidifica en islas del Atlántico.'),('Abubilla','Upupa epops','No endémica','Ave de ambientes abiertos.')]}
+NATURE_PHOTOS=json.loads((ROOT/'data/nature-photos.json').read_text(encoding='utf-8'))
+def species_photo(scientific):
+    p=dict(NATURE_PHOTOS.get(scientific,{}))
+    if not p:return ''
+    local='places/coast-'+p['id']+'.webp'
+    if (ROOT/'assets/img'/local).is_file():
+        p['path']=local
+        factor=min(1,960/p['width'],1200/p['height'])
+        p['width'],p['height']=round(p['width']*factor),round(p['height']*factor)
+    return directory_photo(p,scientific,'Fotografía documentada · '+p['locality'])
 def species_section(i):
-    cards=[]
+    groups={'Fauna y flora endémicas':[], 'Otras especies del entorno':[]}
     for common,scientific,kind,desc in SPECIES[i['id']]:
         link='https://www.biodiversidadcanarias.es/biota/'
-        cards.append(f'<article class="destination-card destination-place"><div class="destination-place-copy"><span class="tag">{esc(kind)}</span><h3>{esc(common)}</h3><p><em>{esc(scientific)}</em></p><p>{esc(desc)}</p>{source(link,"Banco de Datos de Biodiversidad de Canarias")}</div></article>')
-    return '<h2>Fauna y flora: endémicas y no endémicas</h2><p>Descubre especies del territorio y su singularidad. Las imágenes de especies quedan pendientes de identificación y licencia.</p><div class="destination-grid">'+''.join(cards)+'</div>'+source(island_wiki(i['id']),'CanariWiki · naturaleza de Canarias')
+        media=species_photo(scientific)
+        group='Fauna y flora endémicas' if kind.startswith('Endémica') else 'Otras especies del entorno'
+        groups[group].append(f'<article class="species-card directory-card {"has-photo" if media else "compact"}">{media}<div class="directory-card-copy"><span class="tag">{esc(kind)}</span><h3>{esc(common)}</h3><p><em>{esc(scientific)}</em></p><p>{esc(desc)}</p><p class="directory-links">{source(link,"Banco de Datos de Biodiversidad de Canarias")}</p></div></article>')
+    return '<h2>Descubre la biodiversidad de la isla</h2>'+''.join(f'<h3>{title}</h3><div class="species-list">{"".join(cards)}</div>' for title,cards in groups.items() if cards)+source(island_wiki(i['id']),'CanariWiki · naturaleza de Canarias')
 PORTAL_ASSETS=r'''<style>
 .portal-town-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),1fr));gap:.5rem 1.4rem;padding-left:1.2rem}.portal-territory{margin-bottom:2rem}.portal-filter{display:flex;flex-wrap:wrap;gap:.8rem;margin:1.5rem 0}.portal-filter label{flex:1 1 155px;min-width:0}.portal-filter input,.portal-filter select{width:100%;min-width:0}.island-sub-content .destination-grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,310px),1fr))}.island-sub-content .destination-place-photo img{width:100%;height:auto;max-height:420px;object-fit:contain;aspect-ratio:auto}.island-portal-tile img{min-height:180px}.news-photo-credit{font-size:.76rem;opacity:.85;margin-top:1rem} .portal-registry{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:.8rem;margin:1rem 0}.portal-registry-item{border:1px solid #d5e0e6;border-radius:12px;padding:1rem;display:flex;flex-direction:column;justify-content:space-between;gap:.5rem}.portal-registry-item h3{margin:0 0 .4rem}.portal-registry-item p{margin:.25rem 0}.portal-registry-actions{display:flex;flex-wrap:wrap;gap:.75rem}[data-portal-more][hidden]{display:none!important}.portal-filter [hidden],[data-portal-item][hidden],[data-portal-empty][hidden]{display:none!important}
 </style><script>
@@ -610,10 +741,10 @@ document.addEventListener('DOMContentLoaded',()=>{
 
 home_featured=editorial_events() or editorial_events(archive=True)
 home_featured_title='Campeonatos que seguimos.' if editorial_events() else 'Últimos resultados.'
-home=f'''<section class="hero"><img class="hero-photo" src="assets/img/hero.webp" alt="Una ola rompe en El Confital, Gran Canaria" fetchpriority="high" width="1800" height="1197"><div class="container hero-content"><p class="eyebrow">SURF ISLAS CANARIAS</p><h1>EL ATLÁNTICO<br>SE VIVE AQUÍ<span>.</span></h1><p>Olas, viento y una comunidad que mira al mar.<br>Descubre el surf de nuestras islas.</p><div class="actions">{button('spots.html','Explorar spots','orange')}{button('prevision.html','Consultar previsión','glass')}</div></div><div class="hero-caption container"><span>EL CONFITAL · GRAN CANARIA</span><span>28° N · 15° O</span></div></section>
+home=f'''<section class="hero"><img class="hero-photo" src="assets/img/hero.webp" alt="Una ola rompe en El Confital, Gran Canaria" fetchpriority="high" width="1800" height="1197"><div class="container hero-content"><p class="eyebrow">SURF ISLAS CANARIAS</p><h1>EL ATLÁNTICO<br>SE VIVE AQUÍ<span>.</span></h1><p>Olas, viento y una comunidad que mira al mar.<br>Descubre el surf de nuestras islas.</p><div class="actions">{button('islas.html','Elige tu isla','orange')}{button('prevision.html','Consultar previsión','glass')}</div></div><div class="hero-caption container"><span>EL CONFITAL · GRAN CANARIA</span><span>28° N · 15° O</span></div></section>
 <section class="container reyes-destacado" aria-labelledby="reyes-titulo"><div class="reyes-copy"><p class="eyebrow">Próximo sorteo · Gran Canaria</p><h2 id="reyes-titulo">Sorteo de Reyes 2027<span>.</span></h2><p class="reyes-premio">50 € <span>en un vale regalo</span></p><p>Un tatuaje de 7 × 7 cm de estilo lineal, en colaboración con <a href="https://www.instagram.com/salai_333/" target="_blank" rel="noopener noreferrer">@salai_333</a>.</p><p class="reyes-fecha">Resultado previsto: 6 de enero de 2027.</p><div class="actions"><a class="button orange" href="sorteo-reyes-2027.html">Ver sorteo y bases</a></div><p class="reyes-aviso">Consulta la publicación oficial en Instagram.</p></div><a class="reyes-cartel" href="sorteo-reyes-2027.html" aria-label="Ver sorteo de Reyes y bases"><img src="assets/img/sorteo-reyes-2027/cartel-v2.webp" width="800" height="1000" alt="Cartel del sorteo de Reyes: vale de 50 euros para tatuaje lineal de 7 por 7 cm en Gran Canaria, con @salai_333" loading="lazy" decoding="async"></a></section>
-<div class="quick-nav container"><a href="islas.html"><strong>08</strong><span>Islas para descubrir</span></a><a href="modalidades.html"><strong>{len(D["sports"]):02d}</strong><span>Formas de vivir el mar</span></a><a href="spots.html"><strong>{len(D['spots'])}</strong><span>Spots deportivos</span></a><a href="eventos.html"><strong>Agenda</strong><span>Encuentra la próxima cita</span></a></div>
-<section class="section container">{heading('UN ARCHIPIÉLAGO. MUCHAS FORMAS DE SENTIRLO.','Elige tu isla.',('islas.html','Ver las ocho islas'))}{island_grid()}<div class="actions">{button('litoral.html',str(len(OFFICIAL_ENTRIES))+' playas y zonas de baño del catálogo oficial','outline')}</div></section>
+<div class="quick-nav container"><a href="islas.html"><strong>08</strong><span>Islas para descubrir</span></a><a href="modalidades.html"><strong>{len(D["sports"]):02d}</strong><span>Formas de vivir el mar</span></a><a href="spots.html?tipo=deporte"><strong>{len(D['spots'])}</strong><span>Spots deportivos</span></a><a href="eventos.html"><strong>Agenda</strong><span>Encuentra la próxima cita</span></a></div>
+<section class="section container">{heading('UN ARCHIPIÉLAGO. MUCHAS FORMAS DE SENTIRLO.','Elige tu isla.',('islas.html','Ver las ocho islas'))}{island_grid()}<div class="actions">{button('spots.html',str(len(OFFICIAL_ENTRIES))+' playas y zonas de baño del catálogo oficial','outline')}</div></section>
 <section class="section section-pale"><div class="container">{heading('EN EL RADAR',home_featured_title,('eventos.html','Explorar la agenda'))}<div class="championship-grid">{''.join(event_card(e) for e in home_featured[:4])}</div><div class="actions">{button('eventos.html','Ver calendario completo','outline')}{button('blog.html','Últimas noticias','primary')}</div></div></section>
 <section class="section container">{heading('SURF. BODYBOARD. VIENTO.','Encuentra tu manera.',('modalidades.html','Todas las modalidades'))}<div class="sport-band">{''.join(f'<a href="modalidades.html#{s["id"]}"><span>{s["tag"]}</span><h3>{s["name"]}</h3></a>' for s in D['sports'][:6])}</div></section>
 <section class="section container split-about"><div>{image('instagram-brand.png','Identidad de Surf Islas Canarias','brand-poster')}</div><div><p class="eyebrow">DESDE LAS ISLAS, PARA SU COMUNIDAD</p><h2>Más que una previsión.<br>Una forma de conectar.</h2><p>Compartimos spots, eventos, imágenes y cultura del mar con una mirada canaria, cercana y respetuosa. Surf Islas Canarias conecta la comunicación deportiva con los proyectos de ANSA.</p><div class="actions">{button('about.html','Conoce Surf Islas Canarias','outline')}<a class="underlink" href="contact.html">Colabora con la comunidad</a></div></div></section>'''
@@ -621,23 +752,19 @@ page('index.html','Inicio',home,'Noticias de surf, bodyboard, windsurf, kitesurf
 
 page('sorteo-reyes-2027.html','Sorteo de Reyes 2027',"<section class=\"page-intro intro-dark\"><div class=\"container\"><p class=\"eyebrow\">SURF ISLAS CANARIAS × @salai_333 · GRAN CANARIA</p><h1>Sorteo de Reyes 2027.</h1><p class=\"intro-text\">Vale regalo de 50 € para un tatuaje de estilo lineal. Consulta la información y las bases de la campaña.</p></div></section><section class=\"section container reyes-bases\"><div class=\"reyes-notice\"><strong>Vale regalo de 50 € · Gran Canaria</strong> Consulta la publicación oficial en Instagram para conocer la apertura de la participación.</div>\n<div class=\"reyes-facts\"><div><strong>50 €</strong>Vale regalo</div><div><strong>7 × 7 cm</strong>Tatuaje</div><div><strong>6 enero 2027</strong>Entrega prevista</div><div><strong>6 febrero 2027</strong>Caducidad del vale</div></div>\n<p class=\"reyes-instagram-cta\"><a href=\"https://www.instagram.com/surfislascanarias/\" target=\"_blank\" rel=\"noopener noreferrer\">Ir al perfil oficial de Surf Islas Canarias <span aria-hidden=\"true\">↗</span></a></p><div class=\"reyes-gallery\" aria-label=\"Imágenes del sorteo\"><div class=\"reyes-gallery-item\"><a href=\"assets/img/sorteo-reyes-2027/cartel-v2.webp\"><img src=\"assets/img/sorteo-reyes-2027/cartel-v2.webp\" width=\"800\" height=\"1000\" alt=\"Cartel del sorteo de Reyes, vale de 50 euros en colaboración con @salai_333\" loading=\"lazy\" decoding=\"async\"></a><a class=\"reyes-download\" href=\"assets/img/sorteo-reyes-2027/cartel-v2.webp\" download aria-label=\"Descargar Cartel del sorteo\">Descargar imagen</a></div><div class=\"reyes-gallery-item\"><a href=\"assets/img/sorteo-reyes-2027/participar-v3.webp\"><img src=\"assets/img/sorteo-reyes-2027/participar-v3.webp\" width=\"800\" height=\"1000\" alt=\"Instrucciones para participar en Instagram; véanse las bases para conocer todas las condiciones\" loading=\"lazy\" decoding=\"async\"></a><a class=\"reyes-download\" href=\"assets/img/sorteo-reyes-2027/participar-v3.webp\" download aria-label=\"Descargar Cómo participar\">Descargar imagen</a></div><div class=\"reyes-gallery-item\"><a href=\"assets/img/sorteo-reyes-2027/fechas-final.webp\"><img src=\"assets/img/sorteo-reyes-2027/fechas-final.webp\" width=\"800\" height=\"1000\" alt=\"Calendario previsto del sorteo: 5 enero cierre, 6 enero resultado y 6 febrero caducidad\" loading=\"lazy\" decoding=\"async\"></a><a class=\"reyes-download\" href=\"assets/img/sorteo-reyes-2027/fechas-final.webp\" download aria-label=\"Descargar Fechas del sorteo\">Descargar imagen</a></div></div><div class=\"article-content\"><section><h2>1. Organización y objeto</h2><p>Vale regalo de Surf Islas Canarias, gestionado desde <a href=\"https://www.instagram.com/surfislascanarias/\">@surfislascanarias</a>, con la colaboración de <a href=\"https://www.instagram.com/salai_333/\">@salai_333</a>, que realizará el tatuaje en Gran Canaria. La participación no exige compra, pago ni aportación económica. Contacto de la campaña: mensajes privados de @surfislascanarias.</p></section>\n<section><h2>2. Fechas y personas participantes</h2><p>La apertura de la participación se anunciará en la publicación oficial de Instagram. Cierre previsto: 5 de enero de 2027 a las 23:59, hora de Canarias. Anuncio del resultado: 6 de enero de 2027. Podrán participar personas mayores de 18 años con cuenta de Instagram, que puedan acudir en Gran Canaria para canjear el vale. Se excluyen quienes gestionen la selección del ganador.</p></section>\n<section><h2>3. Cómo participar</h2><ol><li>Seguir a @surfislascanarias y @salai_333.</li><li>Dar Me gusta a la publicación oficial colaborativa.</li><li>Comentar qué tatuaje te harías y mencionar a una persona real que pueda tener interés en el sorteo. Puedes escribir la descripción y las menciones en comentarios separados desde la misma cuenta.</li><li>Compartir la publicación en una historia mencionando a ambas cuentas. Conserva una captura de la historia hasta el anuncio del ganador; no hace falta enviarla anticipadamente.</li></ol><p>Se permiten varias participaciones. Cada comentario válido que mencione a una persona diferente cuenta como una oportunidad; si incluye varias menciones, se contabiliza como máximo una oportunidad, escogiendo la primera mención admisible que no se haya contabilizado previamente para esa cuenta. La descripción sin mención sirve para acreditar el tatuaje elegido, pero no suma una oportunidad por sí sola. Esta aclaración se aplica por igual a todas las participaciones desde la apertura del sorteo. Se eliminan menciones repetidas de un mismo participante, comentarios vacíos, cuentas falsas, automatización y spam. Las historias se comparten una vez por participante y se comprobarán únicamente en los candidatos seleccionados, con captura si la historia ya ha caducado o la cuenta es privada. No es necesario escribir ningún código adicional.</p></section>\n<section><h2>4. Selección y comunicación</h2><p>Se prevé una selección aleatoria de las participaciones válidas de la publicación oficial, con dos suplentes. Se conservará constancia del procedimiento y no se publicarán los listados de participantes. Si una entrada no cumple las condiciones, incluida la descripción aportada en el mismo comentario o en otro por la misma cuenta, se descarta esa entrada. Si un candidato no acredita los requisitos generales, se descartan sus entradas y se pasa al siguiente candidato. Se seleccionarán personas distintas como ganador y suplentes. El ganador será contactado por la cuenta oficial el 6 de enero y dispondrá de 48 horas para responder; en caso contrario se podrá contactar con el siguiente suplente. Nunca se solicitarán pagos, datos bancarios o contraseñas para recibir el premio.</p></section>\n<section><h2>5. Premio y canje</h2><p>Un vale regalo de 50 € para un tatuaje de 7 × 7 cm de estilo lineal en Gran Canaria con @salai_333, válido del 6 de enero al 6 de febrero de 2027. No es canjeable por dinero. Se requiere concertar cita y acordar un diseño realizable dentro de las condiciones confirmadas con el profesional. No incluye transporte. El vale será personalizado tras verificar la mayoría de edad y aceptación del premio.</p></section>\n<section><h2>6. Datos personales y transparencia</h2><h3>Responsable y contacto</h3><p>Surf Islas Canarias gestiona el tratamiento de los datos del sorteo. Para cualquier consulta de privacidad y para ejercer tus derechos, puedes contactar mediante mensaje privado a la cuenta oficial <a href=\"https://www.instagram.com/surfislascanarias/\">@surfislascanarias</a>.</p><h3>Datos, finalidad y base jurídica</h3><p>Se tratarán el nombre de usuario de Instagram, los comentarios y menciones de la publicación, la comprobación de seguimiento y Me gusta, y, únicamente de los candidatos seleccionados, la acreditación de la historia compartida y de la mayoría de edad. Del ganador se solicitarán los datos imprescindibles para personalizar y entregar el vale. La finalidad es comprobar requisitos, gestionar las participaciones, seleccionar y contactar al ganador y suplentes, y facilitar el canje. La base jurídica es la ejecución de las bases aceptadas al participar (art. 6.1.b del RGPD); la prevención del fraude y la resolución de incidencias se apoyan en el interés legítimo de garantizar un sorteo justo (art. 6.1.f), y las obligaciones legales aplicables en el art. 6.1.c. La publicación identificativa del ganador requerirá su consentimiento (art. 6.1.a), que podrá retirar sin afectar al tratamiento anterior. No se utilizarán estos datos para publicidad.</p><h3>Destinatarios y servicios externos</h3><p>Los datos no se venderán ni se difundirán los listados de participantes. Solo se comunicarán a @salai_333 los datos imprescindibles del ganador para gestionar el canje, y a autoridades cuando exista obligación legal. Instagram es un servicio externo de Meta; los comentarios y las historias tienen la visibilidad que corresponda a tu cuenta y están sujetos a su <a href=\"https://privacycenter.instagram.com/policy/\">política de privacidad</a>, incluidas sus condiciones sobre transferencias internacionales. No publiques documentos identificativos ni datos sensibles en comentarios o historias. Los nombres de usuario de personas mencionadas por participantes solo se usarán para comprobar que las menciones cumplen las bases, por el interés legítimo de garantizar un sorteo justo; no se contactará ni incorporará a esas personas como participantes por el mero hecho de ser mencionadas.</p><h3>Conservación</h3><p>Los registros de participación y comprobación se conservarán durante la selección, entrega y canje del vale, y mientras sea necesario resolver incidencias o reclamaciones. Finalizada esa gestión se eliminarán los datos innecesarios y se conservarán, debidamente restringidos, los exigidos por obligaciones legales hasta que expiren los plazos aplicables.</p><h3>Derechos y reclamaciones</h3><p>Puedes solicitar acceso, rectificación, supresión, limitación, oposición y portabilidad cuando proceda, así como retirar tu consentimiento, mediante mensaje privado a la cuenta oficial. También puedes presentar una reclamación ante la <a href=\"https://www.aepd.es/\">Agencia Española de Protección de Datos (AEPD)</a>. La participación es voluntaria, pero sin los datos necesarios no podrá verificarse tu inscripción o entregarse el premio. La selección aleatoria se someterá a comprobación de requisitos y no comportará decisiones exclusivamente automatizadas con efectos jurídicos o equivalentes. Consulta también nuestra <a href=\"privacidad.html\">política de privacidad</a>.</p></section>\n</div></section>","Sorteo de Reyes 2027 de Surf Islas Canarias en colaboración con @salai_333: vale regalo de 50 € para tatuaje lineal en Gran Canaria. Información previa y bases.")
 
-page('islas.html','Las ocho islas',intro('DESCUBRE EL ARCHIPIÉLAGO','Ocho islas.<br>Un mismo océano.','Cada isla tiene su ritmo, su costa y su forma de acercarse al Atlántico.')+f'<section class="section container">{island_grid()}</section>','Guía de las ocho Islas Canarias y su relación con el surf, los deportes náuticos y el territorio.','islas.html')
+province_sections=''.join(f'<section class="section container"><h2>Provincia de {province}</h2>{island_grid([ISLANDS[k] for k in keys])}</section>' for province,keys in [('Las Palmas',['gran-canaria','lanzarote','fuerteventura','la-graciosa']),('Santa Cruz de Tenerife',['tenerife','la-palma','la-gomera','el-hierro'])])
+page('islas.html','Las ocho islas',intro('DESCUBRE EL ARCHIPIÉLAGO','Ocho islas.<br>Un mismo océano.','Elige la isla que quieres explorar.')+province_sections,'Guía de las ocho Islas Canarias y su relación con el surf, los deportes náuticos y el territorio.','islas.html')
 for i in D['islands']:
     body=island_portal(i)
     page(island_url(i),i['name'],body,GUIDES[i['id']]['intro'],'islas.html')
     if i['legacy']!=i['id']:
         page(f'islas/{i["legacy"]}.html',i['name'],body,GUIDES[i['id']]['intro'],'islas.html')
 
-filters=f'''<form id="spot-filters" class="filter-bar" aria-label="Filtrar spots"><label>Buscar spot<input type="search" id="spot-search" placeholder="Famara, El Confital…"></label><label>Isla<select id="spot-island"><option value="">Todas las islas</option>{select_options(D['islands'])}</select></label><label>Modalidad<select id="spot-sport"><option value="">Todas</option>{select_options(D['sports'])}</select></label><label>Nivel orientativo<select id="spot-level"><option value="">Todos</option><option value="iniciacion">Iniciación acompañada</option><option value="intermedio">Intermedio</option><option value="experto">Experto</option></select></label><button type="reset" class="button outline">Limpiar</button></form>'''
-body=intro('DIRECTORIO DE SPOTS','Encuentra tu próximo entorno.','Directorio de spots deportivos. Para playas, calas, piscinas naturales y otros lugares del litoral, consulta el catálogo costero separado.')+f'<section class="section container"><nav class="beach-map-shortcuts" aria-label="Accesos a los mapas"><a class="button primary" href="#mapa-playas">Mapa de playas de Canarias</a><a class="button outline" href="litoral.html">{len(COASTAL)} playas, calas y lugares costeros</a></nav>{filters}<p id="spot-count" class="result-count" aria-live="polite">{len(D["spots"])} spots en la guía</p><div class="spot-grid" id="spot-results">{"".join(spot_card(s) for s in D["spots"])}</div><div id="spot-empty" class="info-panel" hidden><h2>No hay fichas con esos filtros.</h2><p>Prueba otra isla o modalidad. La guía irá creciendo con información contrastada.</p></div>{beach_map_block()}<p class="editorial-note">Los niveles son orientativos y no garantizan condiciones aptas. Si empiezas, aprende con una escuela y sigue las indicaciones locales.</p></section>'
-page('spots.html','Spots y mapa',body,'Busca spots de surf, bodyboard y deportes de viento en Canarias. Directorio con filtros, fichas y mapa interactivo.','spots.html')
-coast_kinds=sorted({c['kind'] for c in COASTAL})
-coast_options=''.join(f'<option value="{esc(k)}">{esc(k)}</option>' for k in coast_kinds)
-coast_filters=f'<form id="coast-filters" class="filter-bar coast-filters" hidden role="search" aria-label="Filtrar el litoral"><label>Buscar lugar<input id="coast-search" type="search" placeholder="Papagayo, Timijiraque…"></label><label>Isla<select id="coast-island"><option value="">Todas las islas</option>{select_options(D["islands"])}</select></label><label>Tipo de lugar<select id="coast-kind"><option value="">Todos los tipos</option>{coast_options}</select></label><button class="button outline" type="reset">Limpiar</button></form>'
-coast_summary=''.join(f'<a href="islas/{i["id"]}/spots-y-playas.html">{esc(i["name"])} <strong>{sum(x[3]==i["id"] for x in OFFICIAL_ENTRIES)}</strong></a>' for i in D['islands'])
-coastal_body=intro('DIRECTORIO DEL LITORAL CANARIO','Playas, calas y costa de las ocho islas.','Explora lugares costeros reales, diferenciados de las fichas deportivas. Las fotografías identifican el lugar indicado y citan la fuente y el autor.')+f'<section class="section container"><div class="actions">{button("spots.html","Ver spots deportivos","primary")}{button("spots.html#mapa-playas","Mapa de playas de Canarias","outline")}</div><nav class="chip-list coast-island-links" aria-label="Guías costeras por isla">{coast_summary}</nav>{coast_filters}<p id="coast-count" class="result-count" aria-live="polite">{len(COASTAL)} lugares costeros documentados</p><div id="coast-results">{coast_cards()}</div><p id="coast-empty" class="info-panel" hidden>No hay lugares con esos filtros.</p><p class="editorial-note">La clasificación describe el tipo de litoral, no una recomendación para bañarse o practicar deporte. Comprueba los avisos oficiales, los accesos y las condiciones del mar.</p></section>'
-coastal_body=coastal_body.replace(coast_filters,'').replace(f'<p id="coast-count" class="result-count" aria-live="polite">{len(COASTAL)} lugares costeros documentados</p><div id="coast-results">{coast_cards()}</div><p id="coast-empty" class="info-panel" hidden>No hay lugares con esos filtros.</p>',coast_portal(None,coast_cards()+extra_coast_cards(None)))
-page('litoral.html','Playas, calas y piscinas naturales de Canarias',coastal_body,'Directorio de playas, calas, piscinas naturales, puertos y litoral de las ocho Islas Canarias, con fotografías reales, fuentes, enlaces cartográficos y filtros.','spots.html')
+
+directory_body=intro('DIRECTORIO DE LAS OCHO ISLAS','Playas y spots de Canarias','Elige la isla y encuentra el lugar que buscas, sin cambiar de directorio.')+f'<section class="section container directory-wrap">{coastal_directory()}{beach_map_block()}</section>'
+page('spots.html','Playas y spots',directory_body,'Directorio de playas, calas, piscinas naturales y spots deportivos de Canarias. Filtra por isla, municipio, superficie y deporte.','spots.html')
+# The former litoral URL keeps its anchors, but its canonical location is the unified directory.
+page('litoral.html','Playas y spots',directory_body,'Consulta el directorio unificado de playas, calas y spots de Canarias.','spots.html')
 for s in D['spots']:
     coastal=spot_photo(s)
     detail_photo=coast_image(coastal,'spot-detail-photo')+f'<p class="micro">Entorno fotografiado: {esc(coastal["name"])}</p>'+coast_credit(coastal) if coastal else '<p class="micro photo-unavailable">Sin fotografía exacta documentada.</p>'
@@ -721,7 +848,7 @@ for i in D['islands']:
     events+='<h2>Consultar calendarios oficiales</h2><div class="island-source-grid">'+''.join(f'<a class="island-source-card" href="{esc(url)}"><strong>{esc(label)}</strong><span>{esc(desc)}</span><span aria-hidden="true">→</span></a>' for label,desc,url in [('Agenda general','Eventos registrados en Surf Islas Canarias','eventos.html'),('Calendarios federativos','Consulta fechas y cambios de programación','campeonatos.html'),('Previsión marítima','Condiciones de viento y oleaje','prevision.html?spot='+forecast_id)])+'</div>'
     nature=f'<p class="island-sub-lead">{esc(EDITORIAL[i["id"]][1][1])}</p><h2>Paisajes y espacios naturales</h2>{place_cards(i,{"Naturaleza"})}<div class="info-panel island-practical"><h3>Antes de salir</h3><p>{esc(g["tip"])}</p>{source("https://www.holaislascanarias.com/","Información turística oficial")}</div>'
     visit=territory_section(i)+visit
-    beaches=coast_portal(i,beaches)
+    beaches=f'<p class="island-sub-lead">{esc(g["sea"])}</p>'+coastal_directory(i)
     events=event_portal(i,local)+'<div class="actions">'+button("eventos.html","Agenda general","outline")+button("campeonatos.html","Calendarios federativos","outline")+'</div>'
     nature+=species_section(i)
     for (slug,label,desc),section in zip(ISLAND_SECTIONS,[visit,beaches,news,events,nature]):
@@ -747,6 +874,7 @@ for i in D['islands']:
     photos=PHOTOS[i['id']]+list(PLACE_PHOTOS[i['id']].values())+[coast_photo(c) for c in COASTAL if c['island']==i['id'] and c.get('photo')]
     credited={p['source']:p for p in photos if p.get('source')}
     credit_items.append(f'<h2>{esc(i["name"])}</h2><ul class="source-list">{"".join(f"<li>{photo_credit(p)}</li>" for p in credited.values())}</ul>')
+credit_items.append('<h2>Fauna y flora</h2><ul class="source-list">'+''.join(f'<li>{photo_credit(p)} · {esc(p["locality"])}</li>' for p in NATURE_PHOTOS.values())+'</ul>')
 page('creditos-fotograficos.html','Créditos fotográficos',intro('TRANSPARENCIA','Créditos fotográficos','Autoría, licencias, fuentes y transformaciones de las fotografías documentadas.')+'<section class="section container article-content">'+''.join(credit_items)+'<p>Las imágenes de portada de noticias externas se muestran como vistas previas enlazadas, sin copiar sus archivos al repositorio. Sus derechos corresponden a sus editores o autores. Los materiales históricos sin autoría documentada siguen pendientes de revisión. No se atribuye a Surf Islas Canarias la autoría de fotografías ajenas.</p></section>','Créditos y licencias de las fotografías de Surf Islas Canarias.')
 body=intro('PRIVACIDAD','Tu conversación, por el canal que elijas.')+'<section class="section container article-content"><h2>Mensajes</h2><p>El preparador de mensajes funciona en tu navegador. No envía el texto ni lo guarda en una base de datos. Al copiarlo, pasa al portapapeles; tú decides si lo envías por Instagram.</p><h2>Servicios externos</h2><p>La página de spots incluye un mapa de playas de Google My Maps, un servicio externo que puede recibir datos de conexión y utilizar cookies conforme a su propia política de privacidad. La previsión solicita datos a Open-Meteo con las coordenadas del spot elegido; no solicita la ubicación de tu dispositivo. Estos servicios reciben las solicitudes habituales de conexión.</p><h2>Redes sociales</h2><p>Los enlaces externos abren Instagram, Facebook o TikTok. La interacción que realices allí se rige por sus respectivas políticas.</p><h2>Almacenamiento y seguimiento</h2><p>Esta versión no incorpora analítica publicitaria ni cookies propias y no almacena datos de formularios. El alojamiento y los servicios externos pueden gestionar registros de conexión conforme a sus políticas.</p><h2>Sorteo de Reyes 2027</h2><p>La información específica sobre los datos tratados en la campaña, la responsable, los derechos y los plazos de conservación se encuentra en el apartado 6 de las <a href="sorteo-reyes-2027.html">bases del sorteo</a>.</p><h2>Contacto</h2><p>Para consultar o corregir contenido, utiliza el canal de Instagram de Surf Islas Canarias.</p></section>'
 page('privacidad.html','Privacidad',body,'Información sobre el preparador de mensajes, servicios externos y privacidad de esta web.')
@@ -758,7 +886,7 @@ for i in D['islands']:
 for spot in D['spots']:
     search_items.append((spot['name'],'Spots','spots/'+spot['id']+'.html',ISLANDS[spot['island']]['name']+' · '+spot['text']))
 for c in COASTAL:
-    search_items.append((c['name'],'Litoral','litoral.html#'+c['id'],ISLANDS[c['island']]['name']+' · '+c['kind']+' · '+c['description']))
+    search_items.append((c['name'],'Litoral','spots.html#'+c['id'],ISLANDS[c['island']]['name']+' · '+c['kind']+' · '+c['description']))
 for event in D['events']:
     search_items.append((event['name'],'Eventos','eventos/'+event['id']+'.html',event['place']+' · '+event['dateLabel']+' · '+event['status']))
 for slug,tag,title,txt,im in articles:
@@ -774,7 +902,7 @@ if '<base href=' not in not_found_html:
 if 'name="robots"' not in not_found_html:
     not_found_html=not_found_html.replace('<head>','<head><meta name="robots" content="noindex">',1)
 not_found.write_text(not_found_html,encoding='utf-8')
-aliases={f'islas/{i["legacy"]}.html' for i in D['islands'] if i['legacy']!=i['id']}
+aliases={f'islas/{i["legacy"]}.html' for i in D['islands'] if i['legacy']!=i['id']}|{'litoral.html'}
 urls=[p.relative_to(ROOT).as_posix() for p in ROOT.rglob('*.html') if not set(p.relative_to(ROOT).parts).intersection({'legacy','assets','scripts'}) and p.name not in ('404.html','buscar.html','sorteo-reyes-2027.html') and p.stat().st_size>1 and p.relative_to(ROOT).as_posix() not in aliases]
 urls=sorted(set(public_path(u) for u in urls))
 (ROOT/'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+''.join(f'<url><loc>https://{B["domain"]}/{u}</loc></url>' for u in sorted(urls))+'</urlset>')

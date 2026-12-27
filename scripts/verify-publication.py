@@ -25,11 +25,11 @@ def get(path):
     req=Request(BASE+path,headers={'User-Agent':'Mozilla/5.0 (compatible; SurfIslasCanarias publication validation)'})
     with urlopen(req,timeout=25) as response:
         return response.read().decode('utf-8'),response.geturl()
-def page(path):
+def page(path,canonical=None):
     html,url=get(path+'?sic-check='+release)
     parser=Page();parser.feed(html)
     if parser.release not in acceptable:raise ValueError('release not yet published: '+path)
-    if parser.canonical!=BASE+path:raise ValueError('canonical mismatch: '+path)
+    if parser.canonical!=BASE+(canonical or path):raise ValueError('canonical mismatch: '+path)
     return parser
 def verify():
     page('/')
@@ -37,7 +37,7 @@ def verify():
     missing=[n['title'] for n in expected_news if n['url'] not in news.links]
     if missing:raise ValueError('missing official news links: '+str(len(missing)))
     spots=page('/spots');page('/prevision')
-    coast=page('/litoral')
+    coast=page('/litoral','/spots')
     if coast.coast!={c['id'] for c in expected_coast}:raise ValueError('incomplete coastal directory')
     for i in {c['island'] for c in expected_coast}:page('/islas/'+i+'/spots-y-playas')
     if json.loads(Path('data/news-photographs.json').read_text())['fronton']['image'] not in news.images:raise ValueError('missing Fronton article photograph')
@@ -48,7 +48,7 @@ def verify():
     if BASE+'/sitemap.xml' not in robots:raise ValueError('sitemap missing in robots')
     sitemap,_=get('/sitemap.xml?sic-check='+release)
     urls=[e.text for e in ET.fromstring(sitemap).findall('.//{http://www.sitemaps.org/schemas/sitemap/0.9}loc')]
-    if BASE+'/litoral' not in urls:raise ValueError('coastal directory missing in sitemap')
+    if BASE+'/spots' not in urls or BASE+'/litoral' in urls:raise ValueError('unified coastal directory canonical sitemap mismatch')
     if not urls or any(u.endswith('.html') for u in urls):raise ValueError('old or invalid sitemap')
     missing_spot_urls=[s['id'] for s in expected_spots if BASE+'/spots/'+s['id'] not in urls]
     if missing_spot_urls:raise ValueError('missing canonical spot URLs: '+', '.join(missing_spot_urls))
