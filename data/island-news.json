@@ -1,6 +1,38 @@
 [
   {
     "island": "tenerife",
+    "date": null,
+    "title": "Nueva clínica Intro into Wave en El Médano para agosto de 2027",
+    "text": "El entrenador anuncia cuatro días de formación dentro de una ventana de seis, en la bahía de El Médano y junto al muro del puerto. Requiere arnés, footstraps, waterstart, autonomía en ambos rumbos y trasluchada básica; no exige experiencia previa en el mar. Precio de 495 € si se confirma al menos tres meses antes y 545 € estándar, sin equipo ni alojamiento. Reserva mediante formulario y anticipo del 25 %; sin cierre ni plazas restantes publicados.",
+    "url": "https://www.dieter-b35.com/windsurfcoaching/tenerife-3-intro-into-wave-2027",
+    "publisher": "Dieter Van der Eyken Windsurf Coaching",
+    "type": "Clínica / formación",
+    "eventId": "dieter-intro-wave-tenerife-agosto-2027",
+    "sports": [
+      "windsurf"
+    ],
+    "eventDateLabel": "9–14 agosto 2027",
+    "reviewed": "2026-12-27",
+    "verification": "official"
+  },
+  {
+    "island": "fuerteventura",
+    "date": null,
+    "title": "Dieter Van der Eyken programa un campamento Core Skills en Sotavento",
+    "text": "Quinta edición del campamento de progresión en windsurf, con cinco jornadas de instrucción, equipo de René Egli con seguro y análisis de vídeo. Para nivel intermedio: beachstart, waterstart, arnés, footstraps, rumbos y trasluchada básica. Precio anticipado de 999 € hasta el 1 de marzo de 2027 y 1.099 € después. El calendario del entrenador (https://www.dieter-b35.com/windsurfcoaching/) marca las fechas como provisionales; formulario publicado, disponibilidad y cierre sin confirmar.",
+    "url": "https://www.dieter-b35.com/windsurfcoaching/fuerteventura-windsurfing-camp",
+    "publisher": "Dieter Van der Eyken Windsurf Coaching",
+    "type": "Clínica / formación",
+    "eventId": "dieter-core-skills-fuerteventura-2027",
+    "sports": [
+      "windsurf"
+    ],
+    "eventDateLabel": "10–14 mayo 2027 · provisional",
+    "reviewed": "2026-12-27",
+    "verification": "official"
+  },
+  {
+    "island": "tenerife",
     "date": "2026-12-21",
     "title": "Tenerife figura en el Dream Tour 2027 con fechas TBC",
     "text": "El cartel original del World Wave Tour, publicado el 21 de diciembre y accesible en la sección de Instagram de su web oficial (https://worldwindsurftour.com/), incluye a Tenerife como prueba de cuatro estrellas de windsurf de olas entre el 31 de julio y el 8 de agosto de 2027. Las fechas aparecen expresamente como TBC. Sede exacta, categorías, inscripción y plazos pendientes.",
@@ -900,7 +932,7 @@
     "island": "tenerife",
     "date": null,
     "title": "Dieter Van der Eyken anuncia una clínica de iniciación a las olas en El Médano",
-    "text": "La clínica de iniciación y progresión en olas de Dieter Van der Eyken contempla cuatro jornadas de instrucción. Nivel intermedio con arnés, footstraps, waterstart y navegación a barlovento y sotavento. Máximo ocho participantes; 847 € según TWS, con reserva mediante formulario y anticipo del 25 %. Plazas disponibles según el centro; sin fecha límite publicada.",
+    "text": "La clínica de iniciación y progresión en olas de Dieter Van der Eyken contempla cuatro jornadas de instrucción. Nivel intermedio con arnés, footstraps, waterstart y navegación a barlovento y sotavento. Máximo ocho participantes; 847 € según TWS, con reserva mediante formulario y anticipo del 25 %. Plazas disponibles según el centro; sin fecha límite publicada. El entrenador indica una última plaza en su calendario; ofrece también formación sin alquiler por 545 € (https://www.dieter-b35.com/windsurfcoaching/tenerife-windsurfcamps-february-2027). El centro detalla cuatro jornadas de formación y cinco de alquiler por 847 €. Disponibilidad sujeta a confirmación.",
     "url": "https://tws-windsurf.com/clinic/intro-into-wave-masterclass-with-dieter-van-der-eyken/",
     "publisher": "Tenerife Windsurf Solution",
     "type": "Clínica / formación",
@@ -909,7 +941,7 @@
       "windsurf"
     ],
     "eventDateLabel": "14–19 febrero 2027",
-    "reviewed": "2026-12-21",
+    "reviewed": "2026-12-27",
     "verification": "official"
   },
   {
@@ -948,7 +980,7 @@
     "island": "tenerife",
     "date": null,
     "title": "Dieter Van der Eyken y Tony Frey programan una Wave Masterclass en El Médano",
-    "text": "Dieter Van der Eyken y Tony Frey imparten una clínica de windsurf en olas con cuatro jornadas de instrucción y seis días de alquiler. Dirigida a nivel intermedio con arnés, footstraps, waterstart y autonomía para navegar en ambos rumbos; no exige experiencia previa en el mar. Máximo diez participantes, 847 € y formulario de reserva. TWS indica disponibilidad; no consta fecha límite.",
+    "text": "Dieter Van der Eyken y Tony Frey imparten una clínica de windsurf en olas con cuatro jornadas de instrucción y seis días de alquiler. Dirigida a nivel intermedio con arnés, footstraps, waterstart y autonomía para navegar en ambos rumbos; no exige experiencia previa en el mar. Máximo diez participantes, 847 € y formulario de reserva. TWS indica disponibilidad; no consta fecha límite. El calendario del entrenador anuncia cinco plazas y su ficha de inscripción indica marzo de 2027 y 545 € solo formación (https://www.dieter-b35.com/windsurfcoaching/tenerife-windsurf-camps-March-2027). El texto interior de esa ficha menciona 2026, discrepancia pendiente de aclaración; la cabecera y el calendario TWS mantienen 2027. La ficha individual de TWS no permitió una nueva lectura; se conserva su tarifa anterior de paquete. Disponibilidad sujeta a confirmación.",
     "url": "https://tws-windsurf.com/clinic/wave-masterclass-dieter-tony-frey/",
     "publisher": "Tenerife Windsurf Solution",
     "type": "Clínica / formación",
@@ -956,8 +988,8 @@
     "sports": [
       "windsurf"
     ],
-    "eventDateLabel": "8–13 marzo 2027",
-    "reviewed": "2026-12-21",
+    "eventDateLabel": "8–13 marzo 2027 · provisional",
+    "reviewed": "2026-12-27",
     "verification": "official"
   },
   {

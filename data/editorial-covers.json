@@ -1051,6 +1051,16 @@
       "fallback": "editorial/wwt-tenerife-2027.svg",
       "preview": null,
       "own": null
+    },
+    "dieter-core-skills-fuerteventura-2027": {
+      "fallback": "editorial/dieter-core-skills-fuerteventura-2027.svg",
+      "preview": null,
+      "own": null
+    },
+    "dieter-intro-wave-tenerife-agosto-2027": {
+      "fallback": "editorial/dieter-intro-wave-tenerife-agosto-2027.svg",
+      "preview": null,
+      "own": null
     }
   },
   "news": {
@@ -1923,6 +1933,16 @@
     },
     "42a0222b1e7bfd6d": {
       "fallback": "editorial/news-42a0222b1e7bfd6d.svg",
+      "preview": null,
+      "own": null
+    },
+    "119a29c4d36b31c4": {
+      "fallback": "editorial/news-119a29c4d36b31c4.svg",
+      "preview": null,
+      "own": null
+    },
+    "3efb97e267853636": {
+      "fallback": "editorial/news-3efb97e267853636.svg",
       "preview": null,
       "own": null
     }
