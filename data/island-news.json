@@ -16,6 +16,22 @@
     "verification": "official"
   },
   {
+    "island": "lanzarote",
+    "date": null,
+    "title": "Agrado Experience programa un retiro de surf en Famara del 23 al 30 de enero",
+    "text": "Agrado Experience anuncia una semana de surf y convivencia orientada a la comunidad queer y abierta a quienes compartan sus valores. Programa en Famara con al menos cinco sesiones de surf para todos los niveles, análisis de vídeo, material y yoga; alojamiento en Los Valles y grupo de hasta diez personas. La convocatoria figura completa en su web oficial (tarifas anunciadas desde 1.300 € por persona); no consta fecha de reapertura. No es una competición.",
+    "url": "https://www.agradoexp.com/upcoming-dates/queer-surf-retreat-january2027-lanzarote",
+    "publisher": "Agrado Experience",
+    "type": "Campus / comunidad",
+    "eventId": "agrado-famara-enero-2027",
+    "sports": [
+      "surf"
+    ],
+    "eventDateLabel": "23–30 enero 2027",
+    "reviewed": "2026-12-29",
+    "verification": "official"
+  },
+  {
     "island": "gran-canaria",
     "date": null,
     "title": "CanCanaria Adventure Week anuncia una jornada de SUP y snorkel en Gran Canaria",
@@ -2054,7 +2070,7 @@
     "island": "fuerteventura",
     "date": null,
     "title": "Mellowmove anuncia un programa de surf de invierno en Corralejo",
-    "text": "Mellowmove programa estancias de una o dos semanas en Corralejo con su equipo de entrenadores de Portugal entre el 23 de enero y el 14 de marzo. Incluye clases de iniciación y dos niveles de surf guiado (progresión e intermedio-avanzado); el grupo Explorer admite hasta cuatro surfistas. La actividad dirigida se programa de lunes a viernes, con playas según las condiciones. La web publica tarifas desde 630 € por semana con alojamiento para surf guiado y 670 € para iniciación, y ofrece solicitud de reserva; no consta fecha límite ni disponibilidad efectiva. No es una competición.",
+    "text": "Mellowmove programa estancias de una o dos semanas en Corralejo con su equipo de entrenadores de Portugal entre el 23 de enero y el 14 de marzo. Incluye clases de iniciación y dos niveles de surf guiado (progresión e intermedio-avanzado); el grupo Explorer admite hasta cuatro surfistas. La actividad dirigida se programa de lunes a viernes, con playas según las condiciones. La web publica tarifas desde 630 € por semana con alojamiento para surf guiado y 670 € para iniciación, y ofrece solicitud de reserva; no consta fecha límite ni disponibilidad efectiva. No es una competición. La escuela local Ineika, identificada como prestadora de servicios en Fuerteventura por Mellowmove, publica el mismo periodo con tarifas propias desde 595 € para surf guiado y 625 € para curso con alojamiento (seis días de clases de lunes a sábado). Consultar condiciones de cada canal; no son tarifas equivalentes. Fuentes complementarias: https://ineika.com/en/surfcamp-fuerteventura/ y https://mellowmove.com/en/imprint/.",
     "url": "https://mellowmove.com/en/winter-special-surf-guiding-fuerteventura/",
     "publisher": "Mellowmove Surf & Travel",
     "type": "Clínica / formación",
@@ -2063,7 +2079,7 @@
       "surf"
     ],
     "eventDateLabel": "23 enero–14 marzo 2027",
-    "reviewed": "2026-12-25",
+    "reviewed": "2026-12-29",
     "verification": "official"
   },
   {

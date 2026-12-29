@@ -3952,10 +3952,10 @@
       "dateLabel": "23 enero–14 marzo 2027",
       "place": "Corralejo · norte de Fuerteventura",
       "status": "Periodo anunciado · consultar disponibilidad",
-      "text": "Mellowmove programa estancias de una o dos semanas en Corralejo con su equipo de entrenadores de Portugal entre el 23 de enero y el 14 de marzo. Incluye clases de iniciación y dos niveles de surf guiado (progresión e intermedio-avanzado); el grupo Explorer admite hasta cuatro surfistas. La actividad dirigida se programa de lunes a viernes, con playas según las condiciones. La web publica tarifas desde 630 € por semana con alojamiento para surf guiado y 670 € para iniciación, y ofrece solicitud de reserva; no consta fecha límite ni disponibilidad efectiva. No es una competición.",
+      "text": "Mellowmove programa estancias de una o dos semanas en Corralejo con su equipo de entrenadores de Portugal entre el 23 de enero y el 14 de marzo. Incluye clases de iniciación y dos niveles de surf guiado (progresión e intermedio-avanzado); el grupo Explorer admite hasta cuatro surfistas. La actividad dirigida se programa de lunes a viernes, con playas según las condiciones. La web publica tarifas desde 630 € por semana con alojamiento para surf guiado y 670 € para iniciación, y ofrece solicitud de reserva; no consta fecha límite ni disponibilidad efectiva. No es una competición. La escuela local Ineika, identificada como prestadora de servicios en Fuerteventura por Mellowmove, publica el mismo periodo con tarifas propias desde 595 € para surf guiado y 625 € para curso con alojamiento (seis días de clases de lunes a sábado). Consultar condiciones de cada canal; no son tarifas equivalentes. Fuentes complementarias: https://ineika.com/en/surfcamp-fuerteventura/ y https://mellowmove.com/en/imprint/.",
       "source": "https://mellowmove.com/en/winter-special-surf-guiding-fuerteventura/",
       "kind": "dated",
-      "reviewed": "2026-12-25"
+      "reviewed": "2026-12-29"
     },
     {
       "id": "sailfish-lanzarote-open-water-2027",
@@ -4282,6 +4282,22 @@
       "kind": "provisional",
       "reviewed": "2026-12-27",
       "editorialNote": "La ficha IBC está marcada Dates TBC; calendario general publicado el 27 de diciembre de 2026: https://ibcworldtour.com/news/ibc-world-tour-2027-calendar-all-together-one-tour."
+    },
+    {
+      "id": "agrado-famara-enero-2027",
+      "name": "Agrado Experience · Queer Surf Retreat",
+      "island": "lanzarote",
+      "sport": "surf",
+      "category": "Surf / Campus",
+      "start": "2027-01-23",
+      "end": "2027-01-30",
+      "dateLabel": "23–30 enero 2027",
+      "place": "Famara · Los Valles, Lanzarote",
+      "status": "Completo según el organizador",
+      "text": "Agrado Experience anuncia una semana de surf y convivencia orientada a la comunidad queer y abierta a quienes compartan sus valores. Programa en Famara con al menos cinco sesiones de surf para todos los niveles, análisis de vídeo, material y yoga; alojamiento en Los Valles y grupo de hasta diez personas. La convocatoria figura completa en su web oficial (tarifas anunciadas desde 1.300 € por persona); no consta fecha de reapertura. No es una competición.",
+      "source": "https://www.agradoexp.com/upcoming-dates/queer-surf-retreat-january2027-lanzarote",
+      "kind": "dated",
+      "reviewed": "2026-12-29"
     }
   ],
   "forecastLocations": [

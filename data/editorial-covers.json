@@ -1091,6 +1091,11 @@
       "fallback": "editorial/arucas-bodyboard-festival-2027.svg",
       "preview": null,
       "own": null
+    },
+    "agrado-famara-enero-2027": {
+      "fallback": "editorial/agrado-famara-enero-2027.svg",
+      "preview": null,
+      "own": null
     }
   },
   "news": {
@@ -1993,6 +1998,11 @@
     },
     "273c257b8d4a3e39": {
       "fallback": "editorial/news-273c257b8d4a3e39.svg",
+      "preview": null,
+      "own": null
+    },
+    "e03fc07633cf47d7d": {
+      "fallback": "editorial/news-e03fc07633cf47d7d.svg",
       "preview": null,
       "own": null
     }
