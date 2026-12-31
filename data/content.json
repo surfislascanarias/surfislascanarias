@@ -2619,15 +2619,15 @@
       "island": "tenerife",
       "sport": "wingfoil",
       "category": "Wingfoil / Formación",
-      "start": "2027-02-08",
-      "end": "2027-02-14",
-      "dateLabel": "8–14 febrero 2027",
+      "start": null,
+      "end": null,
+      "dateLabel": "6–12 o 8–14 febrero 2027 · provisional",
       "place": "El Médano · Tenerife Windsurf Solution (TWS)",
-      "status": "Plazas anunciadas disponibles",
-      "text": "Clínica Women Into Wing de Alice Read, dirigida a mujeres que ya vuelan con foil y trabajan la trasluchada o maniobras de nivel superior. Cuatro jornadas de entrenamiento, dos sesiones diarias en el agua y un máximo de ocho participantes. TWS anuncia plazas disponibles; no publica importe ni fecha límite.",
+      "status": "Fechas discrepantes · plazas anunciadas",
+      "text": "Clínica Women Into Wing de Alice Read, dirigida a mujeres que ya vuelan con foil y trabajan la trasluchada o maniobras de nivel superior. Cuatro jornadas de entrenamiento, dos sesiones diarias en el agua y un máximo de ocho participantes. El 31 de diciembre, TWS publica 6–12 de febrero de 2027 en el calendario y en la cabecera de la ficha, mientras el texto descriptivo de la misma ficha mantiene 8–14 de febrero. Fechas pendientes de aclaración. El centro anuncia disponibilidad y tarifas de 599 € solo formación o 899 € con alquiler de equipo; no consta fecha límite. Calendario: https://tws-windsurf.com/clinics/.",
       "source": "https://tws-windsurf.com/clinic/wiw-women-into-wing-clinic-alice-read/",
-      "kind": "dated",
-      "reviewed": "2026-12-21"
+      "kind": "provisional",
+      "reviewed": "2026-12-31"
     },
     {
       "id": "dieter-van-der-eyken-intro-wave-tenerife-2027",
