@@ -1096,6 +1096,11 @@
       "fallback": "editorial/agrado-famara-enero-2027.svg",
       "preview": null,
       "own": null
+    },
+    "surfridercamp-corralejo-2027": {
+      "fallback": "editorial/surfridercamp-corralejo-2027.svg",
+      "preview": null,
+      "own": null
     }
   },
   "news": {
@@ -2008,6 +2013,11 @@
     },
     "7bb78989eb06ac31": {
       "fallback": "editorial/news-7bb78989eb06ac31.svg",
+      "preview": null,
+      "own": null
+    },
+    "120838abe0a96dd9": {
+      "fallback": "editorial/news-120838abe0a96dd9.svg",
       "preview": null,
       "own": null
     }

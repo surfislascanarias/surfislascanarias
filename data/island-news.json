@@ -2195,5 +2195,21 @@
     "type": "Clínica / formación",
     "reviewed": "2026-12-27",
     "verification": "official"
+  },
+  {
+    "island": "fuerteventura",
+    "date": null,
+    "title": "Surfridercamp anuncia una semana de surf en grupo en Corralejo",
+    "text": "Surfridercamp (Soul Rider Tours) programa en Corralejo un campus de surf para adultos de iniciación e intermedio del 25 de febrero al 4 de marzo de 2027, con cinco clases, material, traslados a los spots y siete noches de alojamiento. El viaje, acompañado por dos guías italianos, requiere un mínimo de diez participantes y admite hasta quince. Precio anunciado desde 650 € por persona; reserva con señal del 50 % hasta el 26 de enero, reembolsable si no se alcanza el mínimo. No consta que se haya alcanzado el cupo mínimo ni disponibilidad efectiva. No es una competición.",
+    "url": "https://surfridercamp.es/paquetes/viaje-en-grupo-surf-camp-corralejo/",
+    "publisher": "Surfridercamp · Soul Rider Tours",
+    "type": "Campus / formación",
+    "eventId": "surfridercamp-corralejo-2027",
+    "sports": [
+      "surf"
+    ],
+    "eventDateLabel": "25 febrero–4 marzo 2027 · reserva hasta 26 enero",
+    "reviewed": "2027-01-01",
+    "verification": "official"
   }
 ]
