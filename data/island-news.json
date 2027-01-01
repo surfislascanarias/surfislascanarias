@@ -1,5 +1,21 @@
 [
   {
+    "island": "tenerife",
+    "date": "2027-01-01",
+    "title": "La San Salitre abre 2027 con 420 inscritos en Valleseco",
+    "text": "La crónica del Ayuntamiento confirma que la VI Travesía a Nado San Salitre se celebró el 1 de enero en Valleseco con 420 inscritos, 167 llegadas en 1.000 m y 105 en 2.000 m. Podios generales (orden 1.º–3.º): 2.000 m masculino, Javier Rodríguez Díaz (23:16), Karim Balli Al Soufi Espinosa (23:37) y Betuel González de Armas (25:41); femenino, María Rodríguez Díaz (26:47), Maica González Nuevo González (32:04) y Yanira Martín Rodríguez (32:13). 1.000 m masculino, Lucas Dupuy Estévez (12:33), Carlos Alberto Pérez Flórez (12:38) y Darien García de la Rosa (13:39); femenino, Fiorella Grossale Pérez (13:36), Verónica Basili (14:33) y Julia Cabrera Suárez (14:54). En diversidad funcional, 2.000 m masculino: Juan Carlos Mederos Plasencia (32:10) y Francisco García Rodríguez (46:09); 1.000 m: Roberto Herrera Galván (14:34) figura como ganador masculino. La crónica repite un mismo nombre y tiempo en las clasificaciones femenina y masculina de 1.000 m adaptados; esa parte queda pendiente de aclaración. No se han publicado en esta fuente podios infantiles ni acta completa. También hubo prueba infantil y baño popular. Aguas abiertas, no surf ni SUP.",
+    "url": "https://www.santacruzdetenerife.es/web/areas-municipales/fiestas/noticias/noticia?tx_news_pi1%5Baction%5D=detail&tx_news_pi1%5Bcontroller%5D=News&tx_news_pi1%5Bnews%5D=13459&cHash=35efeb3ae39915c4e5ce25a6cc58e664",
+    "publisher": "Ayuntamiento de Santa Cruz de Tenerife",
+    "type": "Resultado oficial / aguas abiertas",
+    "eventId": "san-salitre-tenerife-2027",
+    "sports": [
+      "aguas-abiertas"
+    ],
+    "eventDateLabel": "1 enero 2027 · El Bloque, Valleseco",
+    "reviewed": "2027-01-01",
+    "verification": "official"
+  },
+  {
     "island": "gran-canaria",
     "date": "2026-12-31",
     "title": "La XI SwimSilvestre reúne a 330 nadadores en Sardina",
@@ -2032,7 +2048,8 @@
     ],
     "eventDateLabel": "1 enero 2027 · desde las 11:00",
     "reviewed": "2026-12-28",
-    "verification": "official"
+    "verification": "official",
+    "superseded": "https://www.santacruzdetenerife.es/web/areas-municipales/fiestas/noticias/noticia?tx_news_pi1%5Baction%5D=detail&tx_news_pi1%5Bcontroller%5D=News&tx_news_pi1%5Bnews%5D=13459&cHash=35efeb3ae39915c4e5ce25a6cc58e664"
   },
   {
     "island": "la-gomera",
