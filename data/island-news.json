@@ -2245,5 +2245,22 @@
     "eventDateLabel": "25 febrero–4 marzo 2027 · reserva hasta 26 enero",
     "reviewed": "2027-01-01",
     "verification": "official"
+  },
+  {
+    "island": "fuerteventura",
+    "date": null,
+    "title": "KiteGuru anuncia un campus de kitesurf entre Fuerteventura y Tenerife",
+    "text": "KiteGuru anuncia un viaje de formación de kitesurf del 15 al 24 de abril de 2027, con cinco noches en Fuerteventura (Sotavento y Corralejo) y cuatro en El Médano, Tenerife. Incluye clases o entrenamiento según nivel, material, traslados entre spots, vídeo y vuelo interinsular; ofrece una sesión opcional de wingfoil. Cupo máximo de diez participantes y dos alumnos por instructor. Requiere saber nadar, tener al menos 14 años (menores acompañados) y seguro de viaje con cobertura deportiva. Para las sesiones de nivel autónomo en el norte de Fuerteventura y El Médano exige autonomía con la cometa y regreso al punto de partida. La organización facilita solicitud de reserva y presupuesto individual, sin publicar precio, plazo de cierre ni plazas restantes. No es una competición; programa sujeto al viento y las mareas.",
+    "url": "https://kiteguru.eu/kitetrips/canarias/",
+    "publisher": "KiteGuru",
+    "type": "Campus / formación",
+    "eventId": "kiteguru-canarias-abril-2027",
+    "sports": [
+      "kitesurf",
+      "wingfoil"
+    ],
+    "eventDateLabel": "15–24 abril 2027 · Fuerteventura y Tenerife",
+    "reviewed": "2027-01-01",
+    "verification": "official"
   }
 ]

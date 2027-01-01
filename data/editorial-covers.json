@@ -1101,6 +1101,11 @@
       "fallback": "editorial/surfridercamp-corralejo-2027.svg",
       "preview": null,
       "own": null
+    },
+    "kiteguru-canarias-abril-2027": {
+      "fallback": "editorial/kiteguru-canarias-abril-2027.svg",
+      "preview": null,
+      "own": null
     }
   },
   "news": {
@@ -2028,6 +2033,11 @@
     },
     "ee616b5b22d1ba95": {
       "fallback": "editorial/news-ee616b5b22d1ba95.svg",
+      "preview": null,
+      "own": null
+    },
+    "526b7e9edef40139": {
+      "fallback": "editorial/news-526b7e9edef40139.svg",
       "preview": null,
       "own": null
     }
